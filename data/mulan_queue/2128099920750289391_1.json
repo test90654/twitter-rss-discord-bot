@@ -1,0 +1,381 @@
+{
+  "tweet_id": "2128099920750289391_1",
+  "original_tweet_id": "2128099920750289391",
+  "store": "ムラ中",
+  "text": "📢12/3更新📢\n新作プライズフィギュア買取速報です✨️\n有効期限は2026年12月9日迄💨\n\n※査定日に応じて店頭優先になります\n※予告なく終了している場合がございます\n\n皆様のお持込みをお待ちしております🙇\n\n#ムラ中買取 https://t.co/TjY6cRMun4",
+  "image_file": "2128099920750289391_1.jpg",
+  "tweet_url": "https://x.com/mulanakiba_chuo/status/2128099920750289391",
+  "posted_at": "2026/12/02 21:12",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "FIGURIZMα アスカ",
+      "price": "1500",
+      "update_date": "2026/12/03",
+      "model_number": "1126259",
+      "_check": {
+        "status": "suspect",
+        "ref": "FIGURIZMα 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.75,
+        "unmatched": [
+          "アスカ"
+        ],
+        "missing": [
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "「アスカ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "超戦士シールウエハース 10TH ANNIVERSARY",
+      "price": "1500",
+      "update_date": "2026/12/03",
+      "model_number": "2870050",
+      "_check": {
+        "status": "verified",
+        "ref": "ドラゴンボール 超戦士シールウエハース 10TH ANNIVERSARY FIGURE",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "ドラゴンボール",
+          "figure"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「ドラゴンボール 超戦士シールウエハース 10TH ANNIVERSARY FIGURE」（入荷カレンダー/入荷予定）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Noir Edge Collection うちはイタチ",
+      "price": "1500",
+      "update_date": "2026/12/03",
+      "model_number": "2800606",
+      "_check": {
+        "status": "suspect",
+        "ref": "Noir Edge Collection 緑谷出久",
+        "source": "登録済み/sheet1",
+        "score": 0.75,
+        "unmatched": [
+          "うちはイタチ"
+        ],
+        "missing": [
+          "緑谷出久"
+        ],
+        "suggestion": "",
+        "reason": "「うちはイタチ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno ナルト A,B 共通",
+      "price": "900",
+      "update_date": "2026/12/03",
+      "model_number": "2864722",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno 伏黒恵 C",
+        "source": "登録済み/sheet1",
+        "score": 0.545,
+        "unmatched": [
+          "ナルト",
+          "共通"
+        ],
+        "missing": [
+          "伏黒恵"
+        ],
+        "suggestion": "",
+        "reason": "「ナルト」「共通」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno ミナト C,D 共通",
+      "price": "900",
+      "update_date": "2026/12/03",
+      "model_number": "2864722",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno 伏黒恵 C",
+        "source": "登録済み/sheet1",
+        "score": 0.545,
+        "unmatched": [
+          "ミナト",
+          "共通"
+        ],
+        "missing": [
+          "伏黒恵"
+        ],
+        "suggestion": "",
+        "reason": "「ミナト」「共通」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "緑谷出久 FINAL SEASON",
+      "price": "1000",
+      "update_date": "2026/12/03",
+      "model_number": "2798443 2831677",
+      "_check": {
+        "status": "verified",
+        "ref": "FINAL SEASON FIGURE 緑谷出久",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "figure"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「FINAL SEASON FIGURE 緑谷出久」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "死柄木弔 FINAL SEASON",
+      "price": "900",
+      "update_date": "2026/12/03",
+      "model_number": "2831677",
+      "_check": {
+        "status": "suspect",
+        "ref": "FINAL SEASON FIGURE 緑谷出久",
+        "source": "登録済み/sheet1",
+        "score": 0.733,
+        "unmatched": [
+          "死柄木弔"
+        ],
+        "missing": [
+          "figure",
+          "緑谷出久"
+        ],
+        "suggestion": "",
+        "reason": "「死柄木弔」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "MAXIMATIC 切島鋭児郎",
+      "price": "900",
+      "update_date": "2026/12/03",
+      "model_number": "2840617",
+      "_check": {
+        "status": "suspect",
+        "ref": "MAXIMATIC 轟焦凍",
+        "source": "登録済み/sheet1",
+        "score": 0.643,
+        "unmatched": [
+          "切島鋭児郎"
+        ],
+        "missing": [
+          "轟焦凍"
+        ],
+        "suggestion": "",
+        "reason": "「切島鋭児郎」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Core Creature Impact オベリスクの巨神兵",
+      "price": "1200",
+      "update_date": "2026/12/03",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "遊☆戯☆王 デュエルモンスターズ Core Creature Impact オベリスクの巨神兵 フィギュア",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "遊☆戯☆王",
+          "デュエルモンスターズ",
+          "フィギュア"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「遊☆戯☆王 デュエルモンスターズ Core Creature Impact オベリスクの巨神兵 フィギュア」（入荷カレンダー/入荷予定）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Core Creature Impact ラーの翼神竜",
+      "price": "1200",
+      "update_date": "2026/12/03",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "遊☆戯☆王 デュエルモンスターズ Core Creature Impact ラーの翼神竜 フィギュア",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "遊☆戯☆王",
+          "デュエルモンスターズ",
+          "フィギュア"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「遊☆戯☆王 デュエルモンスターズ Core Creature Impact ラーの翼神竜 フィギュア」（入荷カレンダー/入荷予定）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ムチュート 博麗霊夢",
+      "price": "1000",
+      "update_date": "2026/12/03",
+      "model_number": "21762",
+      "_check": {
+        "status": "unknown",
+        "ref": "東方Project ムチュートフィギュア -博麗霊夢-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "東方project",
+          "ムチュートフィギュア"
+        ],
+        "suggestion": "",
+        "reason": "参照名「東方Project ムチュートフィギュア -博麗霊夢-」と比べて商品名に足りない部分が多いので、別の商品の可能性があります"
+      }
+    },
+    {
+      "name": "ムチュート 霧雨魔理沙",
+      "price": "1000",
+      "update_date": "2026/12/03",
+      "model_number": "21914",
+      "_check": {
+        "status": "unknown",
+        "ref": "東方Project ムチュートフィギュア -霧雨魔理沙-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "東方project",
+          "ムチュートフィギュア"
+        ],
+        "suggestion": "",
+        "reason": "参照名「東方Project ムチュートフィギュア -霧雨魔理沙-」と比べて商品名に足りない部分が多いので、別の商品の可能性があります"
+      }
+    },
+    {
+      "name": "XStellar ノゾミ",
+      "price": "1100",
+      "update_date": "2026/12/03",
+      "model_number": "1126567",
+      "_check": {
+        "status": "suspect",
+        "ref": "Xstellar 乙骨憂太",
+        "source": "登録済み/sheet1",
+        "score": 0.727,
+        "unmatched": [
+          "ノゾミ"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "「ノゾミ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "XStellar ヒカリ",
+      "price": "1100",
+      "update_date": "2026/12/03",
+      "model_number": "1126569",
+      "_check": {
+        "status": "suspect",
+        "ref": "Xstellar 乙骨憂太",
+        "source": "登録済み/sheet1",
+        "score": 0.727,
+        "unmatched": [
+          "ヒカリ"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "「ヒカリ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Desktop Cute ルイズ 巫女服 ver.",
+      "price": "800",
+      "update_date": "2026/12/03",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "ゼロの使い魔 Desktop Cute フィギュア ルイズ ~巫女服ver.~",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "ゼロの使い魔",
+          "フィギュア"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「ゼロの使い魔 Desktop Cute フィギュア ルイズ ~巫女服ver.~」（入荷カレンダー/入荷予定）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta ナナチ 夢見る食卓",
+      "price": "1000",
+      "update_date": "2026/12/03",
+      "model_number": "1124075",
+      "_check": {
+        "status": "suspect",
+        "ref": "Luminasta 脹相",
+        "source": "登録済み/sheet1",
+        "score": 0.529,
+        "unmatched": [
+          "ナナチ",
+          "夢見る食卓"
+        ],
+        "missing": [
+          "脹相"
+        ],
+        "suggestion": "",
+        "reason": "「ナナチ」「夢見る食卓」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Luminasta 宮本武蔵",
+      "price": "900",
+      "update_date": "2026/12/03",
+      "model_number": "1123274",
+      "_check": {
+        "status": "verified",
+        "ref": "刃牙道 Luminasta -宮本武蔵-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "刃牙道"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「刃牙道 Luminasta -宮本武蔵-」（入荷カレンダー/入荷予定）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "SOFVIMATES リザードン",
+      "price": "900",
+      "update_date": "2026/12/03",
+      "model_number": "2832671",
+      "_check": {
+        "status": "verified",
+        "ref": "ポケットモンスター SOFVIMATES ~リザードン~",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "ポケットモンスター"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「ポケットモンスター SOFVIMATES ~リザードン~」（入荷カレンダー/入荷予定）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    }
+  ],
+  "auto_checked_at": "2026/12/05 10:08"
+}
