@@ -1,0 +1,31 @@
+{
+  "tweet_id": "2129138738223820870_1",
+  "original_tweet_id": "2129138738223820870",
+  "store": "ムーラン本店",
+  "text": "🔥買取目標数達成🔥\n\n呪術廻戦 『FIGURIZMα 宿儺』\n\n目標数達成しました🙇‍♀️\nたくさんのお持ち込みありがとうございました❣\n\nお値段は変わってしまいますが、引き続きお持ち込みお待ちしています❣\n\n#ムーラン本店買取 https://t.co/prQoPMCxSl",
+  "image_file": "2129138738223820870_1.jpg",
+  "tweet_url": "https://x.com/MulanAkiba1Fkai/status/2129138738223820870",
+  "posted_at": "2026/12/05 18:00",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "FIGURIZMα 宿儺",
+      "price": "3200",
+      "update_date": "2026/11/30",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "FIGURIZMα 宿儺",
+        "source": "ポスト本文",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「FIGURIZMα 宿儺」（ポスト本文）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    }
+  ],
+  "auto_checked_at": "2026/12/06 03:11"
+}
