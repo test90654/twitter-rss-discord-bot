@@ -1,0 +1,1543 @@
+{
+  "tweet_id": "2128077841619456103_2",
+  "original_tweet_id": "2128077841619456103",
+  "store": "ムラ中",
+  "text": "📢12/2更新📢\n『ワンピース』プライズフィギュア買取速報です🏴‍☠️✨️\n有効期限は2026年12月17日迄💨\n\n※査定日に応じて店頭優先になります\n※予告なく終了している場合がございます\n\n皆様のお持込みをお待ちしております🙇\n\n#ムラ中買取 https://t.co/kwIcPkJFbc",
+  "image_file": "2128077841619456103_2.jpg",
+  "tweet_url": "https://x.com/mulanakiba_chuo/status/2128077841619456103",
+  "posted_at": "2026/12/02 19:44",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "BATTLE RECORD COLLECTION ルフィ エッグヘッド",
+      "price": "1000",
+      "update_date": "2026/12/02",
+      "model_number": "2720094",
+      "_check": {
+        "status": "suspect",
+        "ref": "BATTLE RECORD COLLECTION ゾロ エッグヘッド",
+        "source": "登録済み/sheet1",
+        "score": 0.903,
+        "unmatched": [
+          "ルフィ"
+        ],
+        "missing": [
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "「ルフィ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "BATTLE RECORD COLLECTION ルフィII SP",
+      "price": "1000",
+      "update_date": "2026/12/02",
+      "model_number": "2750937",
+      "_check": {
+        "status": "verified",
+        "ref": "BATTLE RECORD COLLECTION ルフィII SP",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2750937 で登録済みの「BATTLE RECORD COLLECTION ルフィII SP」と一致"
+      },
+      "_ocr_name": "BATTLE RECORD COLLECTION ルフィ II SP",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BATTLE RECORD COLLECTION ギア5 ルフィ SP",
+      "price": "900",
+      "update_date": "2026/12/02",
+      "model_number": "2800813",
+      "_check": {
+        "status": "verified",
+        "ref": "BATTLE RECORD COLLECTION ギア5 ルフィ SP",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2800813 で登録済みの「BATTLE RECORD COLLECTION ギア5 ルフィ SP」と一致"
+      },
+      "_ocr_name": "BATTLE RECORD COLLECTION ギア 5 ルフィ SP",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BATTLE RECORD COLLECTION ギア5 ルフィ II",
+      "price": "900",
+      "update_date": "2026/12/02",
+      "model_number": "2764096",
+      "_check": {
+        "status": "verified",
+        "ref": "BATTLE RECORD COLLECTION ギア5 ルフィ II",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2764096 で登録済みの「BATTLE RECORD COLLECTION ギア5 ルフィ II」と一致"
+      },
+      "_ocr_name": "BATTLE RECORD COLLECTION ギア 5 ルフィ II",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BATTLE RECORD COLLECTION サンジ II",
+      "price": "800",
+      "update_date": "2026/12/02",
+      "model_number": "2752434",
+      "_check": {
+        "status": "suspect",
+        "ref": "BATTLE RECORD COLLECTION ロー II",
+        "source": "登録済み/sheet1",
+        "score": 0.889,
+        "unmatched": [
+          "サンジ"
+        ],
+        "missing": [
+          "ロー"
+        ],
+        "suggestion": "",
+        "reason": "「サンジ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "BATTLE RECORD COLLECTION ナミ",
+      "price": "1200",
+      "update_date": "2026/12/02",
+      "model_number": "2720095",
+      "_check": {
+        "status": "verified",
+        "ref": "BATTLE RECORD COLLECTION ナミ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2720095 で登録済みの「BATTLE RECORD COLLECTION ナミ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "WCF ログストーリーズ ルフィ & シャンクス",
+      "price": "1500",
+      "update_date": "2026/12/02",
+      "model_number": "2650587",
+      "_check": {
+        "status": "verified",
+        "ref": "WCF ログストーリーズ ルフィ & シャンクス",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "wcf"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2650587 で登録済みの「WCF ログストーリーズ ルフィ & シャンクス」と一致"
+      },
+      "_ocr_name": "ログストーリーズ ルフィ & シャンクス",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ログストーリーズ ルフィ VS 近海の主",
+      "price": "800",
+      "update_date": "2026/12/02",
+      "model_number": "2650622",
+      "_check": {
+        "status": "suspect",
+        "ref": "WCF ログストーリーズ ルフィ & シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.647,
+        "unmatched": [
+          "VS",
+          "近海の主"
+        ],
+        "missing": [
+          "wcf",
+          "シャンクス"
+        ],
+        "suggestion": "",
+        "reason": "「VS」「近海の主」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ログストーリーズ ルフィ & ゾロ",
+      "price": "900",
+      "update_date": "2026/12/02",
+      "model_number": "2650620",
+      "_check": {
+        "status": "suspect",
+        "ref": "WCF ログストーリーズ ルフィ & シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.846,
+        "unmatched": [
+          "ゾロ"
+        ],
+        "missing": [
+          "wcf",
+          "シャンクス"
+        ],
+        "suggestion": "",
+        "reason": "「ゾロ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ログストーリーズ ゾロ VS ミホーク",
+      "price": "1000",
+      "update_date": "2026/12/02",
+      "model_number": "2650623",
+      "_check": {
+        "status": "suspect",
+        "ref": "WFC ログストーリーズ チョッパー",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "ゾロ",
+          "VS",
+          "ミホーク"
+        ],
+        "missing": [
+          "wfc",
+          "チョッパー"
+        ],
+        "suggestion": "",
+        "reason": "「ゾロ」「VS」「ミホーク」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ログストーリーズ ルフィ & ナミ",
+      "price": "800",
+      "update_date": "2026/12/02",
+      "model_number": "2704760",
+      "_check": {
+        "status": "suspect",
+        "ref": "WCF ログストーリーズ ルフィ & シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.846,
+        "unmatched": [
+          "ナミ"
+        ],
+        "missing": [
+          "wcf",
+          "シャンクス"
+        ],
+        "suggestion": "",
+        "reason": "「ナミ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ログストーリーズ ルフィ VS アーロン",
+      "price": "600",
+      "update_date": "2026/12/02",
+      "model_number": "2704761",
+      "_check": {
+        "status": "suspect",
+        "ref": "WCF ログストーリーズ ルフィ & シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.647,
+        "unmatched": [
+          "VS",
+          "アーロン"
+        ],
+        "missing": [
+          "wcf",
+          "シャンクス"
+        ],
+        "suggestion": "",
+        "reason": "「VS」「アーロン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ログストーリーズ ルフィ & エース",
+      "price": "1000",
+      "update_date": "2026/12/02",
+      "model_number": "2720318",
+      "_check": {
+        "status": "suspect",
+        "ref": "WCF ログストーリーズ ルフィ & シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.786,
+        "unmatched": [
+          "エース"
+        ],
+        "missing": [
+          "wcf",
+          "シャンクス"
+        ],
+        "suggestion": "",
+        "reason": "「エース」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "BATTLE RECORD COLLECTION シャンクス",
+      "price": "900",
+      "update_date": "2026/12/02",
+      "model_number": "2712789",
+      "_check": {
+        "status": "verified",
+        "ref": "BATTLE RECORD COLLECTION シャンクス",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2712789 で登録済みの「BATTLE RECORD COLLECTION シャンクス」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BATTLE RECORD COLLECTION シャンクス SP",
+      "price": "1100",
+      "update_date": "2026/12/02",
+      "model_number": "2791311",
+      "_check": {
+        "status": "verified",
+        "ref": "BATTLE RECORD COLLECTION シャンクス SP",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2791311 で登録済みの「BATTLE RECORD COLLECTION シャンクス SP」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BATTLE RECORD COLLECTION ロー II",
+      "price": "1000",
+      "update_date": "2026/12/02",
+      "model_number": "2712830",
+      "_check": {
+        "status": "verified",
+        "ref": "BATTLE RECORD COLLECTION ロー II",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2712830 で登録済みの「BATTLE RECORD COLLECTION ロー II」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BATTLE RECORD COLLECTION ティーチ",
+      "price": "1000",
+      "update_date": "2026/12/02",
+      "model_number": "2712788",
+      "_check": {
+        "status": "verified",
+        "ref": "BATTLE RECORD COLLECTION ティーチ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2712788 で登録済みの「BATTLE RECORD COLLECTION ティーチ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BATTLE RECORD COLLECTION ゴール・D・ロジャー",
+      "price": "800",
+      "update_date": "2026/12/02",
+      "model_number": "2786974",
+      "_check": {
+        "status": "verified",
+        "ref": "BATTLE RECORD COLLECTION ゴール・D・ロジャー",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2786974 で登録済みの「BATTLE RECORD COLLECTION ゴール・D・ロジャー」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BATTLE RECORD COLLECTION ガープ",
+      "price": "800",
+      "update_date": "2026/12/02",
+      "model_number": "2764094",
+      "_check": {
+        "status": "verified",
+        "ref": "BATTLE RECORD COLLECTION ガープ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2764094 で登録済みの「BATTLE RECORD COLLECTION ガープ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BATTLE RECORD COLLECTION ハンコック",
+      "price": "800",
+      "update_date": "2026/12/02",
+      "model_number": "2704310",
+      "_check": {
+        "status": "verified",
+        "ref": "BATTLE RECORD COLLECTION ハンコック",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2704310 で登録済みの「BATTLE RECORD COLLECTION ハンコック」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BATTLE RECORD COLLECTION クロコダイル",
+      "price": "800",
+      "update_date": "2026/12/02",
+      "model_number": "2704308",
+      "_check": {
+        "status": "verified",
+        "ref": "BATTLE RECORD COLLECTION クロコダイル",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2704308 で登録済みの「BATTLE RECORD COLLECTION クロコダイル」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "THE 出航 ナミ ver.EGGHEAD",
+      "price": "1000",
+      "update_date": "2026/12/02",
+      "model_number": "2751539",
+      "_check": {
+        "status": "suspect",
+        "ref": "THE 出航 サンジ ver.EGGHEAD",
+        "source": "登録済み/sheet1",
+        "score": 0.889,
+        "unmatched": [
+          "ナミ"
+        ],
+        "missing": [
+          "サンジ"
+        ],
+        "suggestion": "",
+        "reason": "「ナミ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "THE 出航 ロビン",
+      "price": "1000",
+      "update_date": "2026/12/02",
+      "model_number": "2650635",
+      "_check": {
+        "status": "verified",
+        "ref": "THE 出航 ロビン",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2650635 で登録済みの「THE 出航 ロビン」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "THE 出航 ロビン ver.EGGHEAD",
+      "price": "1000",
+      "update_date": "2026/12/02",
+      "model_number": "2751550",
+      "_check": {
+        "status": "verified",
+        "ref": "THE 出航 ロビン ver.EGGHEAD",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2751550 で登録済みの「THE 出航 ロビン ver.EGGHEAD」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "THE 出航 ロギアサボ",
+      "price": "1000",
+      "update_date": "2026/12/02",
+      "model_number": "2764321",
+      "_check": {
+        "status": "verified",
+        "ref": "THE 出航 ロギアサボ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2764321 で登録済みの「THE 出航 ロギアサボ」と一致"
+      },
+      "_ocr_name": "THE 出航 ロギア サボ",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "THE 出航 ロギア エース",
+      "price": "1400",
+      "update_date": "2026/12/02",
+      "model_number": "2809569",
+      "_check": {
+        "status": "verified",
+        "ref": "THE 出航 ロギア エース",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2809569 で登録済みの「THE 出航 ロギア エース」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "THE 出航 シャンクス",
+      "price": "800",
+      "update_date": "2026/12/02",
+      "model_number": "2704834",
+      "_check": {
+        "status": "suspect",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "シャンクス"
+        ],
+        "missing": [
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "「シャンクス」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "THE 出航 クロコダイル",
+      "price": "1000",
+      "update_date": "2026/12/02",
+      "model_number": "2720282",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.455,
+        "unmatched": [
+          "クロコダイル"
+        ],
+        "missing": [
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "THE 出航 ミホーク",
+      "price": "800",
+      "update_date": "2026/12/02",
+      "model_number": "2720281",
+      "_check": {
+        "status": "verified",
+        "ref": "THE 出航 ミホーク",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2720281 で登録済みの「THE 出航 ミホーク」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "THE 出航 サカズキ",
+      "price": "1200",
+      "update_date": "2026/12/02",
+      "model_number": "2776602",
+      "_check": {
+        "status": "suspect",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.556,
+        "unmatched": [
+          "サカズキ"
+        ],
+        "missing": [
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "「サカズキ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "THE 出航 ボルサリーノ",
+      "price": "1200",
+      "update_date": "2026/12/02",
+      "model_number": "2776601",
+      "_check": {
+        "status": "verified",
+        "ref": "THE 出航 ボルサリーノ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2776601 で登録済みの「THE 出航 ボルサリーノ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "THE 出航 クザン",
+      "price": "900",
+      "update_date": "2026/12/02",
+      "model_number": "2776603",
+      "_check": {
+        "status": "suspect",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.625,
+        "unmatched": [
+          "クザン"
+        ],
+        "missing": [
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "「クザン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "戦光絶景 ギア 5 ルフィ",
+      "price": "600",
+      "update_date": "2026/12/02",
+      "model_number": "2696215",
+      "_check": {
+        "status": "suspect",
+        "ref": "Grandista ギア5 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.6,
+        "unmatched": [
+          "戦光絶景"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "「戦光絶景」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "戦光絶景 ルッチ 覚醒フォルム",
+      "price": "1100",
+      "update_date": "2026/12/02",
+      "model_number": "2696216",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "戦光絶景 トラファルガー・ロー",
+      "price": "900",
+      "update_date": "2026/12/02",
+      "model_number": "2712831",
+      "_check": {
+        "status": "unknown",
+        "ref": "KING OF ARTIST ロー II",
+        "source": "登録済み/sheet1",
+        "score": 0.154,
+        "unmatched": [
+          "戦光絶景",
+          "トラファルガー"
+        ],
+        "missing": [
+          "king",
+          "of",
+          "artist",
+          "ii"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ログストーリーズ ルフィ VS 近海の主",
+      "price": "800",
+      "update_date": "2026/12/02",
+      "model_number": "2650622",
+      "_check": {
+        "status": "suspect",
+        "ref": "WCF ログストーリーズ ルフィ & シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.647,
+        "unmatched": [
+          "VS",
+          "近海の主"
+        ],
+        "missing": [
+          "wcf",
+          "シャンクス"
+        ],
+        "suggestion": "",
+        "reason": "「VS」「近海の主」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ログストーリーズ ルフィ & ゾロ",
+      "price": "900",
+      "update_date": "2026/12/02",
+      "model_number": "2650620",
+      "_check": {
+        "status": "suspect",
+        "ref": "WCF ログストーリーズ ルフィ & シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.846,
+        "unmatched": [
+          "ゾロ"
+        ],
+        "missing": [
+          "wcf",
+          "シャンクス"
+        ],
+        "suggestion": "",
+        "reason": "「ゾロ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ログストーリーズ ゾロ VS ミホーク",
+      "price": "1000",
+      "update_date": "2026/12/02",
+      "model_number": "2650623",
+      "_check": {
+        "status": "suspect",
+        "ref": "WFC ログストーリーズ チョッパー",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "ゾロ",
+          "VS",
+          "ミホーク"
+        ],
+        "missing": [
+          "wfc",
+          "チョッパー"
+        ],
+        "suggestion": "",
+        "reason": "「ゾロ」「VS」「ミホーク」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ログストーリーズ ルフィ & ナミ",
+      "price": "800",
+      "update_date": "2026/12/02",
+      "model_number": "2704760",
+      "_check": {
+        "status": "suspect",
+        "ref": "WCF ログストーリーズ ルフィ & シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.846,
+        "unmatched": [
+          "ナミ"
+        ],
+        "missing": [
+          "wcf",
+          "シャンクス"
+        ],
+        "suggestion": "",
+        "reason": "「ナミ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ログストーリーズ ルフィ VS アーロン",
+      "price": "600",
+      "update_date": "2026/12/02",
+      "model_number": "2704761",
+      "_check": {
+        "status": "suspect",
+        "ref": "WCF ログストーリーズ ルフィ & シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.647,
+        "unmatched": [
+          "VS",
+          "アーロン"
+        ],
+        "missing": [
+          "wcf",
+          "シャンクス"
+        ],
+        "suggestion": "",
+        "reason": "「VS」「アーロン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ログストーリーズ ルフィ & エース",
+      "price": "1000",
+      "update_date": "2026/12/02",
+      "model_number": "2720318",
+      "_check": {
+        "status": "suspect",
+        "ref": "WCF ログストーリーズ ルフィ & シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.786,
+        "unmatched": [
+          "エース"
+        ],
+        "missing": [
+          "wcf",
+          "シャンクス"
+        ],
+        "suggestion": "",
+        "reason": "「エース」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ログストーリーズ ルフィ & エネル",
+      "price": "800",
+      "update_date": "2026/12/02",
+      "model_number": "2741482",
+      "_check": {
+        "status": "suspect",
+        "ref": "WCF ログストーリーズ ルフィ & シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.786,
+        "unmatched": [
+          "エネル"
+        ],
+        "missing": [
+          "wcf",
+          "シャンクス"
+        ],
+        "suggestion": "",
+        "reason": "「エネル」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ログストーリーズ ルフィ & ブルック",
+      "price": "1200",
+      "update_date": "2026/12/02",
+      "model_number": "2752954",
+      "_check": {
+        "status": "suspect",
+        "ref": "WCF ログストーリーズ ルフィ & シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.733,
+        "unmatched": [
+          "ブルック"
+        ],
+        "missing": [
+          "wcf",
+          "シャンクス"
+        ],
+        "suggestion": "",
+        "reason": "「ブルック」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ログストーリーズ ゾロ & サンジ",
+      "price": "1200",
+      "update_date": "2026/12/02",
+      "model_number": "2752953",
+      "_check": {
+        "status": "suspect",
+        "ref": "WFC ログストーリーズ チョッパー",
+        "source": "登録済み/sheet1",
+        "score": 0.615,
+        "unmatched": [
+          "ゾロ",
+          "サンジ"
+        ],
+        "missing": [
+          "wfc",
+          "チョッパー"
+        ],
+        "suggestion": "",
+        "reason": "「ゾロ」「サンジ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "WFC ログストーリーズ チョッパー",
+      "price": "1200",
+      "update_date": "2026/12/02",
+      "model_number": "2704762",
+      "_check": {
+        "status": "verified",
+        "ref": "WFC ログストーリーズ チョッパー",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "wfc"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2704762 で登録済みの「WFC ログストーリーズ チョッパー」と一致"
+      },
+      "_ocr_name": "ログストーリーズ チョッパー",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ログストーリーズ ルフィ & メリー号",
+      "price": "1000",
+      "update_date": "2026/12/02",
+      "model_number": "2713408",
+      "_check": {
+        "status": "suspect",
+        "ref": "WCF ログストーリーズ ルフィ & シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.733,
+        "unmatched": [
+          "メリー号"
+        ],
+        "missing": [
+          "wcf",
+          "シャンクス"
+        ],
+        "suggestion": "",
+        "reason": "「メリー号」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ログストーリーズ ルフィ & ロビン",
+      "price": "1000",
+      "update_date": "2026/12/02",
+      "model_number": "2713407",
+      "_check": {
+        "status": "suspect",
+        "ref": "WCF ログストーリーズ ルフィ & シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.786,
+        "unmatched": [
+          "ロビン"
+        ],
+        "missing": [
+          "wcf",
+          "シャンクス"
+        ],
+        "suggestion": "",
+        "reason": "「ロビン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ログストーリーズ エース vs ティーチ",
+      "price": "800",
+      "update_date": "2026/12/02",
+      "model_number": "2752952",
+      "_check": {
+        "status": "unknown",
+        "ref": "WFC ログストーリーズ チョッパー",
+        "source": "登録済み/sheet1",
+        "score": 0.471,
+        "unmatched": [
+          "エース",
+          "vs",
+          "ティーチ"
+        ],
+        "missing": [
+          "wfc",
+          "チョッパー"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SOFVIMATES チョッパー",
+      "price": "1800",
+      "update_date": "2026/12/02",
+      "model_number": "2729351",
+      "_check": {
+        "status": "suspect",
+        "ref": "SOFVIMATES コン",
+        "source": "登録済み/sheet1",
+        "score": 0.667,
+        "unmatched": [
+          "チョッパー"
+        ],
+        "missing": [
+          "コン"
+        ],
+        "suggestion": "",
+        "reason": "「チョッパー」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "SOFVIMATES チョッパー アラバスタ ver.",
+      "price": "1800",
+      "update_date": "2026/12/02",
+      "model_number": "2732335",
+      "_check": {
+        "status": "unknown",
+        "ref": "SOFVIMATES コン",
+        "source": "登録済み/sheet1",
+        "score": 0.417,
+        "unmatched": [
+          "チョッパー",
+          "アラバスタ",
+          "ver."
+        ],
+        "missing": [
+          "コン"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SOFVIMATES チョッパー 魚人島 ver.",
+      "price": "1800",
+      "update_date": "2026/12/02",
+      "model_number": "2729352",
+      "_check": {
+        "status": "unknown",
+        "ref": "SOFVIMATES コン",
+        "source": "登録済み/sheet1",
+        "score": 0.455,
+        "unmatched": [
+          "チョッパー",
+          "魚人島",
+          "ver."
+        ],
+        "missing": [
+          "コン"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SOFVIMATES チョッパー エッグヘッド ver.",
+      "price": "1800",
+      "update_date": "2026/12/02",
+      "model_number": "2701930",
+      "_check": {
+        "status": "unknown",
+        "ref": "SOFVIMATES コン",
+        "source": "登録済み/sheet1",
+        "score": 0.4,
+        "unmatched": [
+          "チョッパー",
+          "エッグヘッド",
+          "ver."
+        ],
+        "missing": [
+          "コン"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SOFVIMATES チョッパー ゾウ ver.",
+      "price": "1500",
+      "update_date": "2026/12/02",
+      "model_number": "2746433",
+      "_check": {
+        "status": "unknown",
+        "ref": "SOFVIMATES コン",
+        "source": "登録済み/sheet1",
+        "score": 0.476,
+        "unmatched": [
+          "チョッパー",
+          "ゾウ",
+          "ver."
+        ],
+        "missing": [
+          "コン"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SOFVIMATES チョッパー お風呂上がり ver.",
+      "price": "2000",
+      "update_date": "2026/12/02",
+      "model_number": "2764103",
+      "_check": {
+        "status": "unknown",
+        "ref": "SOFVIMATES コン",
+        "source": "登録済み/sheet1",
+        "score": 0.4,
+        "unmatched": [
+          "チョッパー",
+          "お風呂上がり",
+          "ver."
+        ],
+        "missing": [
+          "コン"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SOFVIMATES チョッパー ドレスローザ ver.",
+      "price": "1200",
+      "update_date": "2026/12/02",
+      "model_number": "2748079",
+      "_check": {
+        "status": "unknown",
+        "ref": "SOFVIMATES コン",
+        "source": "登録済み/sheet1",
+        "score": 0.4,
+        "unmatched": [
+          "チョッパー",
+          "ドレスローザ",
+          "ver."
+        ],
+        "missing": [
+          "コン"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SOFVIMATES おおきなチョッパードラム王国 ver.",
+      "price": "1600",
+      "update_date": "2026/12/02",
+      "model_number": "2785111",
+      "_check": {
+        "status": "unknown",
+        "ref": "SOFVIMATES コン",
+        "source": "登録済み/sheet1",
+        "score": 0.357,
+        "unmatched": [
+          "おおきなチョッパードラム王国",
+          "ver."
+        ],
+        "missing": [
+          "コン"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SOFVIMATES ゴールデン電伝虫",
+      "price": "1000",
+      "update_date": "2026/12/02",
+      "model_number": "2764102",
+      "_check": {
+        "status": "suspect",
+        "ref": "SOFVIMATES コン",
+        "source": "登録済み/sheet1",
+        "score": 0.556,
+        "unmatched": [
+          "ゴールデン電伝虫"
+        ],
+        "missing": [
+          "コン"
+        ],
+        "suggestion": "",
+        "reason": "「ゴールデン電伝虫」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "SOFVIMATES ベポ",
+      "price": "900",
+      "update_date": "2026/12/02",
+      "model_number": "2732336",
+      "_check": {
+        "status": "suspect",
+        "ref": "SOFVIMATES コン",
+        "source": "登録済み/sheet1",
+        "score": 0.833,
+        "unmatched": [
+          "ベポ"
+        ],
+        "missing": [
+          "コン"
+        ],
+        "suggestion": "",
+        "reason": "「ベポ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "SOFVIMATES おおきな ラブーン",
+      "price": "1500",
+      "update_date": "2026/12/02",
+      "model_number": "2789600",
+      "_check": {
+        "status": "suspect",
+        "ref": "おおきな SOFVIMATES ポチタは泣きながら〜",
+        "source": "登録済み/sheet1",
+        "score": 0.778,
+        "unmatched": [
+          "ラブーン"
+        ],
+        "missing": [
+          "ポチタは泣きながら"
+        ],
+        "suggestion": "",
+        "reason": "「ラブーン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "バンプレくじ PREMIUM ルフィ ブラシカラー",
+      "price": "9000",
+      "update_date": "2026/12/02",
+      "model_number": "2818228",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.136,
+        "unmatched": [
+          "バンプレくじ",
+          "PREMIUM",
+          "ブラシカラー"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "バンプレくじ PREMIUM ルフィ アニメカラー",
+      "price": "7500",
+      "update_date": "2026/12/02",
+      "model_number": "2818228",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.136,
+        "unmatched": [
+          "バンプレくじ",
+          "PREMIUM",
+          "アニメカラー"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "バンプレくじ PREMIUM ルフィ メタリックカラー",
+      "price": "15000",
+      "update_date": "2026/12/02",
+      "model_number": "2818228",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.125,
+        "unmatched": [
+          "バンプレくじ",
+          "PREMIUM",
+          "メタリックカラー"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "戦光絶景 ティーチ",
+      "price": "800",
+      "update_date": "2026/12/02",
+      "model_number": "2712832",
+      "_check": {
+        "status": "suspect",
+        "ref": "Grandista ティーチ",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "戦光絶景"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "「戦光絶景」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "戦光絶景 ルフィ (ギア5)",
+      "price": "800",
+      "update_date": "2026/12/02",
+      "model_number": "2784757",
+      "_check": {
+        "status": "suspect",
+        "ref": "Grandista ギア5 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.6,
+        "unmatched": [
+          "戦光絶景"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "「戦光絶景」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "戦光絶景 ボニー",
+      "price": "700",
+      "update_date": "2026/12/02",
+      "model_number": "2784758",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "戦光絶景 ドリー",
+      "price": "600",
+      "update_date": "2026/12/02",
+      "model_number": "2784759",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "戦光絶景 ブロギー",
+      "price": "600",
+      "update_date": "2026/12/02",
+      "model_number": "2784780",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "戦光絶景 ゾロ EGGHEAD ver.",
+      "price": "1200",
+      "update_date": "2026/12/02",
+      "model_number": "2761770",
+      "_check": {
+        "status": "suspect",
+        "ref": "THE 出航 サンジ ver.EGGHEAD",
+        "source": "登録済み/sheet1",
+        "score": 0.647,
+        "unmatched": [
+          "戦光絶景",
+          "ゾロ"
+        ],
+        "missing": [
+          "the",
+          "出航",
+          "サンジ",
+          "ver.egghead"
+        ],
+        "suggestion": "",
+        "reason": "「戦光絶景」「ゾロ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ワールドコレクタブルフィギュア SPECIAL ギア5 ルフィ",
+      "price": "800",
+      "update_date": "2026/12/02",
+      "model_number": "2734899",
+      "_check": {
+        "status": "suspect",
+        "ref": "ワンピース ワールドコレクタブルフィギュア SPECIAL 赤髪海賊団",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.893,
+        "unmatched": [
+          "ギア",
+          "5"
+        ],
+        "missing": [
+          "ワンピース",
+          "赤髪海賊団"
+        ],
+        "suggestion": "ワールドコレクタブルフィギュア SPECIAL ギュア5 ルフィ",
+        "reason": "「ギア」「5」が参照名に見当たりません（候補: ギア→ギュア）"
+      }
+    },
+    {
+      "name": "バンプレくじ PREMIUM ゾロ ブラシカラー",
+      "price": "9000",
+      "update_date": "2026/12/02",
+      "model_number": "2786991",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.095,
+        "unmatched": [
+          "バンプレくじ",
+          "PREMIUM",
+          "ブラシカラー"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "バンプレくじ PREMIUM ゾロ アニメカラー",
+      "price": "5000",
+      "update_date": "2026/12/02",
+      "model_number": "2786991",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.095,
+        "unmatched": [
+          "バンプレくじ",
+          "PREMIUM",
+          "アニメカラー"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "バンプレくじ PREMIUM ゾロ メタリックカラー",
+      "price": "14000",
+      "update_date": "2026/12/02",
+      "model_number": "2786991",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.087,
+        "unmatched": [
+          "バンプレくじ",
+          "PREMIUM",
+          "メタリックカラー"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "バンプレくじ PREMIUM シャンクス ブラシカラー",
+      "price": "11000",
+      "update_date": "2026/12/02",
+      "model_number": "2715271",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.208,
+        "unmatched": [
+          "バンプレくじ",
+          "PREMIUM",
+          "ブラシカラー"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "バンプレくじ PREMIUM シャンクス アニメカラー",
+      "price": "11000",
+      "update_date": "2026/12/02",
+      "model_number": "2715271",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.208,
+        "unmatched": [
+          "バンプレくじ",
+          "PREMIUM",
+          "アニメカラー"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "バンプレくじ PREMIUM シャンクス メタリックカラー",
+      "price": "15000",
+      "update_date": "2026/12/02",
+      "model_number": "2715271",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.192,
+        "unmatched": [
+          "バンプレくじ",
+          "PREMIUM",
+          "メタリックカラー"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    }
+  ],
+  "auto_checked_at": "2026/12/05 18:39"
+}

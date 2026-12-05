@@ -1,0 +1,1525 @@
+{
+  "tweet_id": "2128077841619456103_3",
+  "original_tweet_id": "2128077841619456103",
+  "store": "ムラ中",
+  "text": "📢12/2更新📢\n『ワンピース』プライズフィギュア買取速報です🏴‍☠️✨️\n有効期限は2026年12月17日迄💨\n\n※査定日に応じて店頭優先になります\n※予告なく終了している場合がございます\n\n皆様のお持込みをお待ちしております🙇\n\n#ムラ中買取 https://t.co/kwIcPkJFbc",
+  "image_file": "2128077841619456103_3.jpg",
+  "tweet_url": "https://x.com/mulanakiba_chuo/status/2128077841619456103",
+  "posted_at": "2026/12/02 19:44",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "エルバフ編 GIANT BASH!! Vol.2 ラストワン賞 軍子宮",
+      "price": "3800",
+      "update_date": "2026/12/02",
+      "model_number": "68195",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.214,
+        "unmatched": [
+          "エルバフ編",
+          "GIANT",
+          "BASH",
+          "Vol.2",
+          "軍子宮"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "エルバフ編 GIANT BASH!! Vol.1 ラストワン賞 ロキ",
+      "price": "10000",
+      "update_date": "2026/12/02",
+      "model_number": "68193",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.222,
+        "unmatched": [
+          "エルバフ編",
+          "GIANT",
+          "BASH",
+          "Vol.1",
+          "ロキ"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "EX 悪魔を宿す者達 vol.3 A賞 ルフィギア5",
+      "price": "6500",
+      "update_date": "2026/12/02",
+      "model_number": "67937",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.227,
+        "unmatched": [
+          "EX",
+          "悪魔を宿す者達",
+          "A賞",
+          "ルフィギア",
+          "5"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "メモリーオブヒロインズ Devil's night A賞 ハンコック",
+      "price": "5500",
+      "update_date": "2026/12/02",
+      "model_number": "67829",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista ハンコック",
+        "source": "登録済み/sheet1",
+        "score": 0.179,
+        "unmatched": [
+          "メモリーオブヒロインズ",
+          "Devil",
+          "night",
+          "A賞"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "メモリーオブヒロインズ Devil's ndist A賞 ハンコック",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Unbreakable Law C賞 ロシナンテ",
+      "price": "5000",
+      "update_date": "2026/12/02",
+      "model_number": "67752",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.125,
+        "unmatched": [
+          "Unbreakable",
+          "Law",
+          "C賞",
+          "ロシナンテ"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "絶対的正義 A賞 サカズキ",
+      "price": "16000",
+      "update_date": "2026/12/02",
+      "model_number": "64283",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ レゼ篇 A賞 レゼ",
+        "source": "登録済み/sheet1",
+        "score": 0.182,
+        "unmatched": [
+          "絶対的正義",
+          "サカズキ"
+        ],
+        "missing": [
+          "一番くじ",
+          "レゼ篇",
+          "レゼ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "エルバフ編 GIANT BASH!! Vol.2 A賞 ゾロ",
+      "price": "1400",
+      "update_date": "2026/12/02",
+      "model_number": "68195",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.2 初音ミク (2種共通)",
+        "source": "登録済み/sheet1",
+        "score": 0.217,
+        "unmatched": [
+          "エルバフ編",
+          "GIANT",
+          "BASH",
+          "A賞",
+          "ゾロ"
+        ],
+        "missing": [
+          "初音ミク",
+          "種共通"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "エルバフ編 GIANT BASH!! Vol.2 B賞 サンジ",
+      "price": "2000",
+      "update_date": "2026/12/02",
+      "model_number": "68195",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.2 初音ミク (2種共通)",
+        "source": "登録済み/sheet1",
+        "score": 0.208,
+        "unmatched": [
+          "エルバフ編",
+          "GIANT",
+          "BASH",
+          "B賞",
+          "サンジ"
+        ],
+        "missing": [
+          "初音ミク",
+          "種共通"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "エルバフ編 GIANT BASH!! Vol.2 C賞 チョッパー",
+      "price": "1500",
+      "update_date": "2026/12/02",
+      "model_number": "68195",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.2 初音ミク (2種共通)",
+        "source": "登録済み/sheet1",
+        "score": 0.192,
+        "unmatched": [
+          "エルバフ編",
+          "GIANT",
+          "BASH",
+          "C賞",
+          "チョッパー"
+        ],
+        "missing": [
+          "初音ミク",
+          "種共通"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "エルバフ編 GIANT BASH!! Vol.2 D賞 ブロギー",
+      "price": "5500",
+      "update_date": "2026/12/02",
+      "model_number": "68195",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.2 初音ミク (2種共通)",
+        "source": "登録済み/sheet1",
+        "score": 0.2,
+        "unmatched": [
+          "エルバフ編",
+          "GIANT",
+          "BASH",
+          "D賞",
+          "ブロギー"
+        ],
+        "missing": [
+          "初音ミク",
+          "種共通"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "エルバフ編 GIANT BASH!! Vol.2 E賞 ギャバン",
+      "price": "2000",
+      "update_date": "2026/12/02",
+      "model_number": "68195",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.2 初音ミク (2種共通)",
+        "source": "登録済み/sheet1",
+        "score": 0.2,
+        "unmatched": [
+          "エルバフ編",
+          "GIANT",
+          "BASH",
+          "E賞",
+          "ギャバン"
+        ],
+        "missing": [
+          "初音ミク",
+          "種共通"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "匠ノ系譜 覇極 C賞 ゾロ",
+      "price": "3500",
+      "update_date": "2026/12/02",
+      "model_number": "64773",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.2,
+        "unmatched": [
+          "匠ノ系譜",
+          "覇極",
+          "C賞"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ロジャー海賊団 伝説の海賊 C賞 シャンクス（海賊見習い）",
+      "price": "1500",
+      "update_date": "2026/12/02",
+      "model_number": "64741",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.208,
+        "unmatched": [
+          "ロジャー海賊団",
+          "伝説の海賊",
+          "C賞",
+          "海賊見習い"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ロジャー海賊団 伝説の海賊 ラストワン賞 ゴールド・ロジャー",
+      "price": "7000",
+      "update_date": "2026/12/02",
+      "model_number": "64741",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.231,
+        "unmatched": [
+          "ロジャー海賊団",
+          "伝説の海賊",
+          "ゴールド",
+          "ロジャー"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Greatest Battle 偉大なる航路へ C賞 エネル",
+      "price": "1600",
+      "update_date": "2026/12/02",
+      "model_number": "64727",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.103,
+        "unmatched": [
+          "Greatest",
+          "Battle",
+          "偉大なる航路へ",
+          "C賞",
+          "エネル"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "エルバフ編 GIANT BASH!! Vol.1 C賞 ナミ",
+      "price": "2500",
+      "update_date": "2026/12/02",
+      "model_number": "68193",
+      "_check": {
+        "status": "unknown",
+        "ref": "DX フィギュア vol.1 ゴン",
+        "source": "登録済み/sheet1",
+        "score": 0.217,
+        "unmatched": [
+          "エルバフ編",
+          "GIANT",
+          "BASH",
+          "C賞",
+          "ナミ"
+        ],
+        "missing": [
+          "dx",
+          "フィギュア",
+          "ゴン"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ルフィ 冒険の記憶と未来への航路 A賞 ルフィ",
+      "price": "2200",
+      "update_date": "2026/12/02",
+      "model_number": "68090",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.3,
+        "unmatched": [
+          "冒険の記憶と未来への航路",
+          "A賞"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ルフィ 冒険の記憶と未来への航路 B賞 ルフィ (鼻ほじ)",
+      "price": "1600",
+      "update_date": "2026/12/02",
+      "model_number": "68090",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.261,
+        "unmatched": [
+          "冒険の記憶と未来への航路",
+          "B賞",
+          "鼻ほじ"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ルフィ 冒険の記憶と未来への航路 B賞 ルフィ (通常)",
+      "price": "1200",
+      "update_date": "2026/12/02",
+      "model_number": "68090",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.273,
+        "unmatched": [
+          "冒険の記憶と未来への航路",
+          "B賞",
+          "通常"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ルフィ 冒険の記憶と未来への航路 C賞 ルフィ",
+      "price": "2200",
+      "update_date": "2026/12/02",
+      "model_number": "68090",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.3,
+        "unmatched": [
+          "冒険の記憶と未来への航路",
+          "C賞"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ルフィ 冒険の記憶と未来への航路 D賞 ルフィ",
+      "price": "3500",
+      "update_date": "2026/12/02",
+      "model_number": "68090",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.3,
+        "unmatched": [
+          "冒険の記憶と未来への航路",
+          "D賞"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ルフィ 冒険の記憶と未来への航路 ラストワン賞 ルフィ",
+      "price": "3500",
+      "update_date": "2026/12/02",
+      "model_number": "68090",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.25,
+        "unmatched": [
+          "冒険の記憶と未来への航路",
+          "ラストワン賞"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "思い描く未来 C賞 エメト",
+      "price": "3500",
+      "update_date": "2026/12/02",
+      "model_number": "68057",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ C賞 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.182,
+        "unmatched": [
+          "思い描く未来",
+          "エメト"
+        ],
+        "missing": [
+          "一番くじ",
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "思い描く未来 ラストワン賞 ルフィ",
+      "price": "3500",
+      "update_date": "2026/12/02",
+      "model_number": "68057",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.4,
+        "unmatched": [
+          "思い描く未来",
+          "ルフィ"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "EX 悪魔を宿す者達 vol.3 B賞 チョッパー",
+      "price": "3500",
+      "update_date": "2026/12/02",
+      "model_number": "67937",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.238,
+        "unmatched": [
+          "EX",
+          "悪魔を宿す者達",
+          "B賞",
+          "チョッパー"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "EX 悪魔を宿す者達 vol.3 D賞 ブラックマリア",
+      "price": "2000",
+      "update_date": "2026/12/02",
+      "model_number": "67937",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.217,
+        "unmatched": [
+          "EX",
+          "悪魔を宿す者達",
+          "D賞",
+          "ブラックマリア"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "EX 悪魔を宿す者達 vol.3 ラストワン賞 センゴク",
+      "price": "9000",
+      "update_date": "2026/12/02",
+      "model_number": "67937",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.208,
+        "unmatched": [
+          "EX",
+          "悪魔を宿す者達",
+          "ラストワン賞",
+          "センゴク"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ドラマティックメモリーズ A賞 エース＆サボ＆ルフィ",
+      "price": "3500",
+      "update_date": "2026/12/02",
+      "model_number": "67951",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.136,
+        "unmatched": [
+          "ドラマティックメモリーズ",
+          "A賞",
+          "エース",
+          "サボ"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ドラマティックメモリーズ ラストワン賞 エース＆ルフィ",
+      "price": "4000",
+      "update_date": "2026/12/02",
+      "model_number": "67951",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.25,
+        "unmatched": [
+          "ドラマティックメモリーズ",
+          "エース",
+          "ルフィ"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "メモリーオブヒロインズ Devil's night B賞 ロビン",
+      "price": "4500",
+      "update_date": "2026/12/02",
+      "model_number": "67829",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ロビン",
+        "source": "登録済み/sheet1",
+        "score": 0.115,
+        "unmatched": [
+          "メモリーオブヒロインズ",
+          "Devil",
+          "night",
+          "B賞"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Greatest Battle 偉大なる航路へ ラストワン賞 2億V 雷神",
+      "price": "11000",
+      "update_date": "2026/12/02",
+      "model_number": "64727",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.171,
+        "unmatched": [
+          "The",
+          "Greatest",
+          "Battle",
+          "偉大なる航路へ",
+          "2",
+          "億V",
+          "雷神"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "メモリーオブヒロインズ A賞 ハンコック",
+      "price": "4800",
+      "update_date": "2026/12/02",
+      "model_number": "64702",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista ハンコック",
+        "source": "登録済み/sheet1",
+        "score": 0.278,
+        "unmatched": [
+          "メモリーオブヒロインズ",
+          "A賞"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "メモリーオブヒロインズ C賞 ペローナ",
+      "price": "5000",
+      "update_date": "2026/12/02",
+      "model_number": "64702",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ C賞 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.118,
+        "unmatched": [
+          "メモリーオブヒロインズ",
+          "ペローナ"
+        ],
+        "missing": [
+          "一番くじ",
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "メモリーオブヒロインズ ラストワン賞 ハンコック",
+      "price": "8000",
+      "update_date": "2026/12/02",
+      "model_number": "64702",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.273,
+        "unmatched": [
+          "メモリーオブヒロインズ",
+          "ハンコック"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "海賊王への道 A賞 モンキー・D・ルフィ",
+      "price": "2300",
+      "update_date": "2026/12/02",
+      "model_number": "64665",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.2,
+        "unmatched": [
+          "海賊王への道",
+          "A賞",
+          "モンキー"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "海賊王への道 B賞 モンキー・D・ルフィ ギア2",
+      "price": "10000",
+      "update_date": "2026/12/02",
+      "model_number": "64665",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.167,
+        "unmatched": [
+          "海賊王への道",
+          "B賞",
+          "モンキー",
+          "ギア",
+          "2"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "海賊王への道 C賞 モンキー・D・ルフィ ギア3",
+      "price": "2200",
+      "update_date": "2026/12/02",
+      "model_number": "64665",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.167,
+        "unmatched": [
+          "海賊王への道",
+          "C賞",
+          "モンキー",
+          "ギア",
+          "3"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "海賊王への道 D賞 モンキー・D・ルフィ ギア4",
+      "price": "3000",
+      "update_date": "2026/12/02",
+      "model_number": "64665",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.167,
+        "unmatched": [
+          "海賊王への道",
+          "D賞",
+          "モンキー",
+          "ギア",
+          "4"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "海賊王への道 ラストワン賞 モンキー・D・ルフィ ギア5",
+      "price": "6000",
+      "update_date": "2026/12/02",
+      "model_number": "64665",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.273,
+        "unmatched": [
+          "海賊王への道",
+          "モンキー",
+          "ルフィ",
+          "ギア",
+          "5"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "白ひげ海賊団～オヤジと息子たち～ A賞 エドワード・ニューゲート",
+      "price": "4500",
+      "update_date": "2026/12/02",
+      "model_number": "64475",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista エドワード・ニューゲート",
+        "source": "登録済み/sheet1",
+        "score": 0.407,
+        "unmatched": [
+          "白ひげ海賊団",
+          "オヤジと息子たち",
+          "A賞"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "白ひげ海賊団～オヤジと息子たち～ ラストワン賞 エドワード・ニューゲート",
+      "price": "5000",
+      "update_date": "2026/12/02",
+      "model_number": "64475",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista エドワード・ニューゲート",
+        "source": "登録済み/sheet1",
+        "score": 0.355,
+        "unmatched": [
+          "白ひげ海賊団",
+          "オヤジと息子たち",
+          "ラストワン賞"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "士魂ノ系譜 A賞 ロロノア・ゾロ",
+      "price": "4000",
+      "update_date": "2026/12/02",
+      "model_number": "64379",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.154,
+        "unmatched": [
+          "士魂ノ系譜",
+          "A賞",
+          "ロロノア"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "士魂ノ系譜 B賞 リューマ",
+      "price": "2500",
+      "update_date": "2026/12/02",
+      "model_number": "64379",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ B賞 七海建人",
+        "source": "登録済み/sheet1",
+        "score": 0.182,
+        "unmatched": [
+          "士魂ノ系譜",
+          "リューマ"
+        ],
+        "missing": [
+          "一番くじ",
+          "七海建人"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "士魂ノ系譜 C賞 ミホーク",
+      "price": "2600",
+      "update_date": "2026/12/02",
+      "model_number": "64379",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ミホーク",
+        "source": "登録済み/sheet1",
+        "score": 0.364,
+        "unmatched": [
+          "士魂ノ系譜",
+          "C賞"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "士魂ノ系譜 ラストワン賞 ゾロ",
+      "price": "4500",
+      "update_date": "2026/12/02",
+      "model_number": "64379",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.462,
+        "unmatched": [
+          "士魂ノ系譜",
+          "ゾロ"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "絶対的正義 B賞 ボルサリーノ",
+      "price": "5000",
+      "update_date": "2026/12/02",
+      "model_number": "64283",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ボルサリーノ",
+        "source": "登録済み/sheet1",
+        "score": 0.462,
+        "unmatched": [
+          "絶対的正義",
+          "B賞"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "絶対的正義 C賞 イッショウ",
+      "price": "5000",
+      "update_date": "2026/12/02",
+      "model_number": "64283",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ C賞 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.167,
+        "unmatched": [
+          "絶対的正義",
+          "イッショウ"
+        ],
+        "missing": [
+          "一番くじ",
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "メモリーオブヒロインズ Devil's night ラストワン賞 S・スネーク",
+      "price": "6800",
+      "update_date": "2026/12/02",
+      "model_number": "67829",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.194,
+        "unmatched": [
+          "メモリーオブヒロインズ",
+          "Devil",
+          "night",
+          "スネーク"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Unbreakable Law B賞 ベポ",
+      "price": "4200",
+      "update_date": "2026/12/02",
+      "model_number": "67752",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.143,
+        "unmatched": [
+          "Unbreakable",
+          "Law",
+          "B賞",
+          "ベポ"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Unbreakable Law D賞 ドフラミンゴ",
+      "price": "3500",
+      "update_date": "2026/12/02",
+      "model_number": "67752",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.12,
+        "unmatched": [
+          "Unbreakable",
+          "Law",
+          "D賞",
+          "ドフラミンゴ"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Unbreakable Law ラストワン賞 ロー＆コラソン",
+      "price": "3200",
+      "update_date": "2026/12/02",
+      "model_number": "67752",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.207,
+        "unmatched": [
+          "The",
+          "Unbreakable",
+          "Law",
+          "ロー",
+          "コラソン"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Throne of Power A賞 ピーター聖",
+      "price": "8000",
+      "update_date": "2026/12/02",
+      "model_number": "64779",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.13,
+        "unmatched": [
+          "Throne",
+          "of",
+          "Power",
+          "A賞",
+          "ピーター聖"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Throne of Power C賞 ウォーキュリー聖",
+      "price": "6000",
+      "update_date": "2026/12/02",
+      "model_number": "64779",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.115,
+        "unmatched": [
+          "Throne",
+          "of",
+          "Power",
+          "C賞",
+          "ウォーキュリー聖"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Throne of Power D賞 マーズ聖",
+      "price": "6000",
+      "update_date": "2026/12/02",
+      "model_number": "64779",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.136,
+        "unmatched": [
+          "Throne",
+          "of",
+          "Power",
+          "D賞",
+          "マーズ聖"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Throne of Power ラストワン賞 虚の玉座",
+      "price": "7000",
+      "update_date": "2026/12/02",
+      "model_number": "64779",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.231,
+        "unmatched": [
+          "The",
+          "Throne",
+          "of",
+          "Power",
+          "虚の玉座"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "BEYOND THE LEVEL A賞 ルフィ ギア5",
+      "price": "2500",
+      "update_date": "2026/12/02",
+      "model_number": "62672",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.273,
+        "unmatched": [
+          "BEYOND",
+          "LEVEL",
+          "A賞",
+          "ギア",
+          "5"
+        ],
+        "missing": [
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "BEYOND THE LEVEL ラストワン賞 ルフィ ギア5",
+      "price": "3000",
+      "update_date": "2026/12/02",
+      "model_number": "62672",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ルフィ",
+        "source": "登録済み/sheet1",
+        "score": 0.231,
+        "unmatched": [
+          "BEYOND",
+          "LEVEL",
+          "ラストワン賞",
+          "ギア",
+          "5"
+        ],
+        "missing": [
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "両翼決戦 A賞 ゾロ",
+      "price": "3000",
+      "update_date": "2026/12/02",
+      "model_number": "62627",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.25,
+        "unmatched": [
+          "両翼決戦",
+          "A賞"
+        ],
+        "missing": [
+          "the",
+          "出航"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "両翼決戦 ラストワン賞 ゾロ",
+      "price": "4000",
+      "update_date": "2026/12/02",
+      "model_number": "62627",
+      "_check": {
+        "status": "suspect",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "両翼決戦",
+          "ゾロ"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "「両翼決戦」「ゾロ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "覇王ノ兆 with ONE PIECE TREASURE A賞 カイドウ 人獣型",
+      "price": "5000",
+      "update_date": "2026/12/02",
+      "model_number": "62414",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ レゼ篇 A賞 レゼ",
+        "source": "登録済み/sheet1",
+        "score": 0.061,
+        "unmatched": [
+          "覇王ノ兆",
+          "with",
+          "ONE",
+          "PIECE",
+          "TREASURE",
+          "カイドウ",
+          "人獣型"
+        ],
+        "missing": [
+          "一番くじ",
+          "レゼ篇",
+          "レゼ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "覇王ノ兆 with ONE PIECE TREASURE ラストワン賞 カイドウ 人獣型",
+      "price": "5000",
+      "update_date": "2026/12/02",
+      "model_number": "62414",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.162,
+        "unmatched": [
+          "覇王ノ兆",
+          "with",
+          "ONE",
+          "PIECE",
+          "TREASURE",
+          "カイドウ",
+          "人獣型"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "エモーショナルストーリーズ A賞 ルフィ＆シャンクス",
+      "price": "4000",
+      "update_date": "2026/12/02",
+      "model_number": "62333",
+      "_check": {
+        "status": "unknown",
+        "ref": "WCF ログストーリーズ ルフィ & シャンクス",
+        "source": "登録済み/sheet1",
+        "score": 0.348,
+        "unmatched": [
+          "エモーショナルストーリーズ",
+          "A賞"
+        ],
+        "missing": [
+          "wcf",
+          "ログストーリーズ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "エモーショナルストーリーズ B賞 ロー＆コラソン",
+      "price": "3500",
+      "update_date": "2026/12/02",
+      "model_number": "62333",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ B賞 七海建人",
+        "source": "登録済み/sheet1",
+        "score": 0.095,
+        "unmatched": [
+          "エモーショナルストーリーズ",
+          "ロー",
+          "コラソン"
+        ],
+        "missing": [
+          "一番くじ",
+          "七海建人"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "エモーショナルストーリーズ ラストワン賞 ロー＆コラソン",
+      "price": "4000",
+      "update_date": "2026/12/02",
+      "model_number": "62333",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.24,
+        "unmatched": [
+          "エモーショナルストーリーズ",
+          "ロー",
+          "コラソン"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    }
+  ],
+  "auto_checked_at": "2026/12/05 18:39"
+}

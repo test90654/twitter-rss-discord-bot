@@ -1,0 +1,486 @@
+{
+  "tweet_id": "2126691672977482200_5",
+  "original_tweet_id": "2126691672977482200",
+  "store": "ムラ中",
+  "text": "📢11/29更新📢\nちいかわプライズ買取速報です✨️\n有効期限は2026年12月13日迄💨\n\n※査定日に応じて店頭優先になります\n※予告なく終了している場合がございます\n⚠️タグ欠品、汚れや傷の著しいものはジャンク品扱いとなります⚠️\n\n皆様のお持込みをお待ちしております🙇\n\n#ムラ中買取 https://t.co/UuqNKO9tv9",
+  "image_file": "2126691672977482200_5.jpg",
+  "tweet_url": "https://x.com/mulanakiba_chuo/status/2126691672977482200",
+  "posted_at": "2026/11/28 23:56",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "ちいかわだらけくじ A賞 超BIG ぬいぐるみ ヤダッ",
+      "price": "6000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ A賞 超BIG ぬいぐるみ ピース",
+      "price": "7500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ B賞 なかよしぬいぐるみ",
+      "price": "4000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ B賞 救出！着脱ぬいぐるみ",
+      "price": "2500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ C賞 ピピーポピポピ",
+      "price": "1600",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ C賞 目薬",
+      "price": "1600",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "うさぎだらけくじ B賞 フェイスクッション 垂れ耳",
+      "price": "2800",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "うさぎだらけくじ C賞 ぬいぐるみポシェット 罠",
+      "price": "1800",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "うさぎだらけくじ C賞 ぬいぐるみポシェット 蔦",
+      "price": "1800",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "うさぎだらけくじ D賞 マスコット どんぐりDJ",
+      "price": "1800",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "うさぎだらけくじ D賞 マスコット ハサミ",
+      "price": "3000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "うさぎだらけくじ D賞 マスコット カヌレ",
+      "price": "1500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "うさぎだらけくじ D賞 マスコット ピザまん",
+      "price": "2400",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ C賞 ピピーボピボピ",
+      "price": "1600",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 おともだちマスコット ハチワレ",
+      "price": "2500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 おともだちマスコット うさぎ",
+      "price": "3000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 おともだちマスコット モモンガ",
+      "price": "1800",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 おともだちマスコット くりまんじゅう",
+      "price": "2000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 おともだちマスコット シーサー",
+      "price": "1800",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 おともだちマスコット ラッコ",
+      "price": "3000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 おともだちマスコット 古本屋",
+      "price": "2000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ E賞 ぬいぐるみバッジ イヤッ",
+      "price": "700",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ E賞 ぬいぐるみバッジ あーん…",
+      "price": "700",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ E賞 ぬいぐるみバッジ フッ!!",
+      "price": "700",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ E賞 ぬいぐるみバッジ 口だけは出してッ!!",
+      "price": "2000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ E賞 ぬいぐるみバッジ わ〜んッ",
+      "price": "1000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ちいかわだらけくじ E賞 ぬいぐるみバッジ 入れ替わっちゃった",
+      "price": "1800",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ハチワレだらけくじ A賞 超BIGぬいぐるみ 撮るよーッ!!!",
+      "price": "10000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ハチワレだらけくじ A賞 超BIGぬいぐるみ ピース",
+      "price": "8000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ハチワレだらけくじ B賞 フェイスクッション 下剋上",
+      "price": "2600",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ハチワレだらけくじ B賞 フェイスクッション …ってコト!?",
+      "price": "1800",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ハチワレだらけくじ C賞 ぬいぐるみポシェット ザザァァッ",
+      "price": "2000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ハチワレだらけくじ C賞 ぬいぐるみポシェット 全滅しちゃう〜",
+      "price": "1800",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ハチワレだらけくじ D賞 マスコット 汁はねガード",
+      "price": "1000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ハチワレだらけくじ D賞 マスコット ピーマンの肉詰め",
+      "price": "2500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ハチワレだらけくじ D賞 マスコット すぐにしたかったんだッ…「共有」ッ",
+      "price": "1000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ハチワレだらけくじ D賞 マスコット まちがっ…ちゃったかも…",
+      "price": "1000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "うさぎだらけくじ E賞 ぬいぐるみバッジ ヤハ",
+      "price": "1200",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "うさぎだらけくじ E賞 ぬいぐるみバッジ ぐー",
+      "price": "1000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "うさぎだらけくじ E賞 ぬいぐるみバッジ ハァ!?",
+      "price": "1000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "うさぎだらけくじ E賞 ぬいぐるみバッジ フーツ",
+      "price": "1200",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "うさぎだらけくじ E賞 ぬいぐるみバッジ ほかッ",
+      "price": "1000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "うさぎだらけくじ E賞 ぬいぐるみバッジ トンカチ",
+      "price": "1200",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "褒めろッ モモンガだらけくじ A賞 超BIG 寄り添いぬいぐるみ",
+      "price": "12000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "褒めろッ モモンガだらけくじ B賞 抱っこサイズぬいぐるみ",
+      "price": "7000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "褒めろッ モモンガだらけくじ C賞 おかおクッション (ふつうのおかお)",
+      "price": "1200",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "褒めろッ モモンガだらけくじ C賞 おかおクッション (ツパーン!!)",
+      "price": "1500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "褒めろッ モモンガだらけくじ D賞 おかおショルダーバッグ",
+      "price": "1500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "褒めろッ モモンガだらけくじ E賞 マスコット (あくび)",
+      "price": "1400",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "褒めろッ モモンガだらけくじ E賞 マスコット (やったゾ!!)",
+      "price": "1200",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "褒めろッ モモンガだらけくじ E賞 マスコット (キラキラ)",
+      "price": "1200",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "褒めろッ モモンガだらけくじ E賞 マスコット (さくら)",
+      "price": "1200",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "褒めろッ モモンガだらけくじ E賞 マスコット (もぐもぐ)",
+      "price": "1000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "褒めろッ モモンガだらけくじ E賞 マスコット (オロ…)",
+      "price": "1000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "褒めろッ モモンガだらけくじ E賞 マスコット (サイッコーに決まってるッ)",
+      "price": "1000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "たぬきだもんくじ A賞 ドデカたぬき ちいかわ",
+      "price": "6000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "たぬきだもんくじ A賞 ドデカたぬき ハチワレ",
+      "price": "6000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "たぬきだもんくじ A賞 ドデカたぬき うさぎ",
+      "price": "12000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "たぬきだもんくじ B賞 たぬきぬいぐるみS ちいかわ",
+      "price": "1800",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ハチワレだらけくじ C賞 ぬいぐるみポシェット ザザァァツ",
+      "price": "2000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ハチワレだらけくじ E賞 ぬいぐるみバッジ いつもの姿",
+      "price": "500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ハチワレだらけくじ E賞 ぬいぐるみバッジ 生え変わり",
+      "price": "500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ハチワレだらけくじ E賞 ぬいぐるみバッジ スポーツ刈り",
+      "price": "800",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ハチワレだらけくじ E賞 ぬいぐるみバッジ つん",
+      "price": "500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ハチワレだらけくじ E賞 ぬいぐるみバッジ フー",
+      "price": "1000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "ハチワレだらけくじ E賞 ぬいぐるみバッジ 神様？",
+      "price": "500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "うさぎだらけくじ A賞 超BIGぬいぐるみ 腕組み",
+      "price": "13000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "うさぎだらけくじ A賞 超BIGぬいぐるみ ジャンプ",
+      "price": "10000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "うさぎだらけくじ B賞 フェイスクッション ウラララ",
+      "price": "2500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "たぬきだもんくじ B賞 たぬきぬいぐるみS ハチワレ",
+      "price": "1800",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "たぬきだもんくじ B賞 たぬきぬいぐるみS うさぎ",
+      "price": "2800",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "たぬきだもんくじ C賞 マスコット ちいかわ",
+      "price": "1500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "たぬきだもんくじ C賞 マスコット ハチワレ",
+      "price": "1500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "たぬきだもんくじ C賞 マスコット うさぎ",
+      "price": "3000",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "たぬきだもんくじ C賞 マスコット モモンガ",
+      "price": "1500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "たぬきだもんくじ C賞 マスコット くりまんじゅう",
+      "price": "2500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "たぬきだもんくじ C賞 マスコット シーサー",
+      "price": "1500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "たぬきだもんくじ C賞 マスコット ラッコ",
+      "price": "1500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    },
+    {
+      "name": "たぬきだもんくじ C賞 マスコット 古本屋",
+      "price": "1500",
+      "update_date": "2026/11/29",
+      "model_number": ""
+    }
+  ]
+}
