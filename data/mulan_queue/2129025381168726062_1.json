@@ -1,0 +1,223 @@
+{
+  "tweet_id": "2129025381168726062_1",
+  "original_tweet_id": "2129025381168726062",
+  "store": "ムーラン本店",
+  "text": "🔥買取強化🔥11/30更新\n2026年12月6日まで💫\n\n【勝利の女神：NIKKE】\nぬーどるストッパーフィギュアシリーズ\n買取大大大募集中‼️\n\n目標達成しだい掲載終了となります‼️\n\nムーラン本店の買取カウンターは【来店ご予約不要】👀✨\nぜひお持ち込みください🎶\n\n#ムーラン本店買取 #秋葉原 https://t.co/JDmIofxXTn",
+  "image_file": "2129025381168726062_1.jpg",
+  "tweet_url": "https://x.com/MulanAkiba1Fkai/status/2129025381168726062",
+  "posted_at": "2026/12/05 10:29",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "ぬーどるストッパーフィギュア シンデレラ",
+      "price": "2400",
+      "update_date": "2026/11/30",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "教育番組 ぬーどるストッパーフィギュア -タマ-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.737,
+        "unmatched": [
+          "シンデレラ"
+        ],
+        "missing": [
+          "教育番組",
+          "タマ"
+        ],
+        "suggestion": "",
+        "reason": "「シンデレラ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ぬーどるストッパーフィギュア プリバティ:アンカインド・メイド",
+      "price": "1800",
+      "update_date": "2026/11/30",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "ぬーどるストッパー プリバティ:アンカインド・メイド",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "ぬーどるストッパーフィギュア"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「ぬーどるストッパーフィギュア」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ぬーどるストッパーフィギュア レッドフード・ナンセンスレッド",
+      "price": "1200",
+      "update_date": "2026/11/30",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "ぬーどるストッパー レッドフード:ナンセンスレッド",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "ぬーどるストッパーフィギュア"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「ぬーどるストッパーフィギュア」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ぬーどるストッパーフィギュア ブラン",
+      "price": "1400",
+      "update_date": "2026/11/30",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "教育番組 ぬーどるストッパーフィギュア -タマ-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.824,
+        "unmatched": [
+          "ブラン"
+        ],
+        "missing": [
+          "教育番組",
+          "タマ"
+        ],
+        "suggestion": "",
+        "reason": "「ブラン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ぬーどるストッパーフィギュア ノワール",
+      "price": "1200",
+      "update_date": "2026/11/30",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "教育番組 ぬーどるストッパーフィギュア -タマ-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.778,
+        "unmatched": [
+          "ノワール"
+        ],
+        "missing": [
+          "教育番組",
+          "タマ"
+        ],
+        "suggestion": "",
+        "reason": "「ノワール」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ぬーどるストッパーフィギュア モダニア ファースト・アフェクション",
+      "price": "1200",
+      "update_date": "2026/11/30",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "教育番組 ぬーどるストッパーフィギュア -タマ-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.467,
+        "unmatched": [
+          "モダニア",
+          "ファースト",
+          "アフェクション"
+        ],
+        "missing": [
+          "教育番組",
+          "タマ"
+        ],
+        "suggestion": "ぬーどるストッパーフィギュア モダニア ーどるスト・アフェクション",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ぬーどるストッパーフィギュア バイパー・シャイン・オブ・ラブ",
+      "price": "1000",
+      "update_date": "2026/11/30",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "教育番組 ぬーどるストッパーフィギュア -タマ-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.538,
+        "unmatched": [
+          "バイパー",
+          "シャイン",
+          "オブ",
+          "ラブ"
+        ],
+        "missing": [
+          "教育番組",
+          "タマ"
+        ],
+        "suggestion": "",
+        "reason": "「バイパー」「シャイン」「オブ」「ラブ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ぬーどるストッパーフィギュア ドロシー・ノスタルジア",
+      "price": "900",
+      "update_date": "2026/11/30",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "教育番組 ぬーどるストッパーフィギュア -タマ-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.583,
+        "unmatched": [
+          "ドロシー",
+          "ノスタルジア"
+        ],
+        "missing": [
+          "教育番組",
+          "タマ"
+        ],
+        "suggestion": "",
+        "reason": "「ドロシー」「ノスタルジア」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ぬーどるストッパーフィギュア D:キラーワイフ",
+      "price": "1200",
+      "update_date": "2026/11/30",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "教育番組 ぬーどるストッパーフィギュア -タマ-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.7,
+        "unmatched": [
+          "キラーワイフ"
+        ],
+        "missing": [
+          "教育番組",
+          "タマ"
+        ],
+        "suggestion": "",
+        "reason": "「キラーワイフ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ぬーどるストッパーフィギュア ユニ",
+      "price": "800",
+      "update_date": "2026/11/30",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "教育番組 ぬーどるストッパーフィギュア -タマ-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.875,
+        "unmatched": [
+          "ユニ"
+        ],
+        "missing": [
+          "教育番組",
+          "タマ"
+        ],
+        "suggestion": "",
+        "reason": "「ユニ」が参照名に見当たりません"
+      }
+    }
+  ],
+  "auto_checked_at": "2026/12/07 00:34"
+}
