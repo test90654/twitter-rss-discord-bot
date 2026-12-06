@@ -1,25 +1,18 @@
-﻿import os
+import os
 import subprocess
 import json
+import unicodedata
 import requests
 
 TARGET_USER = "bookoffnishigu1"
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 STATE_FILE = os.path.join(BASE_DIR, "..", "last_tweet_id_bookoffnishigu1.txt")
 
-EXCLUDE_KEYWORDS = [
-    "営業時間",
-    "査定受付",
-    "精算時間",
-    "本日の営業時間",
-    "営業時間のご案内",
-    "おはようございます",
-    "定休日",
-    "店頭買取業務休止",
-    "買取価格等に関するお問い合わせ",
-    # トミカ
-    "トミカ",
-    "tomica",
+# 通知するのは、これらのどれかを含むポストだけ（アクスタ・ガンプラ）
+INCLUDE_KEYWORDS = [
+    # アクスタ
+    "アクスタ",
+    "アクリルスタンド",
     # ガンプラ
     "ガンプラ",
     "プラモ",  # プラモデルも含む
@@ -27,6 +20,17 @@ EXCLUDE_KEYWORDS = [
     "mgex",
     "1/144",
     "1/100",
+]
+
+# 上のキーワードを含んでいても送らないポスト
+EXCLUDE_KEYWORDS = [
+    "営業時間",
+    "査定受付",
+    "精算時間",
+    "おはようございます",
+    "定休日",
+    "店頭買取業務休止",
+    "買取価格等に関するお問い合わせ",
 ]
 
 def load_last_tweet_id():
@@ -62,12 +66,16 @@ def fetch_tweets():
     except json.JSONDecodeError:
         return []
 
-def should_exclude(text: str) -> bool:
-    lowered = text.lower()
-    for keyword in EXCLUDE_KEYWORDS:
-        if keyword.lower() in lowered:
-            return True
-    return False
+def _normalize(text: str) -> str:
+    # 全角英数（ＨＧＵＣ、１／１４４など）や大文字小文字の違いを吸収する
+    return unicodedata.normalize("NFKC", text).lower()
+
+def _contains_any(text: str, keywords) -> bool:
+    normalized = _normalize(text)
+    return any(_normalize(k) in normalized for k in keywords)
+
+def should_notify(text: str) -> bool:
+    return _contains_any(text, INCLUDE_KEYWORDS) and not _contains_any(text, EXCLUDE_KEYWORDS)
 
 def send_to_discord(webhook_url, tweet_text, tweet_url):
     payload = {
@@ -76,6 +84,12 @@ def send_to_discord(webhook_url, tweet_text, tweet_url):
     response = requests.post(webhook_url, json=payload)
     if response.status_code == 204:
         print("Successfully sent to Discord!")
+
+def _is_not_newer(tweet_id: str, last_sent_id: str) -> bool:
+    try:
+        return int(tweet_id) <= int(last_sent_id)
+    except ValueError:
+        return tweet_id == last_sent_id
 
 def main():
     webhook_url = os.environ.get("DISCORD_WEBHOOK_URL")
@@ -101,18 +115,18 @@ def main():
             continue
         if i == 0:
             newest_fetched_id = tweet_id
-        if tweet_id == last_sent_id:
+        if last_sent_id and _is_not_newer(tweet_id, last_sent_id):
             break
-        if should_exclude(text):
+        if not should_notify(text):
             continue
         tweet_url = f"https://x.com/{TARGET_USER}/status/{tweet_id}"
         valid_tweets_to_send.append({"id": tweet_id, "text": text, "url": tweet_url})
-    if valid_tweets_to_send:
-        valid_tweets_to_send.reverse()
-        for vt in valid_tweets_to_send:
-            send_to_discord(webhook_url, vt["text"], vt["url"])
-        if newest_fetched_id:
-            save_last_tweet_id(newest_fetched_id)
+    valid_tweets_to_send.reverse()
+    for vt in valid_tweets_to_send:
+        send_to_discord(webhook_url, vt["text"], vt["url"])
+    # 送るものが無かった回も既読位置を進める（古いポストの再送を防ぐ）
+    if newest_fetched_id and newest_fetched_id != last_sent_id:
+        save_last_tweet_id(newest_fetched_id)
 
 if __name__ == "__main__":
     main()
