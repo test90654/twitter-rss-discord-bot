@@ -1,0 +1,1667 @@
+{
+  "tweet_id": "2129594114752819699_1",
+  "original_tweet_id": "2129594114752819699",
+  "store": "ムラ中",
+  "text": "📢12/7更新📢\n『ドラゴンボール』プライズフィギュア\n一番くじ買取速報です🐲✨️\n有効期限は2026年12月21日迄💨\n\n※査定日に応じて店頭優先になります\n※予告なく終了している場合がございます\n\n皆様のお持込みをお待ちしております🙇\n\n#ムラ中買取 https://t.co/aiV3JXt104",
+  "image_file": "2129594114752819699_1.jpg",
+  "tweet_url": "https://x.com/mulanakiba_chuo/status/2129594114752819699",
+  "posted_at": "2026/12/07 00:09",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "10th ANNIVERSARY FIGURE 超ベジット",
+      "price": "1200",
+      "update_date": "2026/12/07",
+      "model_number": "2752921",
+      "_check": {
+        "status": "verified",
+        "ref": "10th ANNIVERSARY FIGURE 超ベジット",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2752921 で登録済みの「10th ANNIVERSARY FIGURE 超ベジット」と一致"
+      },
+      "_ocr_name": "10TH ANNIVERSARY FIGURE 超ベジット",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "10TH ANNIVERSARY FIGURE 超ゴジータ",
+      "price": "1200",
+      "update_date": "2026/12/07",
+      "model_number": "2752920",
+      "_check": {
+        "status": "verified",
+        "ref": "10TH ANNIVERSARY FIGURE 超ゴジータ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2752920 で登録済みの「10TH ANNIVERSARY FIGURE 超ゴジータ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ドラゴンレーダー型スピーカー",
+      "price": "1500",
+      "update_date": "2026/12/07",
+      "model_number": "2816017",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "スカウター型 スピーカー (初版・再販問わず)",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "2788680",
+      "_check": {
+        "status": "verified",
+        "ref": "スカウター型 スピーカー (初版・再販問わず)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "スカウター型スピーカー",
+          "再販問わず"
+        ],
+        "missing": [
+          "xrosslink",
+          "煉獄"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2788680 で登録済みの「スカウター型 スピーカー (初版・再販問わず)」と一致"
+      },
+      "_ocr_name": "スカウター型スピーカー (初版・再販問わず)",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Grandista 孫悟空 (2025年)",
+      "price": "1500",
+      "update_date": "2026/12/07",
+      "model_number": "2739494",
+      "_check": {
+        "status": "verified",
+        "ref": "Grandista 孫悟空 (2025年)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "Grandsita"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2739494 で登録済みの「Grandista 孫悟空 (2025年)」と一致"
+      },
+      "_ocr_name": "Grandsita 孫悟空 (2025年)",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Grandista 孫悟空II",
+      "price": "1500",
+      "update_date": "2026/12/07",
+      "model_number": "2756010",
+      "_check": {
+        "status": "verified",
+        "ref": "Grandista 孫悟空II",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "Grandsita"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2756010 で登録済みの「Grandista 孫悟空II」と一致"
+      },
+      "_ocr_name": "Grandsita 孫悟空 II",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BLOOD OF SAIYANS 超サイヤ人 3 孫悟空",
+      "price": "1600",
+      "update_date": "2026/12/07",
+      "model_number": "2704167",
+      "_check": {
+        "status": "verified",
+        "ref": "BLOOD OF SAIYANS 超サイヤ人 3 孫悟空",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "3"
+        ],
+        "missing": [
+          "超サイヤ人孫悟空",
+          "ii"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2704167 で登録済みの「BLOOD OF SAIYANS 超サイヤ人 3 孫悟空」と一致"
+      },
+      "_ocr_name": "BLOOD OF SAIYANS 超サイヤ人3 孫悟空",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BLOOD OF SAIYANS 超サイヤ人ブルー孫悟空",
+      "price": "1200",
+      "update_date": "2026/12/07",
+      "model_number": "2762951",
+      "_check": {
+        "status": "verified",
+        "ref": "BLOOD OF SAIYANS 超サイヤ人ブルー孫悟空",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "超サイヤ人ブルー孫悟空"
+        ],
+        "missing": [
+          "sp"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2762951 で登録済みの「BLOOD OF SAIYANS 超サイヤ人ブルー孫悟空」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BLOOD OF SAIYANS 超サイヤ人孫悟空 (2026年)",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "2785232",
+      "_check": {
+        "status": "verified",
+        "ref": "BLOOD OF SAIYANS 超サイヤ人孫悟空 (2026年)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "2026"
+        ],
+        "missing": [
+          "ii"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2785232 で登録済みの「BLOOD OF SAIYANS 超サイヤ人孫悟空 (2026年)」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BLOOD OF SAIYANS 超サイヤ人孫悟空 II",
+      "price": "900",
+      "update_date": "2026/12/07",
+      "model_number": "2794208",
+      "_check": {
+        "status": "verified",
+        "ref": "BLOOD OF SAIYANS 超サイヤ人孫悟空 II",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2794208 で登録済みの「BLOOD OF SAIYANS 超サイヤ人孫悟空 II」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BLOOD OF SAIYANS 超サイヤ人孫悟空 III",
+      "price": "800",
+      "update_date": "2026/12/07",
+      "model_number": "2791309",
+      "_check": {
+        "status": "suspect",
+        "ref": "BLOOD OF SAIYANS 超サイヤ人孫悟空 II",
+        "source": "登録済み/sheet1",
+        "score": 0.88,
+        "unmatched": [
+          "III"
+        ],
+        "missing": [],
+        "suggestion": "BLOOD OF SAIYANS 超サイヤ人孫悟空 II",
+        "reason": "「III」が参照名に見当たりません（候補: III→II）"
+      }
+    },
+    {
+      "name": "BLOOD OF SAIYANS 超サイヤ人孫悟飯 (2026年)",
+      "price": "900",
+      "update_date": "2026/12/07",
+      "model_number": "2785233",
+      "_check": {
+        "status": "suspect",
+        "ref": "BLOOD OF SAIYANS 超サイヤ人孫悟飯 II",
+        "source": "登録済み/sheet1",
+        "score": 0.846,
+        "unmatched": [
+          "2026"
+        ],
+        "missing": [
+          "ii"
+        ],
+        "suggestion": "",
+        "reason": "「2026」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Grandista 孫悟空 III",
+      "price": "1300",
+      "update_date": "2026/12/07",
+      "model_number": "2789973",
+      "_check": {
+        "status": "verified",
+        "ref": "Grandista 孫悟空 III",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "Grandsita"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2789973 で登録済みの「Grandista 孫悟空 III」と一致"
+      },
+      "_ocr_name": "Grandsita 孫悟空 III",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Grandsita ベジータ（2025 年）",
+      "price": "800",
+      "update_date": "2026/12/07",
+      "model_number": "2739496",
+      "_check": {
+        "status": "unknown",
+        "ref": "DX 茶毘 (2025 年)",
+        "source": "登録済み/sheet1",
+        "score": 0.235,
+        "unmatched": [
+          "Grandsita",
+          "ベジータ"
+        ],
+        "missing": [
+          "dx",
+          "茶毘"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Grandista 魔人ベジータ",
+      "price": "1200",
+      "update_date": "2026/12/07",
+      "model_number": "2756011",
+      "_check": {
+        "status": "verified",
+        "ref": "Grandista 魔人ベジータ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "Grandsita"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2756011 で登録済みの「Grandista 魔人ベジータ」と一致"
+      },
+      "_ocr_name": "Grandsita 魔人ベジータ",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Grandista ゴジータ (2025年)",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "2762938",
+      "_check": {
+        "status": "verified",
+        "ref": "Grandista ゴジータ (2025年)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "Grandsita"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2762938 で登録済みの「Grandista ゴジータ (2025年)」と一致"
+      },
+      "_ocr_name": "Grandsita ゴジータ（2025 年）",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Grandista ゴジータ II (2026年)",
+      "price": "1200",
+      "update_date": "2026/12/07",
+      "model_number": "2762956",
+      "_check": {
+        "status": "verified",
+        "ref": "Grandista ゴジータ II (2026年)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "Grandsita"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2762956 で登録済みの「Grandista ゴジータ II (2026年)」と一致"
+      },
+      "_ocr_name": "Grandsita ゴジータ II（2026 年）",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Grandista ベジット",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "2789969",
+      "_check": {
+        "status": "verified",
+        "ref": "Grandista ベジット",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "Grandsita"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2789969 で登録済みの「Grandista ベジット」と一致"
+      },
+      "_ocr_name": "Grandsita ベジット",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Grandsita ブロリー",
+      "price": "800",
+      "update_date": "2026/12/07",
+      "model_number": "2789971",
+      "_check": {
+        "status": "unknown",
+        "ref": "BLOOD OF SAIYANS SP XVII 超サイヤ人ブロリー",
+        "source": "登録済み/sheet1",
+        "score": 0.308,
+        "unmatched": [
+          "Grandsita"
+        ],
+        "missing": [
+          "blood",
+          "of",
+          "saiyans",
+          "sp",
+          "xvii",
+          "超サイヤ人ブロリー"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "History Box vol.8 孫悟飯ビースト",
+      "price": "2500",
+      "update_date": "2026/12/07",
+      "model_number": "2662598",
+      "_check": {
+        "status": "verified",
+        "ref": "History Box vol.8 孫悟飯ビースト",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2662598 で登録済みの「History Box vol.8 孫悟飯ビースト」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "History Box vol.9 孫悟空",
+      "price": "2000",
+      "update_date": "2026/12/07",
+      "model_number": "2670318",
+      "_check": {
+        "status": "verified",
+        "ref": "History Box vol.9 孫悟空",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2670318 で登録済みの「History Box vol.9 孫悟空」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "History Box vol.10 超サイヤ人孫悟飯",
+      "price": "3800",
+      "update_date": "2026/12/07",
+      "model_number": "2693315",
+      "_check": {
+        "status": "verified",
+        "ref": "History Box vol.10 超サイヤ人孫悟飯",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2693315 で登録済みの「History Box vol.10 超サイヤ人孫悟飯」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "History Box vol.11 アルティメット悟飯",
+      "price": "1800",
+      "update_date": "2026/12/07",
+      "model_number": "2693434",
+      "_check": {
+        "status": "verified",
+        "ref": "History Box vol.11 アルティメット悟飯",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "vol.11",
+          "アルティメット悟飯"
+        ],
+        "missing": [
+          "神龍"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2693434 で登録済みの「History Box vol.11 アルティメット悟飯」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "History Box vol.12 魔人ベジータ",
+      "price": "2500",
+      "update_date": "2026/12/07",
+      "model_number": "2704165",
+      "_check": {
+        "status": "verified",
+        "ref": "History Box vol.12 魔人ベジータ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2704165 で登録済みの「History Box vol.12 魔人ベジータ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "History Box 孫悟空（天使）",
+      "price": "800",
+      "update_date": "2026/12/07",
+      "model_number": "2720633",
+      "_check": {
+        "status": "suspect",
+        "ref": "History Box vol.9 孫悟空",
+        "source": "登録済み/sheet1",
+        "score": 0.867,
+        "unmatched": [
+          "天使"
+        ],
+        "missing": [
+          "vol.9"
+        ],
+        "suggestion": "",
+        "reason": "「天使」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "History Box 孫悟空（丸太）",
+      "price": "900",
+      "update_date": "2026/12/07",
+      "model_number": "2775415",
+      "_check": {
+        "status": "suspect",
+        "ref": "History Box vol.9 孫悟空",
+        "source": "登録済み/sheet1",
+        "score": 0.867,
+        "unmatched": [
+          "丸太"
+        ],
+        "missing": [
+          "vol.9"
+        ],
+        "suggestion": "",
+        "reason": "「丸太」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "History Box / 超サイヤ人３ 孫悟空",
+      "price": "1400",
+      "update_date": "2026/12/07",
+      "model_number": "2805907",
+      "_check": {
+        "status": "verified",
+        "ref": "History Box / 超サイヤ人３ 孫悟空",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2805907 で登録済みの「History Box / 超サイヤ人３ 孫悟空」と一致"
+      },
+      "_ocr_name": "History Box 超サイヤ人 3 孫悟空",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "History Box 魔人ベジータ",
+      "price": "1400",
+      "update_date": "2026/12/07",
+      "model_number": "2752067",
+      "_check": {
+        "status": "verified",
+        "ref": "History Box 魔人ベジータ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2752067 で登録済みの「History Box 魔人ベジータ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "History Box ベジット",
+      "price": "900",
+      "update_date": "2026/12/07",
+      "model_number": "2762953",
+      "_check": {
+        "status": "suspect",
+        "ref": "History Box 神龍",
+        "source": "登録済み/sheet1",
+        "score": 0.714,
+        "unmatched": [
+          "ベジット"
+        ],
+        "missing": [
+          "神龍"
+        ],
+        "suggestion": "",
+        "reason": "「ベジット」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "History Box / 孫悟天 & トランクス",
+      "price": "1100",
+      "update_date": "2026/12/07",
+      "model_number": "2785670",
+      "_check": {
+        "status": "verified",
+        "ref": "History Box / 孫悟天 & トランクス",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2785670 で登録済みの「History Box / 孫悟天 & トランクス」と一致"
+      },
+      "_ocr_name": "History Box 孫悟天＆トランクス",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "History Box ブルマ",
+      "price": "800",
+      "update_date": "2026/12/07",
+      "model_number": "2762936",
+      "_check": {
+        "status": "suspect",
+        "ref": "History Box 神龍",
+        "source": "登録済み/sheet1",
+        "score": 0.769,
+        "unmatched": [
+          "ブルマ"
+        ],
+        "missing": [
+          "神龍"
+        ],
+        "suggestion": "",
+        "reason": "「ブルマ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "History Box 神龍",
+      "price": "700",
+      "update_date": "2026/12/07",
+      "model_number": "2785672",
+      "_check": {
+        "status": "verified",
+        "ref": "History Box 神龍",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2785672 で登録済みの「History Box 神龍」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "History Box ミスター・サタン",
+      "price": "500",
+      "update_date": "2026/12/07",
+      "model_number": "2785673",
+      "_check": {
+        "status": "suspect",
+        "ref": "History Box 神龍",
+        "source": "登録済み/sheet1",
+        "score": 0.588,
+        "unmatched": [
+          "ミスター",
+          "サタン"
+        ],
+        "missing": [
+          "神龍"
+        ],
+        "suggestion": "",
+        "reason": "「ミスター」「サタン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "History Box 魔人ブウ",
+      "price": "600",
+      "update_date": "2026/12/07",
+      "model_number": "2785669",
+      "_check": {
+        "status": "suspect",
+        "ref": "History Box 神龍",
+        "source": "登録済み/sheet1",
+        "score": 0.714,
+        "unmatched": [
+          "魔人ブウ"
+        ],
+        "missing": [
+          "神龍"
+        ],
+        "suggestion": "",
+        "reason": "「魔人ブウ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "BLOOD OF SAIYANS 超サイヤ人孫悟飯 II",
+      "price": "1200",
+      "update_date": "2026/12/07",
+      "model_number": "2794207",
+      "_check": {
+        "status": "verified",
+        "ref": "BLOOD OF SAIYANS 超サイヤ人孫悟飯 II",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2794207 で登録済みの「BLOOD OF SAIYANS 超サイヤ人孫悟飯 II」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BLOOD OF SAIYANS 超サイヤ人孫悟天",
+      "price": "700",
+      "update_date": "2026/12/07",
+      "model_number": "2785234",
+      "_check": {
+        "status": "suspect",
+        "ref": "BLOOD OF SAIYANS SP X 孫悟空",
+        "source": "登録済み/sheet1",
+        "score": 0.636,
+        "unmatched": [
+          "超サイヤ人孫悟天"
+        ],
+        "missing": [
+          "sp",
+          "孫悟空"
+        ],
+        "suggestion": "",
+        "reason": "「超サイヤ人孫悟天」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "BLOOD OF SAIYANS 超サイヤ人 4 ゴジータ",
+      "price": "1200",
+      "update_date": "2026/12/07",
+      "model_number": "2729197",
+      "_check": {
+        "status": "verified",
+        "ref": "BLOOD OF SAIYANS 超サイヤ人 4 ゴジータ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2729197 で登録済みの「BLOOD OF SAIYANS 超サイヤ人 4 ゴジータ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BLOOD OF SAIYANS 超サイヤ人ブルー ベジータ",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "2762939",
+      "_check": {
+        "status": "verified",
+        "ref": "BLOOD OF SAIYANS 超サイヤ人ブルー ベジータ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2762939 で登録済みの「BLOOD OF SAIYANS 超サイヤ人ブルー ベジータ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BLOOD OF SAIYANS 超サイヤ人ベジータ",
+      "price": "700",
+      "update_date": "2026/12/07",
+      "model_number": "2794209",
+      "_check": {
+        "status": "verified",
+        "ref": "ドラゴンボールZ BLOOD OF SAIYANS -超サイヤ人ベジータ-",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "ドラゴンボールz"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「ドラゴンボールZ BLOOD OF SAIYANS -超サイヤ人ベジータ-」（入荷カレンダー/入荷報告）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BLOOD OF SAIYANS 超サイヤ人トランクス II",
+      "price": "700",
+      "update_date": "2026/12/07",
+      "model_number": "2794210",
+      "_check": {
+        "status": "suspect",
+        "ref": "BLOOD OF SAIYANS 超サイヤ人孫悟飯 II",
+        "source": "登録済み/sheet1",
+        "score": 0.615,
+        "unmatched": [
+          "超サイヤ人トランクス"
+        ],
+        "missing": [
+          "超サイヤ人孫悟飯"
+        ],
+        "suggestion": "",
+        "reason": "「超サイヤ人トランクス」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "BLOOD OF SAIYANS SP XVII 超サイヤ人ブロリー",
+      "price": "2000",
+      "update_date": "2026/12/07",
+      "model_number": "2670319",
+      "_check": {
+        "status": "verified",
+        "ref": "BLOOD OF SAIYANS SP XVII 超サイヤ人ブロリー",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2670319 で登録済みの「BLOOD OF SAIYANS SP XVII 超サイヤ人ブロリー」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BLOOD OF SAIYANS SP XVIII SSGSS ゴジータ",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "2693318",
+      "_check": {
+        "status": "verified",
+        "ref": "BLOOD OF SAIYANS SP XVIII SSGSS ゴジータ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "SP",
+          "XVIII",
+          "SSGSS"
+        ],
+        "missing": [
+          "超サイヤ人",
+          "4"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2693318 で登録済みの「BLOOD OF SAIYANS SP XVIII SSGSS ゴジータ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BLOOD OF SAIYANS SSGSS ゴジータ (再販)",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "2762954",
+      "_check": {
+        "status": "verified",
+        "ref": "BLOOD OF SAIYANS SSGSS ゴジータ (再販)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "SSGSS"
+        ],
+        "missing": [
+          "超サイヤ人",
+          "4"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2762954 で登録済みの「BLOOD OF SAIYANS SSGSS ゴジータ (再販)」と一致"
+      },
+      "_ocr_name": "BLOOD OF SAIYANS SSGSS ゴジータ（再販）",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BLOOD OF SAIYANS SP XIX SSGSS ベジット",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "2693433",
+      "_check": {
+        "status": "verified",
+        "ref": "BLOOD OF SAIYANS SP XIX SSGSS ベジット",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "XIX",
+          "SSGSS",
+          "ベジット"
+        ],
+        "missing": [
+          "孫悟空"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2693433 で登録済みの「BLOOD OF SAIYANS SP XIX SSGSS ベジット」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BLOOD OF SAIYANS SGSS ベジット (再販)",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "2762954",
+      "_check": {
+        "status": "verified",
+        "ref": "BLOOD OF SAIYANS SGSS ベジット (再販)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "SGSS",
+          "ベジット"
+        ],
+        "missing": [
+          "sp",
+          "孫悟空"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2762954 で登録済みの「BLOOD OF SAIYANS SGSS ベジット (再販)」と一致"
+      },
+      "_ocr_name": "BLOOD OF SAIYANS SGSS ベジット（再販）",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BLOOD OF SAIYANS SPXX 孫悟空 (身勝手の極意)",
+      "price": "1800",
+      "update_date": "2026/12/07",
+      "model_number": "2693438",
+      "_check": {
+        "status": "verified",
+        "ref": "BLOOD OF SAIYANS SPXX 孫悟空 (身勝手の極意)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2693438 で登録済みの「BLOOD OF SAIYANS SPXX 孫悟空 (身勝手の極意)」と一致"
+      },
+      "_ocr_name": "BLOOD OF SAIYANS SP XX 孫悟空（身勝手の極意）",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "SPIRITFLICKS 01 A 孫悟空",
+      "price": "1200",
+      "update_date": "2026/12/07",
+      "model_number": "2809842",
+      "_check": {
+        "status": "suspect",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.706,
+        "unmatched": [
+          "01",
+          "孫悟空"
+        ],
+        "missing": [
+          "dragon",
+          "ball",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "「01」「孫悟空」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "SPIRITFLICKS 01 B SS 孫悟空",
+      "price": "1200",
+      "update_date": "2026/12/07",
+      "model_number": "2809842",
+      "_check": {
+        "status": "suspect",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.632,
+        "unmatched": [
+          "01",
+          "SS",
+          "孫悟空"
+        ],
+        "missing": [
+          "dragon",
+          "ball",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "「01」「SS」「孫悟空」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "SPIRITFLICKS 01 C SS2 孫悟空",
+      "price": "1300",
+      "update_date": "2026/12/07",
+      "model_number": "2809842",
+      "_check": {
+        "status": "suspect",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.6,
+        "unmatched": [
+          "01",
+          "SS2",
+          "孫悟空"
+        ],
+        "missing": [
+          "dragon",
+          "ball",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "「01」「SS2」「孫悟空」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "SPIRITFLICKS 01 D 界王拳孫悟空",
+      "price": "1300",
+      "update_date": "2026/12/07",
+      "model_number": "2809842",
+      "_check": {
+        "status": "suspect",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.6,
+        "unmatched": [
+          "01",
+          "界王拳孫悟空"
+        ],
+        "missing": [
+          "dragon",
+          "ball",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "「01」「界王拳孫悟空」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "SPIRITFLICKS 02 A ベジータ",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "2838322",
+      "_check": {
+        "status": "suspect",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.667,
+        "unmatched": [
+          "02",
+          "ベジータ"
+        ],
+        "missing": [
+          "dragon",
+          "ball",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "「02」「ベジータ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "SPIRITFLICKS 02 B SS ベジータ",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "2838322",
+      "_check": {
+        "status": "suspect",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.6,
+        "unmatched": [
+          "02",
+          "SS",
+          "ベジータ"
+        ],
+        "missing": [
+          "dragon",
+          "ball",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "「02」「SS」「ベジータ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "SPIRITFLICKS 02 C 超ベジータ",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "2838322",
+      "_check": {
+        "status": "suspect",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.632,
+        "unmatched": [
+          "02",
+          "超ベジータ"
+        ],
+        "missing": [
+          "dragon",
+          "ball",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "「02」「超ベジータ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "SPIRITFLICKS 02 D 魔人ベジータ",
+      "price": "1200",
+      "update_date": "2026/12/07",
+      "model_number": "2838322",
+      "_check": {
+        "status": "suspect",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.6,
+        "unmatched": [
+          "02",
+          "魔人ベジータ"
+        ],
+        "missing": [
+          "dragon",
+          "ball",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "「02」「魔人ベジータ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "SPIRITFLICKS 03 A. 超サイヤ人ゴジータ",
+      "price": "900",
+      "update_date": "2026/12/07",
+      "model_number": "2844853",
+      "_check": {
+        "status": "unknown",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.48,
+        "unmatched": [
+          "03",
+          "A.",
+          "超サイヤ人ゴジータ"
+        ],
+        "missing": [
+          "dragon",
+          "ball",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SPIRITFLICKS 03 B.SSGSS ゴジータ",
+      "price": "900",
+      "update_date": "2026/12/07",
+      "model_number": "2844853",
+      "_check": {
+        "status": "unknown",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.48,
+        "unmatched": [
+          "03",
+          "B.SSGSS",
+          "ゴジータ"
+        ],
+        "missing": [
+          "dragon",
+          "ball",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SPIRITFLICKS 03 C. ブロリー",
+      "price": "900",
+      "update_date": "2026/12/07",
+      "model_number": "2844853",
+      "_check": {
+        "status": "suspect",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.6,
+        "unmatched": [
+          "03",
+          "C.",
+          "ブロリー"
+        ],
+        "missing": [
+          "dragon",
+          "ball",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "「03」「C.」「ブロリー」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "G×materia 孫悟空 IV",
+      "price": "1200",
+      "update_date": "2026/12/07",
+      "model_number": "2713266",
+      "_check": {
+        "status": "unknown",
+        "ref": "GXmateria 孫悟空 IV",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "gxmateria"
+        ],
+        "suggestion": "",
+        "reason": "参照名「GXmateria 孫悟空 IV」と比べて商品名に足りない部分が多いので、別の商品の可能性があります"
+      }
+    },
+    {
+      "name": "G×materia ベジータ II",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "2785668",
+      "_check": {
+        "status": "suspect",
+        "ref": "GXmateria 魔人ブウ (再販)",
+        "source": "登録済み/sheet1",
+        "score": 0.538,
+        "unmatched": [
+          "ベジータ",
+          "II"
+        ],
+        "missing": [
+          "gxmateria",
+          "魔人ブウ"
+        ],
+        "suggestion": "",
+        "reason": "「ベジータ」「II」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "G×materia ゴジータ",
+      "price": "900",
+      "update_date": "2026/12/07",
+      "model_number": "2752068",
+      "_check": {
+        "status": "suspect",
+        "ref": "GXmateria 魔人ブウ (再販)",
+        "source": "登録済み/sheet1",
+        "score": 0.636,
+        "unmatched": [
+          "ゴジータ"
+        ],
+        "missing": [
+          "gxmateria",
+          "魔人ブウ"
+        ],
+        "suggestion": "",
+        "reason": "「ゴジータ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "G×materia ベジット",
+      "price": "800",
+      "update_date": "2026/12/07",
+      "model_number": "2612262",
+      "_check": {
+        "status": "suspect",
+        "ref": "GXmateria 魔人ブウ (再販)",
+        "source": "登録済み/sheet1",
+        "score": 0.636,
+        "unmatched": [
+          "ベジット"
+        ],
+        "missing": [
+          "gxmateria",
+          "魔人ブウ"
+        ],
+        "suggestion": "",
+        "reason": "「ベジット」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "G×materia ベジット (再販)",
+      "price": "800",
+      "update_date": "2026/12/07",
+      "model_number": "2727648",
+      "_check": {
+        "status": "suspect",
+        "ref": "GXmateria 魔人ブウ (再販)",
+        "source": "登録済み/sheet1",
+        "score": 0.636,
+        "unmatched": [
+          "ベジット"
+        ],
+        "missing": [
+          "gxmateria",
+          "魔人ブウ"
+        ],
+        "suggestion": "",
+        "reason": "「ベジット」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "G×materia トランクス",
+      "price": "800",
+      "update_date": "2026/12/07",
+      "model_number": "2787532",
+      "_check": {
+        "status": "suspect",
+        "ref": "GXmateria 魔人ブウ (再販)",
+        "source": "登録済み/sheet1",
+        "score": 0.583,
+        "unmatched": [
+          "トランクス"
+        ],
+        "missing": [
+          "gxmateria",
+          "魔人ブウ"
+        ],
+        "suggestion": "",
+        "reason": "「トランクス」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "G×materia ピッコロ",
+      "price": "1200",
+      "update_date": "2026/12/07",
+      "model_number": "2632863",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出陣 ピッコロ",
+        "source": "登録済み/sheet1",
+        "score": 0.364,
+        "unmatched": [
+          "materia"
+        ],
+        "missing": [
+          "the",
+          "出陣"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "G×materia 亀仙人",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "2653592",
+      "_check": {
+        "status": "suspect",
+        "ref": "GXmateria 魔人ブウ (再販)",
+        "source": "登録済み/sheet1",
+        "score": 0.7,
+        "unmatched": [
+          "亀仙人"
+        ],
+        "missing": [
+          "gxmateria",
+          "魔人ブウ"
+        ],
+        "suggestion": "",
+        "reason": "「亀仙人」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "G×materia フリーザ II",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "2641972",
+      "_check": {
+        "status": "suspect",
+        "ref": "GXmateria 魔人ブウ (再販)",
+        "source": "登録済み/sheet1",
+        "score": 0.538,
+        "unmatched": [
+          "フリーザ",
+          "II"
+        ],
+        "missing": [
+          "gxmateria",
+          "魔人ブウ"
+        ],
+        "suggestion": "",
+        "reason": "「フリーザ」「II」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "G×materia 魔人ブウ",
+      "price": "1600",
+      "update_date": "2026/12/07",
+      "model_number": "2616882",
+      "_check": {
+        "status": "unknown",
+        "ref": "GXmateria 魔人ブウ (再販)",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "gxmateria"
+        ],
+        "suggestion": "",
+        "reason": "参照名「GXmateria 魔人ブウ (再販)」と比べて商品名に足りない部分が多いので、別の商品の可能性があります"
+      }
+    },
+    {
+      "name": "G×materia 魔人ブウ (再販)",
+      "price": "1600",
+      "update_date": "2026/12/07",
+      "model_number": "2727648",
+      "_check": {
+        "status": "unknown",
+        "ref": "GXmateria 魔人ブウ (再販)",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "gxmateria"
+        ],
+        "suggestion": "",
+        "reason": "参照名「GXmateria 魔人ブウ (再販)」と比べて商品名に足りない部分が多いので、別の商品の可能性があります"
+      }
+    },
+    {
+      "name": "SPIRITFLICKS 03 D. 超サイヤ人ブロリー",
+      "price": "900",
+      "update_date": "2026/12/07",
+      "model_number": "2844853",
+      "_check": {
+        "status": "unknown",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.48,
+        "unmatched": [
+          "03",
+          "D.",
+          "超サイヤ人ブロリー"
+        ],
+        "missing": [
+          "dragon",
+          "ball",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "CLEARISE 孫悟空 (2026年)",
+      "price": "600",
+      "update_date": "2026/12/07",
+      "model_number": "2825152",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista 孫悟空 #2",
+        "source": "登録済み/sheet1",
+        "score": 0.2,
+        "unmatched": [
+          "CLEARISE",
+          "2026"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "CLEARISE 超サイヤ人孫悟空 (2024年)",
+      "price": "1800",
+      "update_date": "2026/12/07",
+      "model_number": "2693316",
+      "_check": {
+        "status": "unknown",
+        "ref": "BLOOD OF SAIYANS 超サイヤ人孫悟空 II",
+        "source": "登録済み/sheet1",
+        "score": 0.4,
+        "unmatched": [
+          "CLEARISE",
+          "2024"
+        ],
+        "missing": [
+          "blood",
+          "of",
+          "saiyans",
+          "ii"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "CLEARISE ベジータ (2026年)",
+      "price": "600",
+      "update_date": "2026/12/07",
+      "model_number": "2825152",
+      "_check": {
+        "status": "unknown",
+        "ref": "ぬーどるストッパー 桜ミク 2026",
+        "source": "登録済み/sheet1",
+        "score": 0.25,
+        "unmatched": [
+          "CLEARISE",
+          "ベジータ"
+        ],
+        "missing": [
+          "ぬーどるストッパー",
+          "桜ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "CLEARISE 魔人ベジータ",
+      "price": "1500",
+      "update_date": "2026/12/07",
+      "model_number": "2683282",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista 魔人ベジータ",
+        "source": "登録済み/sheet1",
+        "score": 0.429,
+        "unmatched": [
+          "CLEARISE"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "CLEARISE ゴジータ",
+      "price": "500",
+      "update_date": "2026/12/07",
+      "model_number": "2825153",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista ゴジータ (2019年)",
+        "source": "登録済み/sheet1",
+        "score": 0.333,
+        "unmatched": [
+          "CLEARISE"
+        ],
+        "missing": [
+          "grandista",
+          "2019"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "CLEARISE ベジット",
+      "price": "500",
+      "update_date": "2026/12/07",
+      "model_number": "2825153",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista ベジット",
+        "source": "登録済み/sheet1",
+        "score": 0.333,
+        "unmatched": [
+          "CLEARISE"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "CLEARISE 孫悟飯 (ビースト)",
+      "price": "1300",
+      "update_date": "2026/12/07",
+      "model_number": "2713264",
+      "_check": {
+        "status": "unknown",
+        "ref": "History Box vol.8 孫悟飯ビースト",
+        "source": "登録済み/sheet1",
+        "score": 0.467,
+        "unmatched": [
+          "CLEARISE"
+        ],
+        "missing": [
+          "history",
+          "box",
+          "vol.8"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "CLEARISE A. ゴクウブラック",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "2720631",
+      "_check": {
+        "status": "unknown",
+        "ref": "MATCH MAKERS 孫悟空 (VS ゴクウブラック)",
+        "source": "登録済み/sheet1",
+        "score": 0.412,
+        "unmatched": [
+          "CLEARISE",
+          "A."
+        ],
+        "missing": [
+          "match",
+          "makers",
+          "孫悟空",
+          "vs"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "CLEARISE B. 超サイヤ人ロゼゴクウブラック",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "2720631",
+      "_check": {
+        "status": "unknown",
+        "ref": "VIBRATION STARS B. 大蛇丸",
+        "source": "登録済み/sheet1",
+        "score": 0.083,
+        "unmatched": [
+          "CLEARISE",
+          "超サイヤ人ロゼゴクウブラック"
+        ],
+        "missing": [
+          "vibration",
+          "stars",
+          "大蛇丸"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    }
+  ],
+  "auto_checked_at": "2026/12/07 07:41"
+}
