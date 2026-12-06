@@ -8,8 +8,23 @@ TARGET_USER = "bookoffnishigu1"
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 STATE_FILE = os.path.join(BASE_DIR, "..", "last_tweet_id_bookoffnishigu1.txt")
 
-# 通知するのは、これらのどれかを含むポストだけ（アクスタ・ガンプラ）
+# 通知するのは「買取」を含み、かつプライズ／フィギュアに関するポストだけ
+REQUIRED_KEYWORDS = ["買取"]
 INCLUDE_KEYWORDS = [
+    "プライズ",
+    "フィギュア",
+]
+
+# 上の条件に合っていても送らないポスト
+EXCLUDE_KEYWORDS = [
+    # お知らせ類
+    "営業時間",
+    "査定受付",
+    "精算時間",
+    "おはようございます",
+    "定休日",
+    "店頭買取業務休止",
+    "買取価格等に関するお問い合わせ",
     # アクスタ
     "アクスタ",
     "アクリルスタンド",
@@ -20,17 +35,9 @@ INCLUDE_KEYWORDS = [
     "mgex",
     "1/144",
     "1/100",
-]
-
-# 上のキーワードを含んでいても送らないポスト
-EXCLUDE_KEYWORDS = [
-    "営業時間",
-    "査定受付",
-    "精算時間",
-    "おはようございます",
-    "定休日",
-    "店頭買取業務休止",
-    "買取価格等に関するお問い合わせ",
+    # トミカ
+    "トミカ",
+    "tomica",
 ]
 
 def load_last_tweet_id():
@@ -75,7 +82,11 @@ def _contains_any(text: str, keywords) -> bool:
     return any(_normalize(k) in normalized for k in keywords)
 
 def should_notify(text: str) -> bool:
-    return _contains_any(text, INCLUDE_KEYWORDS) and not _contains_any(text, EXCLUDE_KEYWORDS)
+    return (
+        _contains_any(text, REQUIRED_KEYWORDS)
+        and _contains_any(text, INCLUDE_KEYWORDS)
+        and not _contains_any(text, EXCLUDE_KEYWORDS)
+    )
 
 def send_to_discord(webhook_url, tweet_text, tweet_url):
     payload = {
