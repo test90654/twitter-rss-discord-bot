@@ -522,7 +522,8 @@ def main():
         text = t.get("text") or t.get("full_text") or ""
         when = tweet_time(t)
         price_lines = sum(1 for ln in text.splitlines() if PRICE_RE.match(normalize_name(ln)))
-        if find_items_heading(text) is None and price_lines >= 5:
+        recent = when is not None and (now.date() - when.date()).days <= 7
+        if find_items_heading(text) is None and price_lines >= 20 and recent:
             first = normalize_name(text.strip().splitlines()[0])[:40] if text.strip() else ""
             day = when.strftime("%Y-%m-%d %H:%M") if when else "?"
             print(f"::warning::price-like post without heading ({day}) https://x.com/{TARGET_USER}/status/{t.get('id', '')}")
