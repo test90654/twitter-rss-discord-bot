@@ -85,7 +85,7 @@ def check_twitter_secrets():
         )
 
 
-def fetch_tweets(max_count=20):
+def fetch_tweets(max_count=40):
     """twitter-cli で最新のポストを取得する（長いポストも全文が返る）"""
     check_twitter_secrets()
     print(f"@{TARGET_USER} のポストを取得します...")
@@ -115,17 +115,41 @@ def tweet_time(tweet):
             return None
 
 
-def find_today_post(tweets, today):
-    """今日（日本時間）の「本日の商品」のポストのうち、いちばん新しいもの"""
-    best = None
+def find_buyback_posts(tweets, today, lookback_days=7):
+    """直近 lookback_days 日（日本時間）の「本日の商品」のポストを、日付ごとにいちばん新しいもので返す。
+    {"YYYY-MM-DD": ポスト}。GitHub の定期実行は数時間〜半日遅れて動くことがあるため、
+    実行した日の日付ではなく、ポストの投稿日で記録する"""
+    oldest = today - timedelta(days=lookback_days)
+    best = {}
     for t in tweets:
         text = t.get("text") or t.get("full_text") or ""
         when = tweet_time(t)
-        if ITEMS_HEADING not in text or when is None or when.date() != today:
+        if ITEMS_HEADING not in text or when is None or not (oldest <= when.date() <= today):
             continue
-        if best is None or when > best[0]:
-            best = (when, t)
-    return best[1] if best else None
+        key = when.strftime("%Y-%m-%d")
+        if key not in best or when > best[key][0]:
+            best[key] = (when, t)
+    return {k: v[1] for k, v in best.items()}
+
+
+DATE_HEADER_RE = re.compile(r"^(\d{4})[-/](\d{1,2})[-/](\d{1,2})$")
+
+
+def header_date(value):
+    """履歴ログの見出し（2026-12-07 / 2026/12/7 など）を YYYY-MM-DD にそろえる。日付でなければ None"""
+    m = DATE_HEADER_RE.match(str(value).strip())
+    return f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}" if m else None
+
+
+def dates_to_record(post_dates, history_headers):
+    """シートにまだ記録していない日付（記録済みの最後の日より新しいもの）を古い順に返す。
+    履歴ログは左から日付順に並んでいるので、それより前の日を後から差し込むことはしない"""
+    recorded = [d for d in (header_date(h) for h in history_headers) if d]
+    last = max(recorded) if recorded else ""
+    targets = sorted(d for d in post_dates if d > last)
+    if not recorded and targets:
+        targets = targets[-1:]  # 初めて記録するときは最新の1日分だけ
+    return targets
 
 
 # ============================================================
@@ -469,40 +493,54 @@ def main():
         return
 
     now = datetime.now(JST)
-    today = now.strftime("%Y-%m-%d")
     print(f"取得開始: {now.strftime('%Y-%m-%d %H:%M:%S')}")
 
     if not SPREADSHEET_ID:
         raise ValueError("スプレッドシートIDが未設定です。Secretsの SPREADSHEET_ID_NAKANO を設定してください。")
 
-    post = find_today_post(fetch_tweets(), now.date())
-    if post is None:
+    tweets = fetch_tweets()
+    posts = find_buyback_posts(tweets, now.date())
+    print(f"取得したポスト: {len(tweets)}件 / 「本日の商品」のポストがある日: {', '.join(sorted(posts)) or 'なし'}")
+    if not posts:
         # ポストがない日はプライズ品の買取をしていない。前日の一覧はそのまま残し、更新しない
-        print("今日の「本日の商品」のポストはまだありません。シートは更新しません。")
-        print("::notice::no buyback post today; sheet not updated")
+        print("直近の「本日の商品」のポストがありません。シートは更新しません。")
+        print("::notice::no buyback post found; sheet not updated")
         return
 
-    post_url = f"https://x.com/{TARGET_USER}/status/{post.get('id', '')}"
-    print(f"対象のポスト: {post_url}")
-    items, skipped = parse_items(post.get("text") or post.get("full_text") or "")
-    for s in skipped:
-        print(f"  セットのため除外: {s}")
-
-    if not items:
-        msg = (
-            f"⚠️ **【{SHOP_LABEL}】商品取得0件アラート**\n"
-            f"今日のポストから商品を読み取れませんでした。投稿の形式が変わった可能性があります。\n{post_url}"
-        )
-        print(msg)
-        send_discord_notification(DISCORD_WEBHOOK_URL, msg)
-        print("::error::0 items parsed (see log)")
-        sys.exit(1)
-
-    print(f"取得件数: {len(items)}件")
     ss = open_spreadsheet()
     current_sheet = init_worksheet(ss, SHEET_CURRENT, HEADERS_CURRENT)
     history_sheet = init_worksheet(ss, SHEET_HISTORY, HEADERS_HISTORY)
-    write_items(current_sheet, history_sheet, items, today)
+    targets = dates_to_record(posts, history_sheet.row_values(1))
+    if not targets:
+        print(f"{max(posts)} までのポストは記録済みです。シートは更新しません。")
+        print(f"::notice::already recorded up to {max(posts)}")
+        return
+
+    failed = False
+    for post_date in targets:
+        post = posts[post_date]
+        post_url = f"https://x.com/{TARGET_USER}/status/{post.get('id', '')}"
+        print(f"--- {post_date} のポスト: {post_url}")
+        items, skipped = parse_items(post.get("text") or post.get("full_text") or "")
+        for s in skipped:
+            print(f"  セットのため除外: {s}")
+
+        if not items:
+            msg = (
+                f"⚠️ **【{SHOP_LABEL}】商品取得0件アラート**\n"
+                f"{post_date} のポストから商品を読み取れませんでした。投稿の形式が変わった可能性があります。\n{post_url}"
+            )
+            print(msg)
+            send_discord_notification(DISCORD_WEBHOOK_URL, msg)
+            print(f"::error::0 items parsed for {post_date} (see log)")
+            failed = True
+            continue
+
+        print(f"取得件数: {len(items)}件")
+        write_items(current_sheet, history_sheet, items, post_date)
+
+    if failed:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
