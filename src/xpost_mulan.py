@@ -590,6 +590,9 @@ def main():
                     "image_file": img_filename,
                     "tweet_url": tweet_url,
                     "posted_at": post_dt.strftime("%Y/%m/%d %H:%M"),
+                    # OCRした日時。自動登録はこれを基準に新しいデータかを判断する
+                    # （Geminiの上限で解析が数日遅れたポストも、解析した直後に自動照合されるように）
+                    "ocr_at": datetime.now(JST).strftime("%Y/%m/%d %H:%M"),
                     "ocr_model": used_model,
                     "parsed_items": parsed_items
                 }

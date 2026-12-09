@@ -34,7 +34,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 QUEUE_DIR = BASE_DIR / "data" / "mulan_queue"
 JST = timezone(timedelta(hours=9))
 
-# これより古いポストのデータは自動登録しない（ダッシュボードで手直し・スキップ済みのものを登録し直さないため）
+# OCRしてからこれより日数が経ったデータは自動登録しない（ダッシュボードで手直し・スキップ済みのものを登録し直さないため）
 MAX_AGE_DAYS = float(os.environ.get("MULAN_AUTO_MAX_AGE_DAYS", "3"))
 
 _raw_cal = os.environ.get("SPREADSHEET_ID_CALENDAR", "")
@@ -44,6 +44,17 @@ DISCORD_WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL", "")
 
 _PRICE_RE = re.compile(r"^\d{2,7}$")
 _DATE_RE = re.compile(r"^\d{4}/\d{1,2}/\d{1,2}$")
+
+
+def data_datetime(meta):
+    """
+    データが作られた日時。OCRした日時（ocr_at）があればそれ、無ければ投稿日時。
+    Geminiの上限で解析が数日遅れたポストも、解析した直後なら自動照合の対象にするため。
+    """
+    try:
+        return datetime.strptime(str(meta.get("ocr_at") or ""), "%Y/%m/%d %H:%M").replace(tzinfo=JST)
+    except ValueError:
+        return post_datetime(meta)
 
 
 def post_datetime(meta):
@@ -131,7 +142,7 @@ def main():
         if not args.all:
             if meta.get("auto_checked_at"):
                 continue
-            dt = post_datetime(meta)
+            dt = data_datetime(meta)
             if dt is None or now - dt > timedelta(days=MAX_AGE_DAYS):
                 continue
         if any(not it.get("_registered") for it in meta.get("parsed_items", [])):

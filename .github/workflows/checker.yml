@@ -8,6 +8,12 @@ on:
 permissions:
   contents: write
 
+# 1回の実行が1時間を超えることがあるので、前の実行が終わるまで次の実行を待たせる
+# （同時に動くと同じファイルを書き換えて push が拒否され、OCR・自動照合の結果が消えるため）
+concurrency:
+  group: twitter-buyback-monitor
+  cancel-in-progress: false
+
 jobs:
   check-tweets:
     runs-on: ubuntu-latest
@@ -15,6 +21,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -57,6 +65,7 @@ jobs:
 
       # 商品名を入荷カレンダー・登録済みの商品名と照合し、間違いが無いものだけスプレッドシートに自動登録する
       - name: Auto-register verified Mulan items
+        if: ${{ !cancelled() }}
         continue-on-error: true
         env:
           GCP_CREDENTIALS_JSON: ${{ secrets.GCP_CREDENTIALS_JSON }}
@@ -67,13 +76,24 @@ jobs:
           python src/mulan_auto_register.py
 
       - name: Run Jump Calendar Prize Monitor
+        if: ${{ !cancelled() }}
         continue-on-error: true
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL_JUMPCAL }}
         run: |
           python src/jumpcal_prize.py
 
+      # 実行中に他のワークフロー（ラーメン週報など）が push していると、そのままでは push が拒否されて
+      # この実行の結果（OCR・自動照合・処理済みID）がすべて失われる。コミット前に最新の main を取り込む
+      - name: Pull latest main before commit
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --autostash origin main
+
       - name: Commit states and queue data
+        if: ${{ !cancelled() }}
         id: auto_commit
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
@@ -82,7 +102,7 @@ jobs:
 
       # 新しいOCRデータがコミットされたときだけダッシュボード（Render）を再デプロイする
       - name: Trigger Render Deploy
-        if: steps.auto_commit.outputs.changes_detected == 'true'
+        if: ${{ !cancelled() && steps.auto_commit.outputs.changes_detected == 'true' }}
         env:
           RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
         run: |

@@ -79,6 +79,35 @@ from mulan_sheet import (  # noqa: E402
 from mulan_sheet import append_to_result_sheet as _append_row  # noqa: E402
 from mulan_sheet import append_many_to_result_sheet  # noqa: E402
 
+# --- 要確認の判定 ---
+# 自動登録（mulan_auto_register.py）の照合結果 _check.status:
+#   verified（綴りに間違いなし） / suspect（読み間違いの疑い） / unknown（参照する商品名が無く照合できず）
+# 「要確認」= 読み間違いの疑い・まだ照合していない・価格や更新日がおかしい（自動登録できない）もの
+_PRICE_OK = re.compile(r"^\d{2,7}$")
+_DATE_OK = re.compile(r"^\d{4}/\d{1,2}/\d{1,2}$")
+
+def review_reasons(item):
+    """要確認の理由のリスト。空なら要確認ではない"""
+    reasons = []
+    status = (item.get("_check") or {}).get("status")
+    if status == "suspect":
+        reasons.append("読み間違いの疑い")
+    elif status is None:
+        reasons.append("自動照合していない")
+    if not _PRICE_OK.match(re.sub(r"[,，円¥\s]", "", str(item.get("price") or ""))):
+        reasons.append("価格が数字でない")
+    if not _DATE_OK.match(str(item.get("update_date") or "")):
+        reasons.append("更新日の形式がおかしい")
+    return reasons
+
+def needs_review(item):
+    return bool(review_reasons(item))
+
+VIEW_REVIEW = "⚠️ 要確認だけ"
+VIEW_PENDING = "📝 未登録すべて"
+VIEW_ALL = "📋 すべて（登録済みも）"
+VIEW_MODES = [VIEW_REVIEW, VIEW_PENDING, VIEW_ALL]
+
 def queue_label(path):
     """
     データファイル名（ポストID_画像番号.json）の代わりに、選択欄に出す日本語の名前。
@@ -96,9 +125,11 @@ def queue_label(path):
     num = path.stem.rsplit("_", 1)[-1]
     items = m.get("parsed_items", [])
     pending = sum(1 for it in items if not it.get("_registered"))
+    review = sum(1 for it in items if not it.get("_registered") and needs_review(it))
     parts = [f"🏪 {store}", f"{posted} 投稿" if posted else "投稿日不明"]
     if num.isdigit():
         parts.append(f"画像{num}枚目")
+    parts.append(f"⚠️要確認 {review}" if review else "✅要確認なし")
     parts.append(f"未登録 {pending} / {len(items)}件")
     return "｜".join(parts)
 
@@ -162,6 +193,11 @@ if not json_files:
     st.stop()
 
 st.sidebar.markdown(f"残り件数: **{len(json_files)}件**")
+view_mode = st.sidebar.radio(
+    "表示する商品", VIEW_MODES, index=0, key="view_mode",
+    help="要確認だけ：読み間違いの疑い・未照合・価格や更新日の不備がある商品だけを表示します。"
+         "照合できなかっただけ（❔）の商品は隠れますが、「この1枚を一括登録」で一緒に登録されます。",
+)
 # 選択欄の表示名には「未登録 ○件」が入っていて登録のたびに変わる。表示名が変わると Streamlit は
 # 選択欄を作り直して先頭のデータに戻してしまうので、開いているデータを覚えておき、作り直されても同じデータを選ぶ。
 # 開いていたデータが完了・スキップでキューから無くなったときは、同じ位置（＝次のデータ）を選ぶ。
@@ -225,18 +261,38 @@ if selected_json:
     #   これでページ番号・アイテム番号が固定され、登録後に確実に次のページへ移動できる。
     parsed_items = st.session_state[items_session_key]
     total_items = len(parsed_items)
-    total_pages = max(1, (total_items + ITEMS_PER_PAGE - 1) // ITEMS_PER_PAGE)
 
-    page_key = f"page_{tweet_id}"
+    # 表示モードで絞り込んだ商品の番号リスト。ページはこのリストを5件ずつ区切る。
+    # この画面で登録した商品は、ページ番号がずれないよう「登録済み」として表示に残す（just_done）。
+    just_done_key = f"just_done_{tweet_id}"
+    just_done = st.session_state.setdefault(just_done_key, set())
 
     def is_done(item):
         return bool(item.get("_registered", False))
 
+    def is_visible(i):
+        it = parsed_items[i]
+        if view_mode == VIEW_ALL:
+            return True
+        if is_done(it) and i not in just_done:
+            return False
+        return view_mode == VIEW_PENDING or needs_review(it)
+
+    visible = [i for i in range(total_items) if is_visible(i)]
+    total_pages = max(1, (len(visible) + ITEMS_PER_PAGE - 1) // ITEMS_PER_PAGE)
+
+    page_key = f"page_{tweet_id}"
+    # 表示モードを切り替えたらページ位置を選び直す
+    mode_key = f"mode_{tweet_id}"
+    if st.session_state.get(mode_key) != view_mode:
+        st.session_state[mode_key] = view_mode
+        st.session_state.pop(page_key, None)
+
     def first_pending_page():
         """登録済みをパスして、最初に未登録アイテムがあるページを返す"""
-        for i, it in enumerate(parsed_items):
-            if not is_done(it):
-                return i // ITEMS_PER_PAGE
+        for pos, i in enumerate(visible):
+            if not is_done(parsed_items[i]):
+                return pos // ITEMS_PER_PAGE
         return 0
 
     # リロード直後（セッションが新しい）やデータを開いた直後は、続きのページから始める
@@ -247,7 +303,7 @@ if selected_json:
 
     def page_range(p):
         start = p * ITEMS_PER_PAGE
-        return range(start, min(start + ITEMS_PER_PAGE, total_items))
+        return visible[start:start + ITEMS_PER_PAGE]
 
     def page_has_pending(p):
         return any(not is_done(parsed_items[i]) for i in page_range(p))
@@ -284,7 +340,7 @@ if selected_json:
             image_path.rename(DONE_DIR / image_path.name)
         if selected_json.exists():
             selected_json.rename(DONE_DIR / selected_json.name)
-        for k in [items_session_key, page_key]:
+        for k in [items_session_key, page_key, just_done_key]:
             if k in st.session_state:
                 del st.session_state[k]
         st.session_state["flash_msg"] = ("🎉 このデータの全項目の登録が完了しました！次のデータへ進みます。", "🚀")
@@ -314,6 +370,7 @@ if selected_json:
                     sheet_keys.add(key)
                 parsed_items[idx].update(vals)
                 parsed_items[idx]["_registered"] = True
+                just_done.add(idx)
                 save_meta_json()  # 1件ごとに保存（途中でエラーになっても二重登録を防ぐ）
         except Exception as e:
             st.error(f"❌ 登録エラー: {e}")
@@ -327,7 +384,12 @@ if selected_json:
             return True
 
         cur = st.session_state[page_key]
-        if move_page_always or not page_has_pending(cur):
+        if not any(page_has_pending(q) for q in range(total_pages)):
+            # 表示中の商品は全部登録した（表示していない未登録が残っている）
+            st.session_state["flash_msg"] = (
+                f"✅ {len(indices)} 件を登録しました！{skip_note} 表示中の商品はすべて登録済みです。"
+                f"残り {pending_count()} 件は「この1枚を一括登録」で登録できます。", "🎉")
+        elif move_page_always or not page_has_pending(cur):
             new_page = next_pending_page(cur)
             st.session_state[page_key] = new_page
             st.session_state["flash_msg"] = (f"✅ {len(indices)} 件を登録しました！{skip_note} ページ {new_page + 1} へ移動します。", "🎉")
@@ -373,6 +435,7 @@ if selected_json:
             append_many_to_result_sheet(sheet, to_write)
             for idx in indices:
                 parsed_items[idx]["_registered"] = True
+                just_done.add(idx)
             save_meta_json()
         except Exception as e:
             st.error(f"❌ 一括登録エラー（シートには書き込んでいません）: {e}")
@@ -392,10 +455,13 @@ if selected_json:
         """押し間違いを防ぐため、確認を1回はさむ"""
         targets = all_target_indices()
         suspects = sum(1 for i in targets if (parsed_items[i].get("_check") or {}).get("status") == "suspect")
+        hidden = sum(1 for i in targets if i not in visible)
         with container.popover(f"📥 この1枚を一括登録（全ページ {len(targets)} 件）"):
             st.markdown(f"この画像の未登録 **{len(targets)} 件** を、全ページまとめてシート「{sheet_name_for(store)}」に登録します。")
             if suspects:
                 st.warning(f"⚠️ うち {suspects} 件に読み間違いの疑いがあります。先に確認してください。")
+            if hidden:
+                st.info(f"表示モード「{view_mode}」で隠れている {hidden} 件も一緒に登録されます。")
             st.caption("表示中のページでチェックを外した項目は登録しません。")
             if st.button("✅ まとめて登録する", type="primary", key=f"all_confirm_{key_suffix}_{tweet_id}"):
                 if register_all_in_image():
@@ -412,7 +478,7 @@ if selected_json:
             image_path.rename(DONE_DIR / image_path.name)
         if selected_json.exists():
             selected_json.rename(DONE_DIR / selected_json.name)
-        for k in [items_session_key, page_key]:
+        for k in [items_session_key, page_key, just_done_key]:
             if k in st.session_state:
                 del st.session_state[k]
         st.session_state["flash_msg"] = ("⚠️ このデータをスキップしました（キューから除外）。", "🗑️")
@@ -474,7 +540,16 @@ if selected_json:
             st.markdown(f"[🔗 X(Twitter)で元ツイートを開く]({tweet_url})")
 
     with col_list:
-        st.subheader(f"✍️ 事前解析データ確認 (未登録: {pending_count()} / 全 {total_items} 件)")
+        review_n = sum(1 for it in parsed_items if not is_done(it) and needs_review(it))
+        st.subheader(f"✍️ 事前解析データ確認 (⚠️要確認: {review_n} / 未登録: {pending_count()} / 全 {total_items} 件)")
+
+        if not visible:
+            st.success(
+                f"✅ この画像に「{view_mode}」の商品はありません。"
+                f"残りの未登録 {pending_count()} 件は、読み間違いの疑いが無い（照合できなかっただけの❔を含む）商品です。"
+                "画像と見比べて問題なければ「この1枚を一括登録」で登録できます。"
+                "中身を見たいときは、左の「表示する商品」を「未登録すべて」に切り替えてください。"
+            )
 
         def go_prev():
             st.session_state[page_key] = max(0, st.session_state[page_key] - 1)
@@ -528,6 +603,9 @@ if selected_json:
                                   key=f"suggest_{tweet_id}_{idx}", on_click=apply_suggestion)
                 elif check.get("status") == "unknown":
                     st.caption("❔ 入荷リスト・登録済みの商品名に近いものが無いため、自動登録しませんでした")
+                other = [r for r in review_reasons(item) if r != "読み間違いの疑い"]
+                if other:
+                    st.warning("⚠️ " + "・".join(other))
 
                 c1, c2 = st.columns([2, 1])
                 c3, c4 = st.columns([1, 1])
