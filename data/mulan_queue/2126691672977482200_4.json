@@ -12,452 +12,1779 @@
       "name": "パレード その他プライズ（商品名 50 音順） ハロウィンがまぐちポーチ① ちいかわ",
       "price": "1400",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "緑谷出久 × ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.129,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "ハロウィンがまぐちポーチ",
+          "1"
+        ],
+        "missing": [
+          "緑谷出久"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) ハロウィンがまぐちポーチ1 ちいかわ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） ハロウィンがまぐちポーチ① ハチワレ",
       "price": "1200",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "爆豪勝己 × ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.129,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "ハロウィンがまぐちポーチ",
+          "1"
+        ],
+        "missing": [
+          "爆豪勝己"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) ハロウィンがまぐちポーチ1 ハチワレ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） ハロウィンがまぐちポーチ① うさぎ",
       "price": "1500",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "轟焦凍 × うさぎ",
+        "source": "登録済み/sheet1",
+        "score": 0.1,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "ハロウィンがまぐちポーチ",
+          "1"
+        ],
+        "missing": [
+          "轟焦凍"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) ハロウィンがまぐちポーチ1 うさぎ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） ハロウィンがまぐちポーチ② モモンガ",
       "price": "1200",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "がま口ポーチ モモンガ",
+        "source": "登録済み/sheet1",
+        "score": 0.129,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "ハロウィンがまぐちポーチ",
+          "2"
+        ],
+        "missing": [
+          "がま口ポーチ"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) ハロウィンがまぐちポーチ2 モモンガ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） ハロウィンがまぐちポーチ② 古本屋",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "呪祓ノ型 宿儺 2",
+        "source": "登録済み/sheet1",
+        "score": 0.033,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "ハロウィンがまぐちポーチ",
+          "古本屋"
+        ],
+        "missing": [
+          "呪祓ノ型",
+          "宿儺"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) ハロウィンがまぐちポーチ2 古本屋",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） ハロウィンがまぐちポーチ② シーサー",
       "price": "1100",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "呪祓ノ型 宿儺 2",
+        "source": "登録済み/sheet1",
+        "score": 0.032,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "ハロウィンがまぐちポーチ",
+          "シーサー"
+        ],
+        "missing": [
+          "呪祓ノ型",
+          "宿儺"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) ハロウィンがまぐちポーチ2 シーサー",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） ハロウィンがまぐちポーチ② くりまんじゅう",
       "price": "1600",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ くりまんじゅう",
+        "source": "登録済み/sheet1",
+        "score": 0.206,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "ハロウィンがまぐちポーチ",
+          "2"
+        ],
+        "missing": [
+          "big",
+          "ぬいぐるみ"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) ハロウィンがまぐちポーチ2 くりまんじゅう",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） 指先パペット パジャマパーティー ちいかわ",
       "price": "1200",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "指先パペット パジャマパーティー ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.576,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "その他プライズ(商品名 50 音順) 指先パペット パジャマパーティー ちいかわ",
+        "reason": "「その他プライズ」「商品名」「50」「音順」が参照名に見当たりません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） 指先パペット パジャマパーティー ハチワレ",
       "price": "1200",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "指先パペット パジャマパーティー ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.576,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "その他プライズ(商品名 50 音順) 指先パペット パジャマパーティー ハチワレ",
+        "reason": "「その他プライズ」「商品名」「50」「音順」が参照名に見当たりません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） 指先パペット パジャマパーティー うさぎ",
       "price": "1500",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "指先パペット パジャマパーティー うさぎ",
+        "source": "登録済み/sheet1",
+        "score": 0.562,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "その他プライズ(商品名 50 音順) 指先パペット パジャマパーティー うさぎ",
+        "reason": "「その他プライズ」「商品名」「50」「音順」が参照名に見当たりません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） いろんな泣き顔ちいかわマスコット（3種共通）",
       "price": "900",
       "update_date": "2026/11/29",
-      "model_number": "16988"
+      "model_number": "16988",
+      "_check": {
+        "status": "unknown",
+        "ref": "エイコー プライズ",
+        "source": "登録済み/sheet1",
+        "score": 0.129,
+        "unmatched": [
+          "商品名",
+          "50",
+          "音順",
+          "いろんな泣き顔ちいかわマスコット",
+          "3",
+          "種共通"
+        ],
+        "missing": [],
+        "suggestion": "プライズ(商品名 50 音順) いろんな泣き顔ちいかわマスコット(3種共通)",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） うさぎがいっぱいマスコット（3種共通）",
       "price": "1300",
       "update_date": "2026/11/29",
-      "model_number": "15059"
+      "model_number": "15059",
+      "_check": {
+        "status": "suspect",
+        "ref": "うさぎがいっぱいマスコット (3種共通)",
+        "source": "登録済み/sheet1",
+        "score": 0.607,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "プライズ(商品名 50 音順) うさぎがいっぱいマスコット(3種共通)",
+        "reason": "「プライズ」「商品名」「50」「音順」が参照名に見当たりません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） おしりふりふり BIG ぬいぐるみ ちいかわ",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": "16925"
+      "model_number": "16925",
+      "_check": {
+        "status": "suspect",
+        "ref": "おしりふりふり BIG ぬいぐるみ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.633,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "プライズ(商品名 50 音順) おしりふりふり BIG ぬいぐるみ ちいかわ",
+        "reason": "「プライズ」「商品名」「50」「音順」が参照名に見当たりません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） おしりふりふり BIG ぬいぐるみ ハチワレ",
       "price": "900",
       "update_date": "2026/11/29",
-      "model_number": "16927"
+      "model_number": "16927",
+      "_check": {
+        "status": "suspect",
+        "ref": "おしりふりふり BIG ぬいぐるみ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "ハチワレ"
+        ],
+        "missing": [
+          "ちいかわ"
+        ],
+        "suggestion": "プライズ(商品名 50 音順) おしりふりふり BIG ぬいぐるみ ハチワレ",
+        "reason": "「プライズ」「商品名」「50」「音順」「ハチワレ」が参照名に見当たりません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） ハロウィンがまぐちポーチ② ラッコ",
       "price": "2400",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "討伐マスコット ② ラッコ",
+        "source": "登録済み/sheet1",
+        "score": 0.133,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "ハロウィンがまぐちポーチ"
+        ],
+        "missing": [
+          "討伐マスコット"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) ハロウィンがまぐちポーチ2 ラッコ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） BIG 収納バスケット（2種共通）",
       "price": "1200",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "シナモン (2種共通)",
+        "source": "登録済み/sheet1",
+        "score": 0.143,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "BIG",
+          "収納バスケット"
+        ],
+        "missing": [
+          "シナモン"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) BIG 収納バスケット(2種共通)",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） ふたつきおかおマグカップ ちいかわ",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "緑谷出久 × ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.133,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "ふたつきおかおマグカップ"
+        ],
+        "missing": [
+          "緑谷出久"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) ふたつきおかおマグカップ ちいかわ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） ふたつきおかおマグカップ ハチワレ",
       "price": "800",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "爆豪勝己 × ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.133,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "ふたつきおかおマグカップ"
+        ],
+        "missing": [
+          "爆豪勝己"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) ふたつきおかおマグカップ ハチワレ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） ふたつきおかおマグカップ うさぎ",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "轟焦凍 × うさぎ",
+        "source": "登録済み/sheet1",
+        "score": 0.103,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "ふたつきおかおマグカップ"
+        ],
+        "missing": [
+          "轟焦凍"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) ふたつきおかおマグカップ うさぎ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） Baby ぬいぐるみパスケースポーチ① ちいかわ",
       "price": "1400",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.111,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "Baby",
+          "ぬいぐるみパスケースポーチ",
+          "1"
+        ],
+        "missing": [
+          "big"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) Baby ぬいぐるみパスケースポーチ1 ちいかわ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） Baby ぬいぐるみパスケースポーチ① ハチワレ",
       "price": "1200",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "爆豪勝己 × ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.111,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "Baby",
+          "ぬいぐるみパスケースポーチ",
+          "1"
+        ],
+        "missing": [
+          "爆豪勝己"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) Baby ぬいぐるみパスケースポーチ1 ハチワレ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） Baby ぬいぐるみパスケースポーチ① くりまんじゅう",
       "price": "1800",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ くりまんじゅう",
+        "source": "登録済み/sheet1",
+        "score": 0.179,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "Baby",
+          "ぬいぐるみパスケースポーチ",
+          "1"
+        ],
+        "missing": [
+          "big"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) Baby ぬいぐるみパスケースポーチ1 くりまんじゅう",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） Baby ぬいぐるみパスケースポーチ① シーサー",
       "price": "1500",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "📢11/29更新📢",
+        "source": "ポスト本文",
+        "score": 0.028,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "Baby",
+          "ぬいぐるみパスケースポーチ",
+          "シーサー"
+        ],
+        "missing": [
+          "📢11",
+          "29",
+          "更新📢"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) Baby ぬいぐるみパスケースポーチ1 シーサー",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） Baby ぬいぐるみパスケースポーチ② うさぎ",
       "price": "1800",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "轟焦凍 × うさぎ",
+        "source": "登録済み/sheet1",
+        "score": 0.086,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "Baby",
+          "ぬいぐるみパスケースポーチ",
+          "2"
+        ],
+        "missing": [
+          "轟焦凍"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) Baby ぬいぐるみパスケースポーチ2 うさぎ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） Baby ぬいぐるみパスケースポーチ② モモンガ",
       "price": "1200",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パジャマ BIG ぬいぐるみ 2 モモンガ",
+        "source": "登録済み/sheet1",
+        "score": 0.139,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "Baby",
+          "ぬいぐるみパスケースポーチ"
+        ],
+        "missing": [
+          "パジャマ",
+          "big"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) Baby ぬいぐるみパスケースポーチ2 モモンガ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） Baby ぬいぐるみパスケースポーチ② ラッコ",
       "price": "1800",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "討伐マスコット ② ラッコ",
+        "source": "登録済み/sheet1",
+        "score": 0.114,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "Baby",
+          "ぬいぐるみパスケースポーチ"
+        ],
+        "missing": [
+          "討伐マスコット"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) Baby ぬいぐるみパスケースポーチ2 ラッコ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） Baby ぬいぐるみパスケースポーチ② 古本屋",
       "price": "1600",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "呪祓ノ型 宿儺 2",
+        "source": "登録済み/sheet1",
+        "score": 0.029,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "Baby",
+          "ぬいぐるみパスケースポーチ",
+          "古本屋"
+        ],
+        "missing": [
+          "呪祓ノ型",
+          "宿儺"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) Baby ぬいぐるみパスケースポーチ2 古本屋",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） Baby ポケットいっぱいバッグ（2種共通）",
       "price": "1300",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "シナモン (2種共通)",
+        "source": "登録済み/sheet1",
+        "score": 0.121,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "Baby",
+          "ポケットいっぱいバッグ"
+        ],
+        "missing": [
+          "シナモン"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) Baby ポケットいっぱいバッグ(2種共通)",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） 窓付きおかおミニポーチ ちいかわ",
       "price": "900",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "緑谷出久 × ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.138,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "窓付きおかおミニポーチ"
+        ],
+        "missing": [
+          "緑谷出久"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) 窓付きおかおミニポーチ ちいかわ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） 窓付きおかおミニポーチ ハチワレ",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "爆豪勝己 × ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.138,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "窓付きおかおミニポーチ"
+        ],
+        "missing": [
+          "爆豪勝己"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) 窓付きおかおミニポーチ ハチワレ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） 窓付きおかおミニポーチ うさぎ",
       "price": "1200",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "轟焦凍 × うさぎ",
+        "source": "登録済み/sheet1",
+        "score": 0.107,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "窓付きおかおミニポーチ"
+        ],
+        "missing": [
+          "轟焦凍"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) 窓付きおかおミニポーチ うさぎ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） 窓付きおかおミニポーチ モモンガ",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "がま口ポーチ モモンガ",
+        "source": "登録済み/sheet1",
+        "score": 0.138,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "窓付きおかおミニポーチ"
+        ],
+        "missing": [
+          "がま口ポーチ"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) 窓付きおかおミニポーチ モモンガ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） 窓付きおかおミニポーチ くりまんじゅう",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ くりまんじゅう",
+        "source": "登録済み/sheet1",
+        "score": 0.219,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "窓付きおかおミニポーチ"
+        ],
+        "missing": [
+          "big",
+          "ぬいぐるみ"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) 窓付きおかおミニポーチ くりまんじゅう",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） 窓付きおかおミニポーチ ラッコ",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "討伐マスコット ② ラッコ",
+        "source": "登録済み/sheet1",
+        "score": 0.107,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "窓付きおかおミニポーチ"
+        ],
+        "missing": [
+          "討伐マスコット",
+          "2"
+        ],
+        "suggestion": "その他プライズ(商品名 50 音順) 窓付きおかおミニポーチ ラッコ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） 窓付きおかおミニポーチ シーサー",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） 窓付きおかおミニポーチ 古本屋",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） ラグマット ねそべり ちいかわ",
       "price": "1800",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "ラグマット ねそべり ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.481,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "その他プライズ(商品名 50 音順) ラグマット ねそべり ちいかわ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） ラグマット ねそべり ハチワレ",
       "price": "1600",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "ラグマット ねそべり ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.481,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "その他プライズ(商品名 50 音順) ラグマット ねそべり ハチワレ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） おしりふりふり BIG ぬいぐるみ うさぎ",
       "price": "1500",
       "update_date": "2026/11/29",
-      "model_number": "16928"
+      "model_number": "16928",
+      "_check": {
+        "status": "suspect",
+        "ref": "おしりふりふり BIG ぬいぐるみ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.517,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "うさぎ"
+        ],
+        "missing": [
+          "ちいかわ"
+        ],
+        "suggestion": "プライズ(商品名 50 音順) おしりふりふり BIG ぬいぐるみ うさぎ",
+        "reason": "「プライズ」「商品名」「50」「音順」「うさぎ」が参照名に見当たりません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） おしりふりふり BIG ぬいぐるみ モモンガ",
       "price": "900",
       "update_date": "2026/11/29",
-      "model_number": "16955"
+      "model_number": "16955",
+      "_check": {
+        "status": "suspect",
+        "ref": "おしりふりふり BIG ぬいぐるみ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "モモンガ"
+        ],
+        "missing": [
+          "ちいかわ"
+        ],
+        "suggestion": "プライズ(商品名 50 音順) おしりふりふり BIG ぬいぐるみ モモンガ",
+        "reason": "「プライズ」「商品名」「50」「音順」「モモンガ」が参照名に見当たりません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） 七夕ぬいぐるみ うさぎ",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": "17676"
+      "model_number": "17676",
+      "_check": {
+        "status": "unknown",
+        "ref": "七夕ぬいぐるみ ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.333,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "うさぎ"
+        ],
+        "missing": [
+          "ハチワレ"
+        ],
+        "suggestion": "プライズ(商品名 50 音順) 七夕ぬいぐるみ うさぎ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） だららん BIG ぬいぐるみ ちいかわ",
       "price": "1200",
       "update_date": "2026/11/29",
-      "model_number": "15070"
+      "model_number": "15070",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.444,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "だららん"
+        ],
+        "missing": [],
+        "suggestion": "プライズ(商品名 50 音順) だららん BIG ぬいぐるみ ちいかわ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） だららん BIG ぬいぐるみ ハチワレ",
       "price": "1200",
       "update_date": "2026/11/29",
-      "model_number": "15130"
+      "model_number": "15130",
+      "_check": {
+        "status": "unknown",
+        "ref": "ハチさん BIG ぬいぐるみ ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.444,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "だららん"
+        ],
+        "missing": [
+          "ハチさん"
+        ],
+        "suggestion": "プライズ(商品名 50 音順) だららん BIG ぬいぐるみ ハチワレ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） だららん BIG ぬいぐるみ うさぎ",
       "price": "1800",
       "update_date": "2026/11/29",
-      "model_number": "15151"
+      "model_number": "15151",
+      "_check": {
+        "status": "unknown",
+        "ref": "ハチさん BIG ぬいぐるみ うさぎ",
+        "source": "登録済み/sheet1",
+        "score": 0.423,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "だららん"
+        ],
+        "missing": [
+          "ハチさん"
+        ],
+        "suggestion": "プライズ(商品名 50 音順) だららん BIG ぬいぐるみ うさぎ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） だららん BIG ぬいぐるみ モモンガ",
       "price": "1200",
       "update_date": "2026/11/29",
-      "model_number": "17320"
+      "model_number": "17320",
+      "_check": {
+        "status": "unknown",
+        "ref": "パジャマ BIG ぬいぐるみ 2 モモンガ",
+        "source": "登録済み/sheet1",
+        "score": 0.444,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "だららん"
+        ],
+        "missing": [
+          "パジャマ",
+          "2"
+        ],
+        "suggestion": "プライズ(商品名 50 音順) だららん BIG ぬいぐるみ モモンガ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） ちいかわがいっぱいマスコット（3種共通）",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": "14420"
+      "model_number": "14420",
+      "_check": {
+        "status": "unknown",
+        "ref": "エイコー プライズ",
+        "source": "登録済み/sheet1",
+        "score": 0.138,
+        "unmatched": [
+          "商品名",
+          "50",
+          "音順",
+          "ちいかわがいっぱいマスコット",
+          "3",
+          "種共通"
+        ],
+        "missing": [],
+        "suggestion": "プライズ(商品名 50 音順) ちいかわがいっぱいマスコット(3種共通)",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） 超 BIG ぬいぐるみ うさぎ〜ヤハ〜",
       "price": "2500",
       "update_date": "2026/11/29",
-      "model_number": "14633"
+      "model_number": "14633",
+      "_check": {
+        "status": "unknown",
+        "ref": "ハチさん BIG ぬいぐるみ うさぎ",
+        "source": "登録済み/sheet1",
+        "score": 0.458,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "ヤハ"
+        ],
+        "missing": [
+          "ハチさん"
+        ],
+        "suggestion": "プライズ(商品名 50 音順) 超 BIG ぬいぐるみ うさぎ〜ヤハ〜",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） 泣いちゃったぬいぐるみ ちいかわ",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": "17327"
+      "model_number": "17327",
+      "_check": {
+        "status": "unknown",
+        "ref": "泣いちゃったぬいぐるみ ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.423,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "ちいかわ"
+        ],
+        "missing": [
+          "ハチワレ"
+        ],
+        "suggestion": "プライズ(商品名 50 音順) 泣いちゃったぬいぐるみ ちいかわ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） 泣いちゃったぬいぐるみ ハチワレ",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": "17327"
+      "model_number": "17327",
+      "_check": {
+        "status": "suspect",
+        "ref": "泣いちゃったぬいぐるみ ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.577,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "プライズ(商品名 50 音順) 泣いちゃったぬいぐるみ ハチワレ",
+        "reason": "「プライズ」「商品名」「50」「音順」が参照名に見当たりません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） 泣いちゃったぬいぐるみ うさぎ",
       "price": "1400",
       "update_date": "2026/11/29",
-      "model_number": "17327"
+      "model_number": "17327",
+      "_check": {
+        "status": "unknown",
+        "ref": "泣いちゃったぬいぐるみ ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.44,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "うさぎ"
+        ],
+        "missing": [
+          "ハチワレ"
+        ],
+        "suggestion": "プライズ(商品名 50 音順) 泣いちゃったぬいぐるみ うさぎ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） ぬーどるストッパー ちいかわ 合格ラーメン",
       "price": "1200",
       "update_date": "2026/11/29",
-      "model_number": "22488"
+      "model_number": "22488",
+      "_check": {
+        "status": "suspect",
+        "ref": "ちいかわ ぬーどるストッパーフィギュア -合格ラーメン-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.633,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順"
+        ],
+        "missing": [
+          "ぬーどるストッパーフィギュア"
+        ],
+        "suggestion": "プライズ(商品名 50 音順) ぬーどるストッパー ちいかわ 合格ラーメン",
+        "reason": "「プライズ」「商品名」「50」「音順」が参照名に見当たりません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） ぬーどるストッパー ハチワレ 合格ラーメン",
       "price": "1200",
       "update_date": "2026/11/29",
-      "model_number": "22488"
+      "model_number": "22488",
+      "_check": {
+        "status": "unknown",
+        "ref": "ぬーどるストッパー L",
+        "source": "登録済み/sheet1",
+        "score": 0.3,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "ハチワレ",
+          "合格ラーメン"
+        ],
+        "missing": [],
+        "suggestion": "プライズ(商品名 50 音順) ぬーどるストッパー ハチワレ 合格ラーメン",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） ぬーどるストッパー ウラヤハボウズ",
       "price": "1400",
       "update_date": "2026/11/29",
-      "model_number": "19584"
+      "model_number": "19584",
+      "_check": {
+        "status": "unknown",
+        "ref": "ぬーどるストッパー L",
+        "source": "登録済み/sheet1",
+        "score": 0.333,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "ウラヤハボウズ"
+        ],
+        "missing": [],
+        "suggestion": "プライズ(商品名 50 音順) ぬーどるストッパー ウラヤハボウズ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） ハチワレがいっぱいマスコット（3種共通）",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": "14486"
+      "model_number": "14486",
+      "_check": {
+        "status": "unknown",
+        "ref": "エイコー プライズ",
+        "source": "登録済み/sheet1",
+        "score": 0.138,
+        "unmatched": [
+          "商品名",
+          "50",
+          "音順",
+          "ハチワレがいっぱいマスコット",
+          "3",
+          "種共通"
+        ],
+        "missing": [],
+        "suggestion": "プライズ(商品名 50 音順) ハチワレがいっぱいマスコット(3種共通)",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "フリュー プライズ（商品名 50 音順） フンワリモモンガ BIG ぬいぐるみ",
       "price": "1500",
       "update_date": "2026/11/29",
-      "model_number": "16926"
+      "model_number": "16926",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.296,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順",
+          "フンワリモモンガ"
+        ],
+        "missing": [
+          "ちいかわ"
+        ],
+        "suggestion": "プライズ(商品名 50 音順) フンワリモモンガ BIG ぬいぐるみ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "Chiikawa Baby ぬいぐるみくじ A賞 星に包まれたうさぎの BIG クッション",
       "price": "6500",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "低反発クッション うさぎ",
+        "source": "登録済み/sheet1",
+        "score": 0.128,
+        "unmatched": [
+          "Chiikawa",
+          "Baby",
+          "ぬいぐるみくじ",
+          "A賞",
+          "星に包まれたうさぎの",
+          "BIG"
+        ],
+        "missing": [
+          "低反発クッション"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "Chiikawa Baby ぬいぐるみくじ B賞 くまとなかよしなちいかわぬいぐるみ",
       "price": "3500",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ B賞 七海建人",
+        "source": "登録済み/sheet1",
+        "score": 0.053,
+        "unmatched": [
+          "Chiikawa",
+          "Baby",
+          "ぬいぐるみくじ",
+          "くまとなかよしなちいかわぬいぐるみ"
+        ],
+        "missing": [
+          "一番くじ",
+          "七海建人"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "Chiikawa Baby ぬいぐるみくじ C賞 泣いちゃったモモンガぬいぐるみ",
       "price": "2000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ C賞 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.056,
+        "unmatched": [
+          "Chiikawa",
+          "Baby",
+          "ぬいぐるみくじ",
+          "泣いちゃったモモンガぬいぐるみ"
+        ],
+        "missing": [
+          "一番くじ",
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "Chiikawa Baby ぬいぐるみくじ D賞 おまるなハチワレ",
       "price": "1200",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 D賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.069,
+        "unmatched": [
+          "Chiikawa",
+          "Baby",
+          "ぬいぐるみくじ",
+          "おまるなハチワレ"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "Chiikawa Baby ぬいぐるみくじ D賞 ガブっとミルクなくりまんじゅう",
       "price": "1800",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 D賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.056,
+        "unmatched": [
+          "Chiikawa",
+          "Baby",
+          "ぬいぐるみくじ",
+          "ガブっとミルクなくりまんじゅう"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "Chiikawa Baby ぬいぐるみくじ E賞 おくるみマスコット ちいかわ",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.118,
+        "unmatched": [
+          "Chiikawa",
+          "Baby",
+          "ぬいぐるみくじ",
+          "E賞",
+          "おくるみマスコット"
+        ],
+        "missing": [
+          "big"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） ラグマット ねそべり うさぎ",
       "price": "1800",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "ラグマット ねそべり うさぎ",
+        "source": "登録済み/sheet1",
+        "score": 0.462,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "その他プライズ(商品名 50 音順) ラグマット ねそべり うさぎ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "パレード その他プライズ（商品名 50 音順） ラグマット ねそべり モモンガ",
       "price": "1800",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "ラグマット ねそべり モモンガ",
+        "source": "登録済み/sheet1",
+        "score": 0.481,
+        "unmatched": [
+          "その他プライズ",
+          "商品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "その他プライズ(商品名 50 音順) ラグマット ねそべり モモンガ",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "エイコー プライズ（商品名 50 音順） スタープロジェクター",
       "price": "1200",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "エイコー プライズ",
+        "source": "登録済み/sheet1",
+        "score": 0.19,
+        "unmatched": [
+          "商品名",
+          "50",
+          "音順",
+          "スタープロジェクター"
+        ],
+        "missing": [],
+        "suggestion": "プライズ(商品名 50 音順) スタープロジェクター",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "エイコー プライズ（商品名 50 音順） チルタイム蓋付きマグカップ ちいかわ",
       "price": "1200",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "チルタイム蓋付きマグカップ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.607,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "プライズ(商品名 50 音順) チルタイム蓋付きマグカップ ちいかわ",
+        "reason": "「プライズ」「商品名」「50」「音順」が参照名に見当たりません"
+      }
     },
     {
       "name": "エイコー プライズ（商品名 50 音順） チルタイム蓋付きマグカップ ハチワレ",
       "price": "1200",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "チルタイム蓋付きマグカップ ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.607,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "プライズ(商品名 50 音順) チルタイム蓋付きマグカップ ハチワレ",
+        "reason": "「プライズ」「商品名」「50」「音順」が参照名に見当たりません"
+      }
     },
     {
       "name": "エイコー プライズ（商品名 50 音順） チルタイム蓋付きマグカップ うさぎ",
       "price": "1500",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "チルタイム蓋付きマグカップ うさぎ",
+        "source": "登録済み/sheet1",
+        "score": 0.593,
+        "unmatched": [
+          "プライズ",
+          "商品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "プライズ(商品名 50 音順) チルタイム蓋付きマグカップ うさぎ",
+        "reason": "「プライズ」「商品名」「50」「音順」が参照名に見当たりません"
+      }
     },
     {
       "name": "エイコー プライズ（商品名 50 音順） 撮りまーす！カメラ型ライト",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "エイコー プライズ",
+        "source": "登録済み/sheet1",
+        "score": 0.174,
+        "unmatched": [
+          "商品名",
+          "50",
+          "音順",
+          "撮りまーす",
+          "カメラ型ライト"
+        ],
+        "missing": [],
+        "suggestion": "プライズ(商品名 50 音順) 撮りまーす!カメラ型ライト",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "Chiikawa Baby ぬいぐるみくじ E賞 おくるみマスコット ハチワレ",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "爆豪勝己 × ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.118,
+        "unmatched": [
+          "Chiikawa",
+          "Baby",
+          "ぬいぐるみくじ",
+          "E賞",
+          "おくるみマスコット"
+        ],
+        "missing": [
+          "爆豪勝己"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "Chiikawa Baby ぬいぐるみくじ E賞 おくるみマスコット うさぎ",
       "price": "1300",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "轟焦凍 × うさぎ",
+        "source": "登録済み/sheet1",
+        "score": 0.091,
+        "unmatched": [
+          "Chiikawa",
+          "Baby",
+          "ぬいぐるみくじ",
+          "E賞",
+          "おくるみマスコット"
+        ],
+        "missing": [
+          "轟焦凍"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "Chiikawa Baby ぬいぐるみくじ E賞 おくるみマスコット モモンガ",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "がま口ポーチ モモンガ",
+        "source": "登録済み/sheet1",
+        "score": 0.118,
+        "unmatched": [
+          "Chiikawa",
+          "Baby",
+          "ぬいぐるみくじ",
+          "E賞",
+          "おくるみマスコット"
+        ],
+        "missing": [
+          "がま口ポーチ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "Chiikawa Baby ぬいぐるみくじ E賞 おくるみマスコット くりまんじゅう",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ くりまんじゅう",
+        "source": "登録済み/sheet1",
+        "score": 0.189,
+        "unmatched": [
+          "Chiikawa",
+          "Baby",
+          "ぬいぐるみくじ",
+          "E賞",
+          "おくるみマスコット"
+        ],
+        "missing": [
+          "big"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "Chiikawa Baby ぬいぐるみくじ E賞 おくるみマスコット シーサー",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 E賞 夏油傑",
+        "source": "登録済み/sheet1",
+        "score": 0.059,
+        "unmatched": [
+          "Chiikawa",
+          "Baby",
+          "ぬいぐるみくじ",
+          "おくるみマスコット",
+          "シーサー"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "夏油傑"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "Chiikawa Baby ぬいぐるみくじ E賞 おくるみマスコット ラッコ",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "討伐マスコット ② ラッコ",
+        "source": "登録済み/sheet1",
+        "score": 0.091,
+        "unmatched": [
+          "Chiikawa",
+          "Baby",
+          "ぬいぐるみくじ",
+          "E賞",
+          "おくるみマスコット"
+        ],
+        "missing": [
+          "討伐マスコット",
+          "2"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
     },
     {
       "name": "Chiikawa Baby ぬいぐるみくじ E賞 おくるみマスコット 古本屋",
       "price": "1000",
       "update_date": "2026/11/29",
-      "model_number": ""
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 E賞 夏油傑",
+        "source": "登録済み/sheet1",
+        "score": 0.061,
+        "unmatched": [
+          "Chiikawa",
+          "Baby",
+          "ぬいぐるみくじ",
+          "おくるみマスコット",
+          "古本屋"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "夏油傑"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
     }
   ],
-  "ocr_at": "2026/12/08 13:13"
+  "ocr_at": "2026/12/08 13:13",
+  "auto_checked_at": "2026/12/09 10:54"
 }
