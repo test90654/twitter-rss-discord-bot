@@ -501,6 +501,16 @@ def main():
     tweets = fetch_tweets()
     posts = find_buyback_posts(tweets, now.date())
     print(f"取得したポスト: {len(tweets)}件 / 「本日の商品」のポストがある日: {', '.join(sorted(posts)) or 'なし'}")
+    # 価格の行がいくつもあるのに見出しが違うポスト（形式が変わった可能性）を知らせる
+    for t in tweets:
+        text = t.get("text") or t.get("full_text") or ""
+        when = tweet_time(t)
+        price_lines = sum(1 for ln in text.splitlines() if PRICE_RE.match(normalize_name(ln)))
+        if ITEMS_HEADING not in text and price_lines >= 5:
+            first = normalize_name(text.strip().splitlines()[0])[:40] if text.strip() else ""
+            day = when.strftime("%Y-%m-%d %H:%M") if when else "?"
+            print(f"::warning::price-like post without heading ({day}) https://x.com/{TARGET_USER}/status/{t.get('id', '')}")
+            print(f"  見出しが違う価格ポスト: {day} 価格{price_lines}行 「{first}」")
     if not posts:
         # ポストがない日はプライズ品の買取をしていない。前日の一覧はそのまま残し、更新しない
         print("直近の「本日の商品」のポストがありません。シートは更新しません。")
