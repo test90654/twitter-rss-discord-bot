@@ -20,6 +20,16 @@ TARGET_USER = os.environ.get("TARGET_USER", "mulanakiba_chuo")
 STORE_NAME = os.environ.get("STORE_NAME", "ムラ中")
 REQUIRED_HASHTAG = os.environ.get("REQUIRED_HASHTAG", "#ムラ中買取")
 
+# 買取表ではないお知らせ系ポスト（受付中断・受付終了・定休日・目標数達成など）は
+# ハッシュタグが付いていても通知・OCRしない。本文にどれか1つでも含まれていればスキップする
+EXCLUDE_KEYWORDS = [
+    "お知らせ",      # 【買取新規受付中断のお知らせ】【本日の買取新規受付終了のお知らせ】定休日のお知らせ など
+    "受付中断",
+    "受付終了",
+    "目標数達成",    # 💫買取目標数達成💫
+    "規定数",
+]
+
 BASE_DIR = Path(__file__).resolve().parent.parent
 QUEUE_DIR = BASE_DIR / "data" / "mulan_queue"
 QUEUE_DIR.mkdir(parents=True, exist_ok=True)
@@ -508,6 +518,12 @@ def main():
         # 【重要】「#ムラ中買取」が含まれていない場合はスキップする
         if REQUIRED_HASHTAG not in text:
             print(f"Skipping tweet {tweet_id} (No hashtag)")
+            continue
+
+        # お知らせ系のポストは買取表ではないのでスキップする
+        excluded = next((k for k in EXCLUDE_KEYWORDS if k in text), None)
+        if excluded:
+            print(f"Skipping tweet {tweet_id} (お知らせ系: 「{excluded}」を含む)")
             continue
 
         post_dt = get_post_datetime(tweet, tweet_id)
