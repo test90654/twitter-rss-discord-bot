@@ -1,0 +1,497 @@
+{
+  "tweet_id": "2129886385465106808_1",
+  "original_tweet_id": "2129886385465106808",
+  "store": "ムーラン本店",
+  "text": "🔥買取強化🔥12/7更新\n2026年12月13日まで💫\n\n【ブルーアーカイブ】\n買取大大大募集中‼️\n\n目標達成しだい掲載終了となります‼️\n\n#ムーラン本店買取 #秋葉原 https://t.co/MAimwIdcJ6",
+  "image_file": "2129886385465106808_1.jpg",
+  "tweet_url": "https://x.com/MulanAkiba1Fkai/status/2129886385465106808",
+  "posted_at": "2026/12/07 19:31",
+  "ocr_at": "2026/12/09 23:23",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "XStellar ヒカリ",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "Xstellar 乙骨憂太",
+        "source": "登録済み/sheet1",
+        "score": 0.727,
+        "unmatched": [
+          "ヒカリ"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "「ヒカリ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "XStellar ノゾミ",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "Xstellar 乙骨憂太",
+        "source": "登録済み/sheet1",
+        "score": 0.727,
+        "unmatched": [
+          "ノゾミ"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "「ノゾミ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "XStellar ナギサ(水着)",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "Xstellar 乙骨憂太",
+        "source": "登録済み/sheet1",
+        "score": 0.615,
+        "unmatched": [
+          "ナギサ",
+          "水着"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "「ナギサ」「水着」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "XStellar ミカ(水着)",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "Xstellar 乙骨憂太",
+        "source": "登録済み/sheet1",
+        "score": 0.667,
+        "unmatched": [
+          "ミカ",
+          "水着"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "「ミカ」「水着」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "XStellar セイア(水着)",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "Xstellar 乙骨憂太",
+        "source": "登録済み/sheet1",
+        "score": 0.615,
+        "unmatched": [
+          "セイア",
+          "水着"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "「セイア」「水着」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "XStellar ヒカリ",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "Xstellar 乙骨憂太",
+        "source": "登録済み/sheet1",
+        "score": 0.727,
+        "unmatched": [
+          "ヒカリ"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "「ヒカリ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "XStellar ノゾミ",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "Xstellar 乙骨憂太",
+        "source": "登録済み/sheet1",
+        "score": 0.727,
+        "unmatched": [
+          "ノゾミ"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "「ノゾミ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "XStellar ナギサ(水着)",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "Xstellar 乙骨憂太",
+        "source": "登録済み/sheet1",
+        "score": 0.615,
+        "unmatched": [
+          "ナギサ",
+          "水着"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "「ナギサ」「水着」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "XStellar ミカ(水着)",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "Xstellar 乙骨憂太",
+        "source": "登録済み/sheet1",
+        "score": 0.667,
+        "unmatched": [
+          "ミカ",
+          "水着"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "「ミカ」「水着」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "XStellar セイア(水着)",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "Xstellar 乙骨憂太",
+        "source": "登録済み/sheet1",
+        "score": 0.615,
+        "unmatched": [
+          "セイア",
+          "水着"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "「セイア」「水着」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "おすわりフィギュア イオリ",
+      "price": "500",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "おすわりフィギュア フリーレン",
+        "source": "登録済み/sheet1",
+        "score": 0.75,
+        "unmatched": [
+          "イオリ"
+        ],
+        "missing": [
+          "フリーレン"
+        ],
+        "suggestion": "",
+        "reason": "「イオリ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "おすわりフィギュア アコ",
+      "price": "500",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "おすわりフィギュア フリーレン",
+        "source": "登録済み/sheet1",
+        "score": 0.818,
+        "unmatched": [
+          "アコ"
+        ],
+        "missing": [
+          "フリーレン"
+        ],
+        "suggestion": "",
+        "reason": "「アコ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "おすわりフィギュア チナツ",
+      "price": "500",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "おすわりフィギュア フリーレン",
+        "source": "登録済み/sheet1",
+        "score": 0.75,
+        "unmatched": [
+          "チナツ"
+        ],
+        "missing": [
+          "フリーレン"
+        ],
+        "suggestion": "",
+        "reason": "「チナツ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "おすわりフィギュア ヒナ",
+      "price": "900",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "おすわりフィギュア フリーレン",
+        "source": "登録済み/sheet1",
+        "score": 0.818,
+        "unmatched": [
+          "ヒナ"
+        ],
+        "missing": [
+          "フリーレン"
+        ],
+        "suggestion": "",
+        "reason": "「ヒナ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "おすわりフィギュア プラナ",
+      "price": "700",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "おすわりフィギュア フリーレン",
+        "source": "登録済み/sheet1",
+        "score": 0.75,
+        "unmatched": [
+          "プラナ"
+        ],
+        "missing": [
+          "フリーレン"
+        ],
+        "suggestion": "",
+        "reason": "「プラナ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "おすわりフィギュア アロナ",
+      "price": "700",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "おすわりフィギュア フリーレン",
+        "source": "登録済み/sheet1",
+        "score": 0.75,
+        "unmatched": [
+          "アロナ"
+        ],
+        "missing": [
+          "フリーレン"
+        ],
+        "suggestion": "",
+        "reason": "「アロナ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "モニタートップフィギュア プラナ",
+      "price": "1200",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "ブルーアーカイブ モニタートップフィギュア プラナ",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "ブルーアーカイブ"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「ブルーアーカイブ モニタートップフィギュア プラナ」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "モニタートップフィギュア アロナ",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "ブルーアーカイブ モニタートップフィギュア アロナ",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "ブルーアーカイブ"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「ブルーアーカイブ モニタートップフィギュア アロナ」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ちびぐるみ 風紀委員会 ヒナ",
+      "price": "600",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "VIBRATION STARS 日向ヒナタ",
+        "source": "登録済み/sheet1",
+        "score": 0.167,
+        "unmatched": [
+          "ちびぐるみ",
+          "風紀委員会"
+        ],
+        "missing": [
+          "vibration",
+          "stars",
+          "日向ヒナタ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちびぐるみ 風紀委員会 アコ",
+      "price": "500",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "とんがり帽子のアトリエ DXFフィギュア -ココ-",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 0.167,
+        "unmatched": [
+          "ちびぐるみ",
+          "風紀委員会"
+        ],
+        "missing": [
+          "とんがり帽子のアトリエ",
+          "dxfフィギュア",
+          "ココ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちびぐるみ 便利屋68 アル",
+      "price": "600",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "ネリエル (アルファオメガ)",
+        "source": "登録済み/sheet1",
+        "score": 0.167,
+        "unmatched": [
+          "ちびぐるみ",
+          "便利屋",
+          "68"
+        ],
+        "missing": [
+          "ネリエル",
+          "アルファオメガ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちびぐるみ 便利屋68 ムツキ",
+      "price": "500",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちびぐるみ 便利屋68 カヨコ",
+      "price": "500",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちびぐるみ 便利屋68 ハルカ",
+      "price": "600",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    }
+  ],
+  "auto_checked_at": "2026/12/09 23:23"
+}
