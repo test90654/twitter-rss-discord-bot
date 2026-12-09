@@ -124,7 +124,7 @@ def find_buyback_posts(tweets, today, lookback_days=7):
     for t in tweets:
         text = t.get("text") or t.get("full_text") or ""
         when = tweet_time(t)
-        if ITEMS_HEADING not in text or when is None or not (oldest <= when.date() <= today):
+        if find_items_heading(text) is None or when is None or not (oldest <= when.date() <= today):
             continue
         key = when.strftime("%Y-%m-%d")
         if key not in best or when > best[key][0]:
@@ -155,6 +155,18 @@ def dates_to_record(post_dates, history_headers):
 # ============================================================
 # ポストの本文から商品名と価格を取り出す
 # ============================================================
+# 「【本日の商品】」（予約制の日）か「【本日の買取（J)】」（予約不要の日。【本日の商品】の見出しがない）
+ITEMS_HEADING_RE = re.compile(r"【本日の商品】|【本日の買取[^】]*】")
+
+
+def find_items_heading(text):
+    """商品一覧の見出し。両方あれば【本日の商品】を優先する"""
+    exact = text.find(ITEMS_HEADING)
+    if exact >= 0:
+        return re.compile(re.escape(ITEMS_HEADING)).search(text, exact)
+    return ITEMS_HEADING_RE.search(text)
+
+
 PRICE_RE = re.compile(r"^(各)?\s*([0-9][0-9,]*)\s*円")
 DATE_PREFIX_RE = re.compile(r"^\d{1,2}/\d{1,2}\s*")
 SET_RE = re.compile(r"\s*(\d+)\s*SET\s*$", re.IGNORECASE)
@@ -186,15 +198,13 @@ def split_set(name, price, each):
 def parse_items(text):
     """「【本日の商品】」から次の「【…】」までを読み、{商品名: 価格} と 分けられなかったセット品 を返す。
     セット価格を割った単価より、単品として載っている価格を優先する"""
-    start = text.find(ITEMS_HEADING)
-    if start < 0:
+    m_head = find_items_heading(text)
+    if not m_head:
         return {}, []
-    body = text[start + len(ITEMS_HEADING):]
-    nxt = re.search(r"\n\s*【", body)
-    if nxt:
-        body = body[:nxt.start()]
+    body = text[m_head.end():]
 
     singles, from_sets, skipped = {}, {}, []
+    started = False    # 最初の✨の行から商品一覧が始まる（見出しのすぐ後に【買取受付条件】【買取点数】が入る形式もある）
     name = None        # 価格を待っている商品名
     parent_head = ""   # 直前の✨商品の、最後の語（キャラ名）を除いた部分。✨の付かない内訳の行に補う
     sub_item = False
@@ -202,6 +212,12 @@ def parse_items(text):
         line = normalize_name(raw)
         if not line or line.startswith("※"):
             continue
+        if not started:
+            if not line.startswith("✨"):
+                continue
+            started = True
+        elif line.startswith("【"):
+            break  # 商品一覧の後の【買取受付時間】などで終わり
         m = PRICE_RE.match(line)
         if m:
             if not name:
@@ -506,7 +522,7 @@ def main():
         text = t.get("text") or t.get("full_text") or ""
         when = tweet_time(t)
         price_lines = sum(1 for ln in text.splitlines() if PRICE_RE.match(normalize_name(ln)))
-        if ITEMS_HEADING not in text and price_lines >= 5:
+        if find_items_heading(text) is None and price_lines >= 5:
             first = normalize_name(text.strip().splitlines()[0])[:40] if text.strip() else ""
             day = when.strftime("%Y-%m-%d %H:%M") if when else "?"
             print(f"::warning::price-like post without heading ({day}) https://x.com/{TARGET_USER}/status/{t.get('id', '')}")

@@ -45,3 +45,78 @@ def test_dates_to_record_first_time_only_latest():
 def test_parse_items():
     items, _ = nf.parse_items(POST)
     assert items == {"テスト フィギュア": 1000}
+
+
+# 12/4・12/6 の「予約不要」の日の形式（【本日の商品】がなく、【買取点数】の下に商品が並ぶ）
+POST_J = """※買取予約不要（指定数集まりましたら終了）
+
+12/6...ゴゴゴゴ‥。
+
+【本日の買取（J)】
+
+【買取受付条件】
+予約不要。指定数集まりましたら終了となります。
+
+【買取点数】
+20点
+
+✨12/4 初音ミク luminasta 初音ミク×シナモロール
+1,000円
+
+✨11/27 ブルーアーカイブ　XStellar ヒカリ＆ノゾミ
+各1,000円
+
+✨進撃の巨人 grandista エレン
+2,000円
+
+【一番くじ、スケール、その他の買取受付時間】
+13:00～18:30まで（閉店19:30）
+
+【注意事項】
+お1人様20点（1グループ20点）まで。
+"""
+
+# 12/7 の「予約制」の日の形式（【本日の買取（I)】の後に【本日の商品】がある）
+POST_I = """【本日の買取（I)】
+
+【買取点数】
+20点
+
+【予約】
+予約はこちら↓
+
+【本日の商品】
+
+✨ガチアクタ vibration リヨウ
+4,500円
+
+✨BLEACH grandista 黒崎
+2,500円
+
+【買取受付時間】
+13:00～18:30
+"""
+
+
+def test_parse_items_without_honjitsu_no_shohin_heading():
+    items, _ = nf.parse_items(POST_J)
+    assert items == {
+        "初音ミク luminasta 初音ミク×シナモロール": 1000,
+        "ブルーアーカイブ XStellar ヒカリ": 1000,
+        "ブルーアーカイブ XStellar ノゾミ": 1000,
+        "進撃の巨人 grandista エレン": 2000,
+    }
+
+
+def test_parse_items_prefers_honjitsu_no_shohin():
+    items, _ = nf.parse_items(POST_I)
+    assert items == {"ガチアクタ vibration リヨウ": 4500, "BLEACH grandista 黒崎": 2500}
+
+
+def test_find_buyback_posts_accepts_j_format_and_ignores_kuji():
+    kuji = "12/8..ゴゴゴゴ‥。\n一番くじ\nA賞 ゴジラ\n11,000円\n"
+    tweets = [
+        tweet("6", "Sat Dec 06 01:34:00 +0000 2026", POST_J),
+        tweet("8", "Mon Dec 08 01:08:00 +0000 2026", kuji),
+    ]
+    assert sorted(nf.find_buyback_posts(tweets, date(2026, 12, 9))) == ["2026-12-06"]
