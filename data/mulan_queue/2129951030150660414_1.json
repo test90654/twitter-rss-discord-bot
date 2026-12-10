@@ -1,0 +1,1367 @@
+{
+  "tweet_id": "2129951030150660414_1",
+  "original_tweet_id": "2129951030150660414",
+  "store": "ムラ中",
+  "text": "📢12/8更新📢\n『ジョジョの奇妙な冒険』プライズフィギュア\n一番くじフィギュア買取速報です🕺✨️\n有効期限は2026年12月22日迄💨\n\n※査定日に応じて店頭優先になります\n※予告なく終了している場合がございます\n\n皆様のお持込みをお待ちしております🙇\n\n#ムラ中買取 https://t.co/7iMEnA3k83",
+  "image_file": "2129951030150660414_1.jpg",
+  "tweet_url": "https://x.com/mulanakiba_chuo/status/2129951030150660414",
+  "posted_at": "2026/12/07 23:47",
+  "ocr_at": "2026/12/11 05:35",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "XrossLink MAX ジャイロ・ツェペリ",
+      "price": "1300",
+      "update_date": "2026/12/08",
+      "model_number": "1124667",
+      "_check": {
+        "status": "unknown",
+        "ref": "XrossLink 煉獄 (再販)",
+        "source": "登録済み/sheet1",
+        "score": 0.45,
+        "unmatched": [
+          "MAX",
+          "ジャイロ",
+          "ツェペリ"
+        ],
+        "missing": [
+          "煉獄"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "XrossLink MAX ジョニィ・ジョースター",
+      "price": "1200",
+      "update_date": "2026/12/08",
+      "model_number": "1124665",
+      "_check": {
+        "status": "unknown",
+        "ref": "XrossLink 煉獄 (再販)",
+        "source": "登録済み/sheet1",
+        "score": 0.409,
+        "unmatched": [
+          "MAX",
+          "ジョニィ",
+          "ジョースター"
+        ],
+        "missing": [
+          "煉獄"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Mometria 空条承太郎",
+      "price": "2500",
+      "update_date": "2026/12/08",
+      "model_number": "2778329",
+      "_check": {
+        "status": "verified",
+        "ref": "Mometria 空条承太郎",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2778329 で登録済みの「Mometria 空条承太郎」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Mometria カーズ",
+      "price": "1800",
+      "update_date": "2026/12/08",
+      "model_number": "2778328",
+      "_check": {
+        "status": "verified",
+        "ref": "Mometria カーズ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2778328 で登録済みの「Mometria カーズ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Mometria 東方仗助",
+      "price": "2200",
+      "update_date": "2026/12/08",
+      "model_number": "2778341",
+      "_check": {
+        "status": "verified",
+        "ref": "Mometria 東方仗助",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2778341 で登録済みの「Mometria 東方仗助」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Mometria ジョルノ・ジョバァーナ",
+      "price": "1400",
+      "update_date": "2026/12/08",
+      "model_number": "2778343",
+      "_check": {
+        "status": "verified",
+        "ref": "Mometria ジョルノ・ジョバァーナ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2778343 で登録済みの「Mometria ジョルノ・ジョバァーナ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "フィグライフ! キラークイーン",
+      "price": "1200",
+      "update_date": "2026/12/08",
+      "model_number": "2829417",
+      "_check": {
+        "status": "unknown",
+        "ref": "フィグライフ! 火影岩",
+        "source": "登録済み/sheet1",
+        "score": 0.462,
+        "unmatched": [
+          "キラークイーン"
+        ],
+        "missing": [
+          "火影岩"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "フィグライフ! Mt",
+      "price": "1400",
+      "update_date": "2026/12/08",
+      "model_number": "2829002",
+      "_check": {
+        "status": "suspect",
+        "ref": "フィグライフ! 火影岩",
+        "source": "登録済み/sheet1",
+        "score": 0.75,
+        "unmatched": [
+          "Mt"
+        ],
+        "missing": [
+          "火影岩"
+        ],
+        "suggestion": "",
+        "reason": "「Mt」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "The Gathering of RIVALS A賞 ディオ",
+      "price": "8000",
+      "update_date": "2026/12/08",
+      "model_number": "68303",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.12,
+        "unmatched": [
+          "Gathering",
+          "of",
+          "RIVALS",
+          "A賞",
+          "ディオ"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Gathering of RIVALS D賞 川尻浩作",
+      "price": "6000",
+      "update_date": "2026/12/08",
+      "model_number": "68303",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.115,
+        "unmatched": [
+          "Gathering",
+          "of",
+          "RIVALS",
+          "D賞",
+          "川尻浩作"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Gathering of STARS ラストワン賞 ジョニィ&ジャイロ",
+      "price": "10000",
+      "update_date": "2026/12/08",
+      "model_number": "67974",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.182,
+        "unmatched": [
+          "The",
+          "Gathering",
+          "of",
+          "STARS",
+          "ジョニィ",
+          "ジャイロ"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ダイヤモンドは砕けない STAND RUSH! D賞 キラークイーン",
+      "price": "12000",
+      "update_date": "2026/12/08",
+      "model_number": "68055",
+      "_check": {
+        "status": "suspect",
+        "ref": "ジョジョの奇妙な冒険 ダイヤモンドは砕けない フィグライフ! キラークイーン",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 0.621,
+        "unmatched": [
+          "STAND",
+          "RUSH",
+          "D賞"
+        ],
+        "missing": [
+          "ジョジョの奇妙な冒険",
+          "フィグライフ"
+        ],
+        "suggestion": "",
+        "reason": "「STAND」「RUSH」「D賞」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "XrossLinkMAX ジャイロ・ツェペリ",
+      "price": "1300",
+      "update_date": "2026/12/08",
+      "model_number": "1124667",
+      "_check": {
+        "status": "unknown",
+        "ref": "Mometria ジャイロ・ツェペリ",
+        "source": "登録済み/sheet1",
+        "score": 0.4,
+        "unmatched": [
+          "XrossLinkMAX"
+        ],
+        "missing": [
+          "mometria"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "XrossLinkMAX ジョニィ・ジョースター",
+      "price": "1200",
+      "update_date": "2026/12/08",
+      "model_number": "1124665",
+      "_check": {
+        "status": "unknown",
+        "ref": "Mometria ジョニィ・ジョースター",
+        "source": "登録済み/sheet1",
+        "score": 0.455,
+        "unmatched": [
+          "XrossLinkMAX"
+        ],
+        "missing": [
+          "mometria"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Mometria 空条承太郎",
+      "price": "2500",
+      "update_date": "2026/12/08",
+      "model_number": "2778329",
+      "_check": {
+        "status": "verified",
+        "ref": "Mometria 空条承太郎",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2778329 で登録済みの「Mometria 空条承太郎」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Mometria DIO",
+      "price": "2000",
+      "update_date": "2026/12/08",
+      "model_number": "2778340",
+      "_check": {
+        "status": "verified",
+        "ref": "Mometria DIO",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2778340 で登録済みの「Mometria DIO」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Mometria ジョセフ・ジョースター",
+      "price": "2000",
+      "update_date": "2026/12/08",
+      "model_number": "2778327",
+      "_check": {
+        "status": "verified",
+        "ref": "Mometria ジョセフ・ジョースター",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2778327 で登録済みの「Mometria ジョセフ・ジョースター」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Mometria カーズ",
+      "price": "1800",
+      "update_date": "2026/12/08",
+      "model_number": "2778328",
+      "_check": {
+        "status": "verified",
+        "ref": "Mometria カーズ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2778328 で登録済みの「Mometria カーズ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Mometria 東方仗助",
+      "price": "2200",
+      "update_date": "2026/12/08",
+      "model_number": "2778341",
+      "_check": {
+        "status": "verified",
+        "ref": "Mometria 東方仗助",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2778341 で登録済みの「Mometria 東方仗助」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Mometria 吉良吉影",
+      "price": "2200",
+      "update_date": "2026/12/08",
+      "model_number": "2778342",
+      "_check": {
+        "status": "verified",
+        "ref": "Mometria 吉良吉影",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2778342 で登録済みの「Mometria 吉良吉影」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Mometria ジョルノ・ジョバァーナ",
+      "price": "1400",
+      "update_date": "2026/12/08",
+      "model_number": "2778343",
+      "_check": {
+        "status": "verified",
+        "ref": "Mometria ジョルノ・ジョバァーナ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2778343 で登録済みの「Mometria ジョルノ・ジョバァーナ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Mometria ディアボロ",
+      "price": "1000",
+      "update_date": "2026/12/08",
+      "model_number": "2778344",
+      "_check": {
+        "status": "verified",
+        "ref": "Mometria ディアボロ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2778344 で登録済みの「Mometria ディアボロ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Mometria 空条徐倫",
+      "price": "1100",
+      "update_date": "2026/12/08",
+      "model_number": "2778345",
+      "_check": {
+        "status": "verified",
+        "ref": "Mometria 空条徐倫",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "空条徐倫"
+        ],
+        "missing": [
+          "dio"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2778345 で登録済みの「Mometria 空条徐倫」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Mometria エンリコ・P",
+      "price": "800",
+      "update_date": "2026/12/08",
+      "model_number": "2778346",
+      "_check": {
+        "status": "verified",
+        "ref": "Mometria エンリコ・P",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "エンリコ"
+        ],
+        "missing": [
+          "dio"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2778346 で登録済みの「Mometria エンリコ・P」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Mometria ジョニィ・ジョースター",
+      "price": "1500",
+      "update_date": "2026/12/08",
+      "model_number": "2834940",
+      "_check": {
+        "status": "verified",
+        "ref": "Mometria ジョニィ・ジョースター",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2834940 で登録済みの「Mometria ジョニィ・ジョースター」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Mometria ジャイロ・ツェペリ",
+      "price": "1600",
+      "update_date": "2026/12/08",
+      "model_number": "2834941",
+      "_check": {
+        "status": "verified",
+        "ref": "Mometria ジャイロ・ツェペリ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2834941 で登録済みの「Mometria ジャイロ・ツェペリ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "フィグライフ! キラークイーン",
+      "price": "1200",
+      "update_date": "2026/12/08",
+      "model_number": "2829417",
+      "_check": {
+        "status": "unknown",
+        "ref": "フィグライフ! 火影岩",
+        "source": "登録済み/sheet1",
+        "score": 0.462,
+        "unmatched": [
+          "キラークイーン"
+        ],
+        "missing": [
+          "火影岩"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "フィグライフ! Mt",
+      "price": "1400",
+      "update_date": "2026/12/08",
+      "model_number": "2829002",
+      "_check": {
+        "status": "suspect",
+        "ref": "フィグライフ! 火影岩",
+        "source": "登録済み/sheet1",
+        "score": 0.75,
+        "unmatched": [
+          "Mt"
+        ],
+        "missing": [
+          "火影岩"
+        ],
+        "suggestion": "",
+        "reason": "「Mt」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "SOFVIMATES イギー",
+      "price": "1800",
+      "update_date": "2026/12/08",
+      "model_number": "2654557",
+      "_check": {
+        "status": "verified",
+        "ref": "SOFVIMATES イギー",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2654557 で登録済みの「SOFVIMATES イギー」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "SOFVIMATES イギー vol.2",
+      "price": "1000",
+      "update_date": "2026/12/08",
+      "model_number": "2710412",
+      "_check": {
+        "status": "verified",
+        "ref": "SOFVIMATES イギー vol.2",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2710412 で登録済みの「SOFVIMATES イギー vol.2」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "The Gathering of RIVALS B賞 カーズ",
+      "price": "3000",
+      "update_date": "2026/12/08",
+      "model_number": "68303",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.12,
+        "unmatched": [
+          "Gathering",
+          "of",
+          "RIVALS",
+          "B賞",
+          "カーズ"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Gathering of RIVALS C賞 DIO",
+      "price": "4500",
+      "update_date": "2026/12/08",
+      "model_number": "68303",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.12,
+        "unmatched": [
+          "Gathering",
+          "of",
+          "RIVALS",
+          "C賞",
+          "DIO"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Gathering of RIVALS E賞 ディアボロ",
+      "price": "5000",
+      "update_date": "2026/12/08",
+      "model_number": "68303",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.111,
+        "unmatched": [
+          "Gathering",
+          "of",
+          "RIVALS",
+          "E賞",
+          "ディアボロ"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Gathering of RIVALS F賞 エンリコ・P",
+      "price": "2500",
+      "update_date": "2026/12/08",
+      "model_number": "68303",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.115,
+        "unmatched": [
+          "Gathering",
+          "of",
+          "RIVALS",
+          "F賞",
+          "エンリコ"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Gathering of RIVALS G賞 スタンドの矢",
+      "price": "2000",
+      "update_date": "2026/12/08",
+      "model_number": "68303",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.107,
+        "unmatched": [
+          "Gathering",
+          "of",
+          "RIVALS",
+          "G賞",
+          "スタンドの矢"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Gathering of RIVALS ラストワン賞 ディエゴ",
+      "price": "3300",
+      "update_date": "2026/12/08",
+      "model_number": "68303",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.2,
+        "unmatched": [
+          "The",
+          "Gathering",
+          "of",
+          "RIVALS",
+          "ディエゴ"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "STEEL BALL RUN A賞 ジョニィ",
+      "price": "2500",
+      "update_date": "2026/12/08",
+      "model_number": "68106",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ レゼ篇 A賞 レゼ",
+        "source": "登録済み/sheet1",
+        "score": 0.111,
+        "unmatched": [
+          "STEEL",
+          "BALL",
+          "RUN",
+          "ジョニィ"
+        ],
+        "missing": [
+          "一番くじ",
+          "レゼ篇",
+          "レゼ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "STEEL BALL RUN B賞 ジャイロ",
+      "price": "4000",
+      "update_date": "2026/12/08",
+      "model_number": "68106",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ B賞 七海建人",
+        "source": "登録済み/sheet1",
+        "score": 0.111,
+        "unmatched": [
+          "STEEL",
+          "BALL",
+          "RUN",
+          "ジャイロ"
+        ],
+        "missing": [
+          "一番くじ",
+          "七海建人"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "STEEL BALL RUN C賞 スローダンサー",
+      "price": "5500",
+      "update_date": "2026/12/08",
+      "model_number": "68106",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ C賞 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.095,
+        "unmatched": [
+          "STEEL",
+          "BALL",
+          "RUN",
+          "スローダンサー"
+        ],
+        "missing": [
+          "一番くじ",
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "STEEL BALL RUN D賞 ルーシー",
+      "price": "1700",
+      "update_date": "2026/12/08",
+      "model_number": "68106",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 D賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.111,
+        "unmatched": [
+          "STEEL",
+          "BALL",
+          "RUN",
+          "ルーシー"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "STEEL BALL RUN F賞 ジャイロの鉄球",
+      "price": "1500",
+      "update_date": "2026/12/08",
+      "model_number": "68106",
+      "_check": {
+        "status": "unknown",
+        "ref": "F賞 空条徐倫",
+        "source": "登録済み/sheet1",
+        "score": 0.095,
+        "unmatched": [
+          "STEEL",
+          "BALL",
+          "RUN",
+          "ジャイロの鉄球"
+        ],
+        "missing": [
+          "空条徐倫"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "STEEL BALL RUN ラストワン賞 ディエゴ",
+      "price": "4500",
+      "update_date": "2026/12/08",
+      "model_number": "68106",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.273,
+        "unmatched": [
+          "STEEL",
+          "BALL",
+          "RUN",
+          "ディエゴ"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Gathering of STARS A賞 ジョナサン・ジョースター",
+      "price": "3500",
+      "update_date": "2026/12/08",
+      "model_number": "67974",
+      "_check": {
+        "status": "unknown",
+        "ref": "Mometria ジョナサン・ジョースター",
+        "source": "登録済み/sheet1",
+        "score": 0.344,
+        "unmatched": [
+          "The",
+          "Gathering",
+          "of",
+          "STARS",
+          "A賞"
+        ],
+        "missing": [
+          "mometria"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SOFVIMATES イギー vol.3",
+      "price": "800",
+      "update_date": "2026/12/08",
+      "model_number": "2760248",
+      "_check": {
+        "status": "verified",
+        "ref": "SOFVIMATES イギー vol.3",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2760248 で登録済みの「SOFVIMATES イギー vol.3」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "SOFVIMATES イギー vol.4",
+      "price": "1000",
+      "update_date": "2026/12/08",
+      "model_number": "2802764",
+      "_check": {
+        "status": "verified",
+        "ref": "SOFVIMATES イギー vol.4",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2802764 で登録済みの「SOFVIMATES イギー vol.4」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "SOFVIMATES イギー 花京院典明",
+      "price": "800",
+      "update_date": "2026/12/08",
+      "model_number": "2834938",
+      "_check": {
+        "status": "suspect",
+        "ref": "SOFVIMATES イギー",
+        "source": "登録済み/sheet1",
+        "score": 0.722,
+        "unmatched": [
+          "花京院典明"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「花京院典明」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "CLEAR FIGURE イギー A",
+      "price": "800",
+      "update_date": "2026/12/08",
+      "model_number": "2841134",
+      "_check": {
+        "status": "verified",
+        "ref": "CLEAR FIGURE イギー A",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2841134 で登録済みの「CLEAR FIGURE イギー A」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "CLEAR FIGURE イギー B",
+      "price": "800",
+      "update_date": "2026/12/08",
+      "model_number": "2841134",
+      "_check": {
+        "status": "verified",
+        "ref": "CLEAR FIGURE イギー A",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「CLEAR FIGURE イギー A」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "レクイエムの矢ライト",
+      "price": "1400",
+      "update_date": "2026/12/08",
+      "model_number": "2854424",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "石仮面",
+      "price": "2600",
+      "update_date": "2026/12/08",
+      "model_number": "2802765",
+      "_check": {
+        "status": "verified",
+        "ref": "石仮面",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2802765 で登録済みの「石仮面」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "めちゃもふぐっと イギー",
+      "price": "1600",
+      "update_date": "2026/12/08",
+      "model_number": "2729643",
+      "_check": {
+        "status": "verified",
+        "ref": "めちゃもふぐっと イギー",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2729643 で登録済みの「めちゃもふぐっと イギー」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "めちゃもふぐっと イギー vol.2",
+      "price": "1200",
+      "update_date": "2026/12/08",
+      "model_number": "2760672",
+      "_check": {
+        "status": "suspect",
+        "ref": "めちゃもふぐっと イギー",
+        "source": "登録済み/sheet1",
+        "score": 0.688,
+        "unmatched": [
+          "vol.2"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「vol.2」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "めちゃもふぐっと イギー vol.3",
+      "price": "1500",
+      "update_date": "2026/12/08",
+      "model_number": "2828642",
+      "_check": {
+        "status": "suspect",
+        "ref": "めちゃもふぐっと イギー",
+        "source": "登録済み/sheet1",
+        "score": 0.688,
+        "unmatched": [
+          "vol.3"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「vol.3」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "感知して動く シアーハートアタック",
+      "price": "1800",
+      "update_date": "2026/12/08",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "感知して動く シアーハートアタック",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「感知して動く シアーハートアタック」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "石仮面 PC マウス",
+      "price": "1200",
+      "update_date": "2026/12/08",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Desktop Cute フェルン",
+        "source": "登録済み/sheet1",
+        "score": 0.25,
+        "unmatched": [
+          "石仮面",
+          "マウス"
+        ],
+        "missing": [
+          "desktop",
+          "cute",
+          "フェルン"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Gathering of STARS B賞 ジョセフ・ジョースター",
+      "price": "5500",
+      "update_date": "2026/12/08",
+      "model_number": "67974",
+      "_check": {
+        "status": "unknown",
+        "ref": "Mometria ジョセフ・ジョースター",
+        "source": "登録済み/sheet1",
+        "score": 0.323,
+        "unmatched": [
+          "The",
+          "Gathering",
+          "of",
+          "STARS",
+          "B賞"
+        ],
+        "missing": [
+          "mometria"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Gathering of STARS C賞 空条承太郎",
+      "price": "7500",
+      "update_date": "2026/12/08",
+      "model_number": "67974",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.115,
+        "unmatched": [
+          "Gathering",
+          "of",
+          "STARS",
+          "C賞",
+          "空条承太郎"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Gathering of STARS D賞 東方仗助",
+      "price": "4500",
+      "update_date": "2026/12/08",
+      "model_number": "67974",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.12,
+        "unmatched": [
+          "Gathering",
+          "of",
+          "STARS",
+          "D賞",
+          "東方仗助"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Gathering of STARS E賞 ジョルノ",
+      "price": "5500",
+      "update_date": "2026/12/08",
+      "model_number": "67974",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.12,
+        "unmatched": [
+          "Gathering",
+          "of",
+          "STARS",
+          "E賞",
+          "ジョルノ"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "The Gathering of STARS F賞 空条徐倫",
+      "price": "2500",
+      "update_date": "2026/12/08",
+      "model_number": "67974",
+      "_check": {
+        "status": "unknown",
+        "ref": "F賞 空条徐倫",
+        "source": "登録済み/sheet1",
+        "score": 0.24,
+        "unmatched": [
+          "The",
+          "Gathering",
+          "of",
+          "STARS"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ダイヤモンドは砕けない STAND RUSH! A賞 東方仗助",
+      "price": "2200",
+      "update_date": "2026/12/08",
+      "model_number": "68055",
+      "_check": {
+        "status": "unknown",
+        "ref": "Mometria 東方仗助",
+        "source": "登録済み/sheet1",
+        "score": 0.154,
+        "unmatched": [
+          "ダイヤモンドは砕けない",
+          "STAND",
+          "RUSH",
+          "A賞"
+        ],
+        "missing": [
+          "mometria"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ダイヤモンドは砕けない STAND RUSH! B賞 クレイジー・ダイヤモンド",
+      "price": "4000",
+      "update_date": "2026/12/08",
+      "model_number": "68055",
+      "_check": {
+        "status": "suspect",
+        "ref": "ジョジョの奇妙な冒険 ダイヤモンドは砕けない フィグライフ! キラークイーン",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 0.515,
+        "unmatched": [
+          "STAND",
+          "RUSH",
+          "B賞",
+          "クレイジー"
+        ],
+        "missing": [
+          "ジョジョの奇妙な冒険",
+          "フィグライフ",
+          "キラークイーン"
+        ],
+        "suggestion": "ダイヤモンドは砕けない STAND RUSH! B賞 ラークイー・ダイヤモンド",
+        "reason": "「STAND」「RUSH」「B賞」「クレイジー」が参照名に見当たりません（候補: クレイジー→ラークイー）"
+      }
+    },
+    {
+      "name": "ダイヤモンドは砕けない STAND RUSH! C賞 川尻浩作",
+      "price": "1800",
+      "update_date": "2026/12/08",
+      "model_number": "68055",
+      "_check": {
+        "status": "unknown",
+        "ref": "ジョジョの奇妙な冒険 ダイヤモンドは砕けない フィグライフ! キラークイーン",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 0.423,
+        "unmatched": [
+          "STAND",
+          "RUSH",
+          "C賞",
+          "川尻浩作"
+        ],
+        "missing": [
+          "ジョジョの奇妙な冒険",
+          "フィグライフ",
+          "キラークイーン"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ダイヤモンドは砕けない STAND RUSH! ラストワン賞 岸辺露伴＆ヘブンズ・ドアー",
+      "price": "8000",
+      "update_date": "2026/12/08",
+      "model_number": "68055",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.162,
+        "unmatched": [
+          "ダイヤモンドは砕けない",
+          "STAND",
+          "RUSH",
+          "岸辺露伴",
+          "ヘブンズ",
+          "ドアー"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    }
+  ],
+  "auto_checked_at": "2026/12/11 06:04"
+}

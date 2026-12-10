@@ -1,0 +1,1501 @@
+{
+  "tweet_id": "2129594114752819699_3",
+  "original_tweet_id": "2129594114752819699",
+  "store": "ムラ中",
+  "text": "📢12/7更新📢\n『ドラゴンボール』プライズフィギュア\n一番くじ買取速報です🐲✨️\n有効期限は2026年12月21日迄💨\n\n※査定日に応じて店頭優先になります\n※予告なく終了している場合がございます\n\n皆様のお持込みをお待ちしております🙇\n\n#ムラ中買取 https://t.co/aiV3JXt104",
+  "image_file": "2129594114752819699_3.jpg",
+  "tweet_url": "https://x.com/mulanakiba_chuo/status/2129594114752819699",
+  "posted_at": "2026/12/07 00:09",
+  "ocr_at": "2026/12/11 05:52",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "Fantastic Adventure 3 A賞 孫悟空&ブルマ&ウーロン",
+      "price": "4500",
+      "update_date": "2026/12/07",
+      "model_number": "72599",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista 孫悟空 #2",
+        "source": "登録済み/sheet1",
+        "score": 0.097,
+        "unmatched": [
+          "Fantastic",
+          "Adventure",
+          "3",
+          "A賞",
+          "ブルマ",
+          "ウーロン"
+        ],
+        "missing": [
+          "grandista",
+          "2"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Fantastic Adventure 3 ラストワン賞 孫悟空&ブルマ",
+      "price": "13000",
+      "update_date": "2026/12/07",
+      "model_number": "72599",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.194,
+        "unmatched": [
+          "Fantastic",
+          "Adventure",
+          "3",
+          "孫悟空",
+          "ブルマ"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SPIRIT OF THE SAIYAN A賞 孫悟空",
+      "price": "2000",
+      "update_date": "2026/12/07",
+      "model_number": "68265",
+      "_check": {
+        "status": "suspect",
+        "ref": "BLOOD OF SAIYANS SP X 孫悟空",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "SPIRIT",
+          "THE",
+          "A賞"
+        ],
+        "missing": [
+          "blood",
+          "saiyans"
+        ],
+        "suggestion": "",
+        "reason": "「SPIRIT」「THE」「A賞」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "SPIRIT OF THE SAIYAN D賞 バーダック",
+      "price": "2000",
+      "update_date": "2026/12/07",
+      "model_number": "68265",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.125,
+        "unmatched": [
+          "SPIRIT",
+          "OF",
+          "SAIYAN",
+          "D賞",
+          "バーダック"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SPIRIT OF THE SAIYAN E賞 ラディッツ",
+      "price": "1800",
+      "update_date": "2026/12/07",
+      "model_number": "68265",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.125,
+        "unmatched": [
+          "SPIRIT",
+          "OF",
+          "SAIYAN",
+          "E賞",
+          "ラディッツ"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ラストワン賞 超サイヤ人孫悟空",
+      "price": "4500",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.429,
+        "unmatched": [
+          "超サイヤ人孫悟空"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "DAIMA 第2弾 ラストワン賞 ポルンガ",
+      "price": "5500",
+      "update_date": "2026/12/07",
+      "model_number": "64721",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.375,
+        "unmatched": [
+          "DAIMA",
+          "2",
+          "ポルンガ"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "VS オムニバスアルティメット ラストワン賞 黄金大猿悟空",
+      "price": "5500",
+      "update_date": "2026/12/07",
+      "model_number": "64655",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.231,
+        "unmatched": [
+          "VS",
+          "オムニバスアルティメット",
+          "黄金大猿悟空"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "DAIMA ラストワン賞 神龍 Special Color Ver.",
+      "price": "18000",
+      "update_date": "2026/12/07",
+      "model_number": "64621",
+      "_check": {
+        "status": "unknown",
+        "ref": "ラストワン賞 番犬ガオガオ イギー ver.",
+        "source": "登録済み/sheet1",
+        "score": 0.345,
+        "unmatched": [
+          "DAIMA",
+          "神龍",
+          "Special",
+          "Color"
+        ],
+        "missing": [
+          "番犬ガオガオ",
+          "イギー"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SPIRIT OF THE SAIYAN F賞 大猿悟空",
+      "price": "500",
+      "update_date": "2026/12/07",
+      "model_number": "68265",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.13,
+        "unmatched": [
+          "SPIRIT",
+          "OF",
+          "SAIYAN",
+          "F賞",
+          "大猿悟空"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SPIRIT OF THE SAIYAN F賞 神龍",
+      "price": "500",
+      "update_date": "2026/12/07",
+      "model_number": "68265",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.143,
+        "unmatched": [
+          "SPIRIT",
+          "OF",
+          "SAIYAN",
+          "F賞",
+          "神龍"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SPIRIT OF THE SAIYAN F賞 ポルンガ",
+      "price": "500",
+      "update_date": "2026/12/07",
+      "model_number": "68265",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.13,
+        "unmatched": [
+          "SPIRIT",
+          "OF",
+          "SAIYAN",
+          "F賞",
+          "ポルンガ"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SPIRIT OF THE SAIYAN ラストワン賞 孫悟空＆孫悟飯",
+      "price": "6500",
+      "update_date": "2026/12/07",
+      "model_number": "68265",
+      "_check": {
+        "status": "unknown",
+        "ref": "BLOOD OF SAIYANS SP X 孫悟空",
+        "source": "登録済み/sheet1",
+        "score": 0.379,
+        "unmatched": [
+          "SPIRIT",
+          "THE",
+          "ラストワン賞",
+          "孫悟飯"
+        ],
+        "missing": [
+          "blood",
+          "saiyans"
+        ],
+        "suggestion": "SPIRIT OF THE SAIYAN ラストワン賞 孫悟空&孫悟空",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ドラゴンボール GT A賞 超サイヤ人4 孫悟空",
+      "price": "7000",
+      "update_date": "2026/12/07",
+      "model_number": "68139",
+      "_check": {
+        "status": "unknown",
+        "ref": "ドラゴンボール",
+        "source": "ポスト本文",
+        "score": 0.35,
+        "unmatched": [
+          "GT",
+          "A賞",
+          "超サイヤ人",
+          "4",
+          "孫悟空"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ドラゴンボール GT B賞 超サイヤ人4 ベジータ",
+      "price": "7500",
+      "update_date": "2026/12/07",
+      "model_number": "68139",
+      "_check": {
+        "status": "unknown",
+        "ref": "ドラゴンボール",
+        "source": "ポスト本文",
+        "score": 0.333,
+        "unmatched": [
+          "GT",
+          "B賞",
+          "超サイヤ人",
+          "4",
+          "ベジータ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ドラゴンボール GT C賞 孫悟空",
+      "price": "3500",
+      "update_date": "2026/12/07",
+      "model_number": "68139",
+      "_check": {
+        "status": "suspect",
+        "ref": "ドラゴンボール",
+        "source": "ポスト本文",
+        "score": 0.5,
+        "unmatched": [
+          "GT",
+          "C賞",
+          "孫悟空"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「GT」「C賞」「孫悟空」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ドラゴンボール GT D賞 トランクス",
+      "price": "2500",
+      "update_date": "2026/12/07",
+      "model_number": "68139",
+      "_check": {
+        "status": "unknown",
+        "ref": "ドラゴンボール",
+        "source": "ポスト本文",
+        "score": 0.438,
+        "unmatched": [
+          "GT",
+          "D賞",
+          "トランクス"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ドラゴンボール GT E賞 パン＆ギル",
+      "price": "5000",
+      "update_date": "2026/12/07",
+      "model_number": "68139",
+      "_check": {
+        "status": "unknown",
+        "ref": "ドラゴンボール",
+        "source": "ポスト本文",
+        "score": 0.467,
+        "unmatched": [
+          "GT",
+          "E賞",
+          "パン",
+          "ギル"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "スペクタクルバトル A賞 孫悟空",
+      "price": "4500",
+      "update_date": "2026/12/07",
+      "model_number": "68253",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista 孫悟空 #2",
+        "source": "登録済み/sheet1",
+        "score": 0.214,
+        "unmatched": [
+          "スペクタクルバトル",
+          "A賞"
+        ],
+        "missing": [
+          "grandista",
+          "2"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "スペクタクルバトル E賞 孫悟空＆孫悟飯",
+      "price": "14000",
+      "update_date": "2026/12/07",
+      "model_number": "68253",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista 孫悟飯",
+        "source": "登録済み/sheet1",
+        "score": 0.176,
+        "unmatched": [
+          "スペクタクルバトル",
+          "E賞",
+          "孫悟空"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "スペクタクルバトル E賞 孫悟飯&孫悟飯",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "スペクタクルバトル ラストワン賞 超サイヤ人孫悟空",
+      "price": "6500",
+      "update_date": "2026/12/07",
+      "model_number": "68253",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.261,
+        "unmatched": [
+          "スペクタクルバトル",
+          "超サイヤ人孫悟空"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Fantastic Adventure 2 A賞 孫悟空＆クリリン",
+      "price": "4500",
+      "update_date": "2026/12/07",
+      "model_number": "67919",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista 孫悟空 #2",
+        "source": "登録済み/sheet1",
+        "score": 0.143,
+        "unmatched": [
+          "Fantastic",
+          "Adventure",
+          "A賞",
+          "クリリン"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Fantastic Adventure 2 B賞 孫悟飯の急須",
+      "price": "1500",
+      "update_date": "2026/12/07",
+      "model_number": "67919",
+      "_check": {
+        "status": "unknown",
+        "ref": "呪祓ノ型 宿儺 2",
+        "source": "登録済み/sheet1",
+        "score": 0.037,
+        "unmatched": [
+          "Fantastic",
+          "Adventure",
+          "B賞",
+          "孫悟飯の急須"
+        ],
+        "missing": [
+          "呪祓ノ型",
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Fantastic Adventure 2 ラストワン賞 孫悟空＆チチ",
+      "price": "10000",
+      "update_date": "2026/12/07",
+      "model_number": "67919",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.2,
+        "unmatched": [
+          "Fantastic",
+          "Adventure",
+          "2",
+          "孫悟空",
+          "チチ"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "BATTLE OF THE SUPER SAIYAN A賞 超サイヤ人3 孫悟空",
+      "price": "14000",
+      "update_date": "2026/12/07",
+      "model_number": "67933",
+      "_check": {
+        "status": "suspect",
+        "ref": "BLOOD OF SAIYANS 超サイヤ人 3 孫悟空",
+        "source": "登録済み/sheet1",
+        "score": 0.515,
+        "unmatched": [
+          "BATTLE",
+          "THE",
+          "SUPER",
+          "A賞"
+        ],
+        "missing": [
+          "blood",
+          "saiyans"
+        ],
+        "suggestion": "",
+        "reason": "「BATTLE」「THE」「SUPER」「A賞」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "BATTLE OF THE SUPER SAIYAN B賞 超サイヤ人孫悟空",
+      "price": "3800",
+      "update_date": "2026/12/07",
+      "model_number": "67933",
+      "_check": {
+        "status": "suspect",
+        "ref": "BLOOD OF SAIYANS 超サイヤ人孫悟空 II",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "BATTLE",
+          "THE",
+          "SUPER",
+          "B賞"
+        ],
+        "missing": [
+          "blood",
+          "saiyans",
+          "ii"
+        ],
+        "suggestion": "",
+        "reason": "「BATTLE」「THE」「SUPER」「B賞」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "BATTLE OF THE SUPER SAIYAN D賞 孫悟天＆トランクス",
+      "price": "7500",
+      "update_date": "2026/12/07",
+      "model_number": "67933",
+      "_check": {
+        "status": "unknown",
+        "ref": "History Box / 孫悟天 & トランクス",
+        "source": "登録済み/sheet1",
+        "score": 0.25,
+        "unmatched": [
+          "BATTLE",
+          "OF",
+          "THE",
+          "SUPER",
+          "SAIYAN",
+          "D賞"
+        ],
+        "missing": [
+          "history",
+          "box"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "BATTLE OF THE SUPER SAIYAN E賞 バビディ",
+      "price": "3800",
+      "update_date": "2026/12/07",
+      "model_number": "67933",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出航 ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.107,
+        "unmatched": [
+          "BATTLE",
+          "OF",
+          "SUPER",
+          "SAIYAN",
+          "E賞",
+          "バビディ"
+        ],
+        "missing": [
+          "出航",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Fantastic Adventure A賞 孫悟空＆ブルマ",
+      "price": "18000",
+      "update_date": "2026/12/07",
+      "model_number": "64485",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista 孫悟空 #2",
+        "source": "登録済み/sheet1",
+        "score": 0.115,
+        "unmatched": [
+          "Fantastic",
+          "Adventure",
+          "A賞",
+          "ブルマ"
+        ],
+        "missing": [
+          "grandista",
+          "2"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Fantastic Adventure B賞 ブルマ ミラー付きフィギュア",
+      "price": "3500",
+      "update_date": "2026/12/07",
+      "model_number": "64485",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ B賞 七海建人",
+        "source": "登録済み/sheet1",
+        "score": 0.061,
+        "unmatched": [
+          "Fantastic",
+          "Adventure",
+          "ブルマ",
+          "ミラー付きフィギュア"
+        ],
+        "missing": [
+          "一番くじ",
+          "七海建人"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Fantastic Adventure ラストワン賞 孫悟空",
+      "price": "4500",
+      "update_date": "2026/12/07",
+      "model_number": "64485",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.222,
+        "unmatched": [
+          "Fantastic",
+          "Adventure",
+          "孫悟空"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "DRAGONBALL SNAP COLLECTION A賞 孫悟空",
+      "price": "5000",
+      "update_date": "2026/12/07",
+      "model_number": "64518",
+      "_check": {
+        "status": "unknown",
+        "ref": "Noir Edge Collection 緑谷出久",
+        "source": "登録済み/sheet1",
+        "score": 0.345,
+        "unmatched": [
+          "DRAGONBALL",
+          "SNAP",
+          "A賞",
+          "孫悟空"
+        ],
+        "missing": [
+          "noir",
+          "edge",
+          "緑谷出久"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "DRAGONBALL SNAP COLLECTION B賞 孫悟飯",
+      "price": "3000",
+      "update_date": "2026/12/07",
+      "model_number": "64518",
+      "_check": {
+        "status": "unknown",
+        "ref": "Noir Edge Collection 緑谷出久",
+        "source": "登録済み/sheet1",
+        "score": 0.345,
+        "unmatched": [
+          "DRAGONBALL",
+          "SNAP",
+          "B賞",
+          "孫悟飯"
+        ],
+        "missing": [
+          "noir",
+          "edge",
+          "緑谷出久"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "DRAGONBALL SNAP COLLECTION C賞 孫悟空 少年期 ver.",
+      "price": "3600",
+      "update_date": "2026/12/07",
+      "model_number": "64518",
+      "_check": {
+        "status": "unknown",
+        "ref": "BATTLE RECORD COLLECTION カタクリ SP ver.",
+        "source": "登録済み/sheet1",
+        "score": 0.389,
+        "unmatched": [
+          "DRAGONBALL",
+          "SNAP",
+          "C賞",
+          "孫悟空",
+          "少年期"
+        ],
+        "missing": [
+          "battle",
+          "record",
+          "カタクリ",
+          "sp"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "DRAGONBALL SNAP COLLECTION D賞 ランチ",
+      "price": "3200",
+      "update_date": "2026/12/07",
+      "model_number": "64518",
+      "_check": {
+        "status": "unknown",
+        "ref": "Noir Edge Collection 緑谷出久",
+        "source": "登録済み/sheet1",
+        "score": 0.345,
+        "unmatched": [
+          "DRAGONBALL",
+          "SNAP",
+          "D賞",
+          "ランチ"
+        ],
+        "missing": [
+          "noir",
+          "edge",
+          "緑谷出久"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "DRAGONBALL SNAP COLLECTION ラストワン賞 孫悟飯 幼年期 ver.",
+      "price": "7500",
+      "update_date": "2026/12/07",
+      "model_number": "64518",
+      "_check": {
+        "status": "unknown",
+        "ref": "ラストワン賞 番犬ガオガオ イギー ver.",
+        "source": "登録済み/sheet1",
+        "score": 0.25,
+        "unmatched": [
+          "DRAGONBALL",
+          "SNAP",
+          "COLLECTION",
+          "孫悟飯",
+          "幼年期"
+        ],
+        "missing": [
+          "番犬ガオガオ",
+          "イギー"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "DRAGON HISTORY A賞 孫悟空 VS マジュニア",
+      "price": "2800",
+      "update_date": "2026/12/07",
+      "model_number": "64522",
+      "_check": {
+        "status": "unknown",
+        "ref": "History Box vol.9 孫悟空",
+        "source": "登録済み/sheet1",
+        "score": 0.4,
+        "unmatched": [
+          "DRAGON",
+          "A賞",
+          "VS",
+          "マジュニア"
+        ],
+        "missing": [
+          "box",
+          "vol.9"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "DRAGON HISTORY B賞 孫悟空 VS ベジータ",
+      "price": "3500",
+      "update_date": "2026/12/07",
+      "model_number": "64522",
+      "_check": {
+        "status": "unknown",
+        "ref": "History Box 魔人ベジータ",
+        "source": "登録済み/sheet1",
+        "score": 0.458,
+        "unmatched": [
+          "DRAGON",
+          "B賞",
+          "孫悟空",
+          "VS"
+        ],
+        "missing": [
+          "box",
+          "魔人ベジータ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "DRAGON HISTORY ラストワン賞 孫悟空＆ブルマ",
+      "price": "3500",
+      "update_date": "2026/12/07",
+      "model_number": "64522",
+      "_check": {
+        "status": "unknown",
+        "ref": "History Box vol.9 孫悟空",
+        "source": "登録済み/sheet1",
+        "score": 0.4,
+        "unmatched": [
+          "DRAGON",
+          "ラストワン賞",
+          "ブルマ"
+        ],
+        "missing": [
+          "box",
+          "vol.9"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "雲の上の神殿 A賞 孫悟空＆カリン",
+      "price": "4500",
+      "update_date": "2026/12/07",
+      "model_number": "64457",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista 孫悟空 #2",
+        "source": "登録済み/sheet1",
+        "score": 0.214,
+        "unmatched": [
+          "雲の上の神殿",
+          "A賞",
+          "カリン"
+        ],
+        "missing": [
+          "grandista",
+          "2"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "雲の上の神殿 ラストワン賞 ピッコロ大魔王",
+      "price": "8500",
+      "update_date": "2026/12/07",
+      "model_number": "64457",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.316,
+        "unmatched": [
+          "雲の上の神殿",
+          "ピッコロ大魔王"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "VS オムニバスアメイジング A賞 孫悟空＆孫悟飯",
+      "price": "4500",
+      "update_date": "2026/12/07",
+      "model_number": "64385",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista 孫悟飯",
+        "source": "登録済み/sheet1",
+        "score": 0.143,
+        "unmatched": [
+          "VS",
+          "オムニバスアメイジング",
+          "A賞",
+          "孫悟空"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "VS オムニバスアメイジング A賞 孫悟飯&孫悟飯",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "VS オムニバスアメイジング C賞 孫悟飯",
+      "price": "3600",
+      "update_date": "2026/12/07",
+      "model_number": "64385",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ C賞 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.111,
+        "unmatched": [
+          "VS",
+          "オムニバスアメイジング",
+          "孫悟飯"
+        ],
+        "missing": [
+          "一番くじ",
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "VS オムニバスアメイジング D賞 ピッコロ＆孫悟飯",
+      "price": "5500",
+      "update_date": "2026/12/07",
+      "model_number": "64385",
+      "_check": {
+        "status": "unknown",
+        "ref": "THE 出陣 ピッコロ",
+        "source": "登録済み/sheet1",
+        "score": 0.182,
+        "unmatched": [
+          "VS",
+          "オムニバスアメイジング",
+          "D賞",
+          "孫悟飯"
+        ],
+        "missing": [
+          "the",
+          "出陣"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "VS オムニバスアメイジング E賞 ベジータ",
+      "price": "4000",
+      "update_date": "2026/12/07",
+      "model_number": "64385",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista ベジータ (2017年)",
+        "source": "登録済み/sheet1",
+        "score": 0.211,
+        "unmatched": [
+          "VS",
+          "オムニバスアメイジング",
+          "E賞"
+        ],
+        "missing": [
+          "grandista",
+          "2017"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "VS オムニバスアメイジング ラストワン賞 セル（第二形態）",
+      "price": "4500",
+      "update_date": "2026/12/07",
+      "model_number": "64385",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.24,
+        "unmatched": [
+          "VS",
+          "オムニバスアメイジング",
+          "セル",
+          "第二形態"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "DRAGON BALL 40th 〜其之二〜 A賞 孫悟空",
+      "price": "4000",
+      "update_date": "2026/12/07",
+      "model_number": "67901",
+      "_check": {
+        "status": "unknown",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.455,
+        "unmatched": [
+          "40th",
+          "其之二",
+          "A賞",
+          "孫悟空"
+        ],
+        "missing": [
+          "spiritflicks",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "DRAGON BALL 40th 〜其之二〜 B賞 ベジータ",
+      "price": "2800",
+      "update_date": "2026/12/07",
+      "model_number": "67901",
+      "_check": {
+        "status": "unknown",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.435,
+        "unmatched": [
+          "40th",
+          "其之二",
+          "B賞",
+          "ベジータ"
+        ],
+        "missing": [
+          "spiritflicks",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "DRAGON BALL 40th 〜其之二〜 C賞 孫悟飯",
+      "price": "4200",
+      "update_date": "2026/12/07",
+      "model_number": "67901",
+      "_check": {
+        "status": "unknown",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.455,
+        "unmatched": [
+          "40th",
+          "其之二",
+          "C賞",
+          "孫悟飯"
+        ],
+        "missing": [
+          "spiritflicks",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "DRAGON BALL 40th 〜其之二〜 ラストワン賞 神龍",
+      "price": "5000",
+      "update_date": "2026/12/07",
+      "model_number": "67901",
+      "_check": {
+        "status": "unknown",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.4,
+        "unmatched": [
+          "40th",
+          "其之二",
+          "ラストワン賞",
+          "神龍"
+        ],
+        "missing": [
+          "spiritflicks",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SNAP COLLECTION2 A賞 孫悟空&チチ",
+      "price": "4000",
+      "update_date": "2026/12/07",
+      "model_number": "67866",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista 孫悟空 #2",
+        "source": "登録済み/sheet1",
+        "score": 0.136,
+        "unmatched": [
+          "SNAP",
+          "COLLECTION2",
+          "A賞",
+          "チチ"
+        ],
+        "missing": [
+          "grandista"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SNAP COLLECTION2 ラストワン賞 孫悟飯&ビーデル",
+      "price": "4500",
+      "update_date": "2026/12/07",
+      "model_number": "67866",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.214,
+        "unmatched": [
+          "SNAP",
+          "COLLECTION2",
+          "孫悟飯",
+          "ビーデル"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "DRAGON BALL 40th 〜其之一〜 A賞 巻一 COMICS VIGNETTE",
+      "price": "16500",
+      "update_date": "2026/12/07",
+      "model_number": "67784",
+      "_check": {
+        "status": "unknown",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.286,
+        "unmatched": [
+          "40th",
+          "其之一",
+          "A賞",
+          "巻一",
+          "COMICS",
+          "VIGNETTE"
+        ],
+        "missing": [
+          "spiritflicks",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "DRAGON BALL 40th 〜其之一〜 B賞 巻四十二 COMICS VIGNETTE",
+      "price": "8500",
+      "update_date": "2026/12/07",
+      "model_number": "67784",
+      "_check": {
+        "status": "unknown",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.27,
+        "unmatched": [
+          "40th",
+          "其之一",
+          "B賞",
+          "巻四十二",
+          "COMICS",
+          "VIGNETTE"
+        ],
+        "missing": [
+          "spiritflicks",
+          "04"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "未来への決闘!! A賞 パーフェクトセル",
+      "price": "8000",
+      "update_date": "2026/12/07",
+      "model_number": "64305",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ レゼ篇 A賞 レゼ",
+        "source": "登録済み/sheet1",
+        "score": 0.125,
+        "unmatched": [
+          "未来への決闘",
+          "パーフェクトセル"
+        ],
+        "missing": [
+          "一番くじ",
+          "レゼ篇",
+          "レゼ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "未来への決闘!! B賞 トランクス",
+      "price": "4500",
+      "update_date": "2026/12/07",
+      "model_number": "64305",
+      "_check": {
+        "status": "unknown",
+        "ref": "History Box / 孫悟天 & トランクス",
+        "source": "登録済み/sheet1",
+        "score": 0.385,
+        "unmatched": [
+          "未来への決闘",
+          "B賞"
+        ],
+        "missing": [
+          "history",
+          "box",
+          "孫悟天"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "未来への決闘!! ラストワン賞 孫悟空（界王様付き）",
+      "price": "9000",
+      "update_date": "2026/12/07",
+      "model_number": "64305",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.3,
+        "unmatched": [
+          "未来への決闘",
+          "孫悟空",
+          "界王様付き"
+        ],
+        "missing": [
+          "一番くじ",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SUPER DRAGONBALL HEROES 5th MISSION A賞 紅き仮面のサイヤ人",
+      "price": "4000",
+      "update_date": "2026/12/07",
+      "model_number": "62813",
+      "_check": {
+        "status": "unknown",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.238,
+        "unmatched": [
+          "SUPER",
+          "HEROES",
+          "5th",
+          "MISSION",
+          "A賞",
+          "紅き仮面のサイヤ人"
+        ],
+        "missing": [
+          "spiritflicks",
+          "04"
+        ],
+        "suggestion": "SPIRI DRAGONBALL HEROES 5th MISSION A賞 紅き仮面のサイヤ人",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SUPER DRAGONBALL HEROES 5th MISSION B賞 孫悟空（SSGSS・宇宙樹パワー）",
+      "price": "3500",
+      "update_date": "2026/12/07",
+      "model_number": "62813",
+      "_check": {
+        "status": "unknown",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.213,
+        "unmatched": [
+          "SUPER",
+          "HEROES",
+          "5th",
+          "MISSION",
+          "B賞",
+          "孫悟空",
+          "SSGSS",
+          "宇宙樹パワー"
+        ],
+        "missing": [
+          "spiritflicks",
+          "04"
+        ],
+        "suggestion": "SPIRI DRAGONBALL HEROES 5th MISSION B賞 孫悟空(SSGSS・宇宙樹パワー)",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SUPER DRAGONBALL HEROES 5th MISSION C賞 黒衣の戦士",
+      "price": "3500",
+      "update_date": "2026/12/07",
+      "model_number": "62813",
+      "_check": {
+        "status": "unknown",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.263,
+        "unmatched": [
+          "SUPER",
+          "HEROES",
+          "5th",
+          "MISSION",
+          "C賞",
+          "黒衣の戦士"
+        ],
+        "missing": [
+          "spiritflicks",
+          "04"
+        ],
+        "suggestion": "SPIRI DRAGONBALL HEROES 5th MISSION C賞 黒衣の戦士",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SUPER DRAGONBALL HEROES 5th MISSION D賞 ブロリー（超サイヤ人3）",
+      "price": "15000",
+      "update_date": "2026/12/07",
+      "model_number": "62813",
+      "_check": {
+        "status": "unknown",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.233,
+        "unmatched": [
+          "SUPER",
+          "HEROES",
+          "5th",
+          "MISSION",
+          "D賞",
+          "ブロリー",
+          "超サイヤ人",
+          "3"
+        ],
+        "missing": [
+          "spiritflicks",
+          "04"
+        ],
+        "suggestion": "SPIRI DRAGONBALL HEROES 5th MISSION D賞 ブロリー(超サイヤ人3)",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "SUPER DRAGONBALL HEROES 5th MISSION ラストワン賞 紅き仮面のサイヤ人",
+      "price": "5600",
+      "update_date": "2026/12/07",
+      "model_number": "62813",
+      "_check": {
+        "status": "unknown",
+        "ref": "DRAGON BALL SPIRITFLICKS 04",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.217,
+        "unmatched": [
+          "SUPER",
+          "HEROES",
+          "5th",
+          "MISSION",
+          "ラストワン賞",
+          "紅き仮面のサイヤ人"
+        ],
+        "missing": [
+          "spiritflicks",
+          "04"
+        ],
+        "suggestion": "SPIRI DRAGONBALL HEROES 5th MISSION ラストワン賞 紅き仮面のサイヤ人",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    }
+  ],
+  "auto_checked_at": "2026/12/11 06:04"
+}
