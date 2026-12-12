@@ -1,0 +1,34 @@
+{
+  "tweet_id": "2129025277326143488_1",
+  "original_tweet_id": "2129025277326143488",
+  "store": "ムーラン本店",
+  "text": "🔥買取強化🔥11/30更新\n2026年12月6日まで💫\n\n『初音ミク　T-most　フィギュア』\n1,400円買取です✨\n\n買取大大大募集中‼️\n\n目標達成しだい掲載終了となります‼️\n\nムーラン本店の買取カウンターは【来店ご予約不要】👀✨\nぜひお持ち込みください🎶\n\n#ムーラン本店買取 #秋葉原 https://t.co/nOTJysEm3G",
+  "image_file": "2129025277326143488_1.jpg",
+  "tweet_url": "https://x.com/MulanAkiba1Fkai/status/2129025277326143488",
+  "posted_at": "2026/12/05 10:29",
+  "ocr_at": "2026/12/12 12:57",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "初音ミク T-most",
+      "price": "1400",
+      "update_date": "2026/11/30",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "初音ミク　T-most　フィギュア",
+        "source": "ポスト本文",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "フィギュア"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「初音ミク　T-most　フィギュア」（ポスト本文）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    }
+  ],
+  "auto_checked_at": "2026/12/12 12:57"
+}

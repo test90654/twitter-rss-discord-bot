@@ -1,0 +1,507 @@
+{
+  "tweet_id": "2129883365100646639_1",
+  "original_tweet_id": "2129883365100646639",
+  "store": "ムーラン本店",
+  "text": "🔥買取強化🔥12/7更新\n2026年12月13日まで💫\n\n【ゼンレスゾーンゼロ×GiGO】\nキャンペーン第3弾\n買取大大大募集中‼️\n\n12月5日より順次登場している\n【アクスタ】【缶バッジ】【ボンプ　ぬいぐるみ】\nを強化中🔥🔥\n\n目標達成しだい掲載終了となります‼️\n\n#ムーラン本店買取 #秋葉原 https://t.co/DJmJJVGCMt",
+  "image_file": "2129883365100646639_1.jpg",
+  "tweet_url": "https://x.com/MulanAkiba1Fkai/status/2129883365100646639",
+  "posted_at": "2026/12/07 19:19",
+  "ocr_at": "2026/12/12 12:55",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "ビッグアクリルスタンド vol.3 リンドヴェルヌ",
+      "price": "1400",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.217,
+        "unmatched": [
+          "ビッグアクリルスタンド",
+          "リンドヴェルヌ"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ビッグアクリルスタンド vol.3 エルダ",
+      "price": "1400",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.263,
+        "unmatched": [
+          "ビッグアクリルスタンド",
+          "エルダ"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ビッグアクリルスタンド vol.3 ドラキナ",
+      "price": "1400",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.25,
+        "unmatched": [
+          "ビッグアクリルスタンド",
+          "ドラキナ"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ビッグアクリルスタンド vol.3 シーシィア",
+      "price": "1200",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.238,
+        "unmatched": [
+          "ビッグアクリルスタンド",
+          "シーシィア"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ビッグアクリルスタンド vol.3 スターライトビリー",
+      "price": "800",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.2,
+        "unmatched": [
+          "ビッグアクリルスタンド",
+          "スターライトビリー"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ビッグアクリルスタンド vol.3 レミエール",
+      "price": "1400",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.238,
+        "unmatched": [
+          "ビッグアクリルスタンド",
+          "レミエール"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ビッグアクリルスタンド vol.3 セヴェリアン",
+      "price": "800",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.227,
+        "unmatched": [
+          "ビッグアクリルスタンド",
+          "セヴェリアン"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ビッグアクリルスタンド vol.3 シグリッド",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.238,
+        "unmatched": [
+          "ビッグアクリルスタンド",
+          "シグリッド"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ビッグアクリルスタンド vol.3 ヴェリナ",
+      "price": "1200",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.25,
+        "unmatched": [
+          "ビッグアクリルスタンド",
+          "ヴェリナ"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ホログラム缶バッジ vol.3 リンドヴェルヌ",
+      "price": "800",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.238,
+        "unmatched": [
+          "ホログラム缶バッジ",
+          "リンドヴェルヌ"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ホログラム缶バッジ vol.3 エルダ",
+      "price": "800",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.294,
+        "unmatched": [
+          "ホログラム缶バッジ",
+          "エルダ"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ホログラム缶バッジ vol.3 ドラキナ",
+      "price": "800",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.278,
+        "unmatched": [
+          "ホログラム缶バッジ",
+          "ドラキナ"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ホログラム缶バッジ vol.3 シーシィア",
+      "price": "600",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.263,
+        "unmatched": [
+          "ホログラム缶バッジ",
+          "シーシィア"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ホログラム缶バッジ vol.3 スターライトビリー",
+      "price": "400",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.217,
+        "unmatched": [
+          "ホログラム缶バッジ",
+          "スターライトビリー"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ホログラム缶バッジ vol.3 レミエール",
+      "price": "800",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.263,
+        "unmatched": [
+          "ホログラム缶バッジ",
+          "レミエール"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ホログラム缶バッジ vol.3 セヴェリアン",
+      "price": "400",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.25,
+        "unmatched": [
+          "ホログラム缶バッジ",
+          "セヴェリアン"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ホログラム缶バッジ vol.3 シグリッド",
+      "price": "400",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.263,
+        "unmatched": [
+          "ホログラム缶バッジ",
+          "シグリッド"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ホログラム缶バッジ vol.3 ヴェリナ",
+      "price": "600",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vol.3 初音ミク",
+        "source": "登録済み/sheet1",
+        "score": 0.278,
+        "unmatched": [
+          "ホログラム缶バッジ",
+          "ヴェリナ"
+        ],
+        "missing": [
+          "初音ミク"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ボンプ ぬいぐるみ vol.1 イアス",
+      "price": "1500",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "ボンプ　ぬいぐるみ",
+        "source": "ポスト本文",
+        "score": 0.5,
+        "unmatched": [
+          "vol.1",
+          "イアス"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「vol.1」「イアス」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ボンプ ぬいぐるみ vol.1 サビザンボンプ",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "ボンプ　ぬいぐるみ",
+        "source": "ポスト本文",
+        "score": 0.4,
+        "unmatched": [
+          "vol.1",
+          "サビザンボンプ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ボンプ ぬいぐるみ vol.1 ロビン",
+      "price": "200",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "ボンプ　ぬいぐるみ",
+        "source": "ポスト本文",
+        "score": 0.5,
+        "unmatched": [
+          "vol.1",
+          "ロビン"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「vol.1」「ロビン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ボンプ ぬいぐるみ vol.2 ミス・エスメ",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "ボンプ　ぬいぐるみ",
+        "source": "ポスト本文",
+        "score": 0.444,
+        "unmatched": [
+          "vol.2",
+          "ミス",
+          "エスメ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ボンプ ぬいぐるみ vol.2 コサン",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "ボンプ　ぬいぐるみ",
+        "source": "ポスト本文",
+        "score": 0.5,
+        "unmatched": [
+          "vol.2",
+          "コサン"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「vol.2」「コサン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ボンプ ぬいぐるみ vol.2 カチャコ",
+      "price": "1000",
+      "update_date": "2026/12/07",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "ボンプ　ぬいぐるみ",
+        "source": "ポスト本文",
+        "score": 0.471,
+        "unmatched": [
+          "vol.2",
+          "カチャコ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    }
+  ],
+  "auto_checked_at": "2026/12/12 12:57"
+}
