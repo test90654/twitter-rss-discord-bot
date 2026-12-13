@@ -1,0 +1,528 @@
+{
+  "tweet_id": "2131999303363408060_1",
+  "original_tweet_id": "2131999303363408060",
+  "store": "ムラ中",
+  "text": "📢12/13更新📢\n『薬屋のひとりごと』プライズフィギュア\n一番くじフィギュア買取速報です💊✨️\n有効期限は2026年12月28日迄💨\n\n※査定日に応じて店頭優先になります\n※予告なく終了している場合がございます\n\n皆様のお持込みをお待ちしております🙇\n\n#ムラ中買取 https://t.co/FjLfqCBASm",
+  "image_file": "2131999303363408060_1.jpg",
+  "tweet_url": "https://x.com/mulanakiba_chuo/status/2131999303363408060",
+  "posted_at": "2026/12/13 15:26",
+  "ocr_at": "2026/12/13 17:22",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "BRILLIANT 猫猫",
+      "price": "1200",
+      "update_date": "2026/12/13",
+      "model_number": "SS15973",
+      "_check": {
+        "status": "verified",
+        "ref": "BRILLIANT 猫猫",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "BRILLIANT"
+        ],
+        "missing": [
+          "ちょこのせ"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN SS15973 で登録済みの「BRILLIANT 猫猫」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BRILLIANT 猫猫 殭屍",
+      "price": "1200",
+      "update_date": "2026/12/13",
+      "model_number": "SS16942",
+      "_check": {
+        "status": "unknown",
+        "ref": "ちょこのせ 猫猫",
+        "source": "登録済み/sheet1",
+        "score": 0.154,
+        "unmatched": [
+          "BRILLIANT",
+          "殭屍"
+        ],
+        "missing": [
+          "ちょこのせ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "BRILLIANT 壬氏 九尾",
+      "price": "1100",
+      "update_date": "2026/12/13",
+      "model_number": "SS16943",
+      "_check": {
+        "status": "suspect",
+        "ref": "薬屋のひとりごと BRILLIANTフィギュア Seasonal 壬氏 死神",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.846,
+        "unmatched": [
+          "九尾"
+        ],
+        "missing": [
+          "薬屋のひとりごと",
+          "brilliantフィギュア",
+          "seasonal",
+          "死神"
+        ],
+        "suggestion": "",
+        "reason": "「九尾」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Vivit 猫猫(狩り)",
+      "price": "800",
+      "update_date": "2026/12/13",
+      "model_number": "SS16694",
+      "_check": {
+        "status": "unknown",
+        "ref": "ちょこのせ 猫猫",
+        "source": "登録済み/sheet1",
+        "score": 0.222,
+        "unmatched": [
+          "Vivit",
+          "狩り"
+        ],
+        "missing": [
+          "ちょこのせ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "猫猫 園遊会",
+      "price": "1200",
+      "update_date": "2026/12/13",
+      "model_number": "2760345",
+      "_check": {
+        "status": "verified",
+        "ref": "猫猫 園遊会",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "園遊会"
+        ],
+        "missing": [
+          "ちょこのせ"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2760345 で登録済みの「猫猫 園遊会」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "猫猫 街歩き",
+      "price": "1100",
+      "update_date": "2026/12/13",
+      "model_number": "2760346",
+      "_check": {
+        "status": "verified",
+        "ref": "猫猫 街歩き",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "街歩き"
+        ],
+        "missing": [
+          "ちょこのせ"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2760346 で登録済みの「猫猫 街歩き」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Break time collection vol.1 猫猫",
+      "price": "1200",
+      "update_date": "2026/12/13",
+      "model_number": "2773510",
+      "_check": {
+        "status": "verified",
+        "ref": "Break time collection vol.1 猫猫",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "猫猫"
+        ],
+        "missing": [
+          "デンジ",
+          "ポチタ"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2773510 で登録済みの「Break time collection vol.1 猫猫」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Break time collection vol.2 壬氏",
+      "price": "1200",
+      "update_date": "2026/12/13",
+      "model_number": "2803495",
+      "_check": {
+        "status": "suspect",
+        "ref": "Break time collection vol.2 パワー＆ニャーコ",
+        "source": "登録済み/sheet1",
+        "score": 0.923,
+        "unmatched": [
+          "壬氏"
+        ],
+        "missing": [
+          "パワー",
+          "ニャーコ"
+        ],
+        "suggestion": "",
+        "reason": "「壬氏」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "おおきな SOFVIMATES 猫猫",
+      "price": "1200",
+      "update_date": "2026/12/13",
+      "model_number": "2760891",
+      "_check": {
+        "status": "verified",
+        "ref": "おおきな SOFVIMATES 猫猫",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "猫猫"
+        ],
+        "missing": [
+          "ポチタは泣きながら"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2760891 で登録済みの「おおきな SOFVIMATES 猫猫」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "おおきな SOFVIMATES 猫猫ⅱ",
+      "price": "1000",
+      "update_date": "2026/12/13",
+      "model_number": "2823775",
+      "_check": {
+        "status": "verified",
+        "ref": "おおきな SOFVIMATES 猫猫ⅱ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "猫猫",
+          "II"
+        ],
+        "missing": [
+          "ポチタは泣きながら"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2823775 で登録済みの「おおきな SOFVIMATES 猫猫ⅱ」と一致"
+      },
+      "_ocr_name": "おおきな SOFVIMATES 猫猫 II",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Glasscape 猫猫",
+      "price": "600",
+      "update_date": "2026/12/13",
+      "model_number": "2840051",
+      "_check": {
+        "status": "suspect",
+        "ref": "Glasscape フリーレン",
+        "source": "登録済み/sheet1",
+        "score": 0.818,
+        "unmatched": [
+          "猫猫"
+        ],
+        "missing": [
+          "フリーレン"
+        ],
+        "suggestion": "",
+        "reason": "「猫猫」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "猫猫 毒味",
+      "price": "800",
+      "update_date": "2026/12/13",
+      "model_number": "2763850",
+      "_check": {
+        "status": "verified",
+        "ref": "猫猫 毒味",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "毒味"
+        ],
+        "missing": [
+          "ちょこのせ"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2763850 で登録済みの「猫猫 毒味」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "猫猫 ポンチョ",
+      "price": "800",
+      "update_date": "2026/12/13",
+      "model_number": "2773489",
+      "_check": {
+        "status": "unknown",
+        "ref": "ちょこのせ 猫猫",
+        "source": "登録済み/sheet1",
+        "score": 0.333,
+        "unmatched": [
+          "ポンチョ"
+        ],
+        "missing": [
+          "ちょこのせ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちょこのせ 猫猫",
+      "price": "800",
+      "update_date": "2026/12/13",
+      "model_number": "1109104 1118556 1126555",
+      "_check": {
+        "status": "unknown",
+        "ref": "ちょこのせ 猫猫",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "一致はしましたが、商品名が短すぎて確実とは言えません"
+      }
+    },
+    {
+      "name": "ちょこのせ 壬氏",
+      "price": "800",
+      "update_date": "2026/12/13",
+      "model_number": "1118558 1126557",
+      "_check": {
+        "status": "suspect",
+        "ref": "ちょこのせ 猫猫",
+        "source": "登録済み/sheet1",
+        "score": 0.714,
+        "unmatched": [
+          "壬氏"
+        ],
+        "missing": [
+          "猫猫"
+        ],
+        "suggestion": "",
+        "reason": "「壬氏」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "寝そべり ぬいぐるみ 猫猫 (2種共通)",
+      "price": "1200",
+      "update_date": "2026/12/13",
+      "model_number": "1118562",
+      "_check": {
+        "status": "suspect",
+        "ref": "寝そべりぬいぐるみ フリーレン",
+        "source": "登録済み/sheet1",
+        "score": 0.6,
+        "unmatched": [
+          "猫猫",
+          "2",
+          "種共通"
+        ],
+        "missing": [
+          "フリーレン"
+        ],
+        "suggestion": "",
+        "reason": "「猫猫」「2」「種共通」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "寝そべり ぬいぐるみ 壬氏",
+      "price": "1200",
+      "update_date": "2026/12/13",
+      "model_number": "1118562",
+      "_check": {
+        "status": "suspect",
+        "ref": "寝そべりぬいぐるみ フリーレン",
+        "source": "登録済み/sheet1",
+        "score": 0.818,
+        "unmatched": [
+          "壬氏"
+        ],
+        "missing": [
+          "フリーレン"
+        ],
+        "suggestion": "",
+        "reason": "「壬氏」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Trio-Try-iT 猫猫",
+      "price": "1100",
+      "update_date": "2026/12/13",
+      "model_number": "22104",
+      "_check": {
+        "status": "verified",
+        "ref": "Trio-Try-iT 猫猫",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "猫猫"
+        ],
+        "missing": [
+          "フェルン"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 22104 で登録済みの「Trio-Try-iT 猫猫」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Trio-Try-iT 壬氏",
+      "price": "1000",
+      "update_date": "2026/12/13",
+      "model_number": "22101",
+      "_check": {
+        "status": "verified",
+        "ref": "Trio-Try-iT 壬氏",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "壬氏"
+        ],
+        "missing": [
+          "フェルン"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 22101 で登録済みの「Trio-Try-iT 壬氏」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "一番くじ A賞 猫猫",
+      "price": "8500",
+      "update_date": "2026/12/13",
+      "model_number": "68094",
+      "_check": {
+        "status": "verified",
+        "ref": "一番くじ A賞 猫猫",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "猫猫"
+        ],
+        "missing": [
+          "レゼ篇",
+          "レゼ"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 68094 で登録済みの「一番くじ A賞 猫猫」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "一番くじ ラストワン賞 猫猫",
+      "price": "26000",
+      "update_date": "2026/12/13",
+      "model_number": "68094",
+      "_check": {
+        "status": "verified",
+        "ref": "一番くじ ラストワン賞 猫猫",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "猫猫"
+        ],
+        "missing": [
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 68094 で登録済みの「一番くじ ラストワン賞 猫猫」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "一番くじ 亡妃の秘宝 A賞 猫猫",
+      "price": "4500",
+      "update_date": "2026/12/13",
+      "model_number": "68283",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ レゼ篇 A賞 レゼ",
+        "source": "登録済み/sheet1",
+        "score": 0.462,
+        "unmatched": [
+          "亡妃の秘宝",
+          "猫猫"
+        ],
+        "missing": [
+          "レゼ篇",
+          "レゼ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "一番くじ 亡妃の秘宝 B賞 壬氏",
+      "price": "8000",
+      "update_date": "2026/12/13",
+      "model_number": "68283",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ B賞 七海建人",
+        "source": "登録済み/sheet1",
+        "score": 0.462,
+        "unmatched": [
+          "亡妃の秘宝",
+          "壬氏"
+        ],
+        "missing": [
+          "七海建人"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "一番くじ 亡妃の秘宝 ラストワン賞 猫猫",
+      "price": "7500",
+      "update_date": "2026/12/13",
+      "model_number": "68283",
+      "_check": {
+        "status": "suspect",
+        "ref": "一番くじ ラストワン賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.588,
+        "unmatched": [
+          "亡妃の秘宝",
+          "猫猫"
+        ],
+        "missing": [
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "「亡妃の秘宝」「猫猫」が参照名に見当たりません"
+      }
+    }
+  ],
+  "auto_checked_at": "2026/12/13 17:25"
+}

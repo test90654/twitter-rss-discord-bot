@@ -1,0 +1,1362 @@
+{
+  "tweet_id": "2131983628779536618_1",
+  "original_tweet_id": "2131983628779536618",
+  "store": "ムラ中",
+  "text": "📢12/13更新📢\n『葬送のフリーレン』プライズフィギュア買取速報です✨️\n有効期限は2026年12月28日迄💨\n\n※査定日に応じて店頭優先になります\n※予告なく終了している場合がございます\n\n皆様のお持込みをお待ちしております🙇\n\n#ムラ中買取 https://t.co/9jzn1lmoP4",
+  "image_file": "2131983628779536618_1.jpg",
+  "tweet_url": "https://x.com/mulanakiba_chuo/status/2131983628779536618",
+  "posted_at": "2026/12/13 14:24",
+  "ocr_at": "2026/12/13 17:25",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "AMP+ フリーレン",
+      "price": "1000",
+      "update_date": "2026/12/13",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "AMP+ フリーレン",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「AMP+ フリーレン」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "AMP+ フリーレン (再販)",
+      "price": "1000",
+      "update_date": "2026/12/13",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "AMP+ フリーレン",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「AMP+ フリーレン」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Desktop Cute フリーレン ルームウェア ver.",
+      "price": "2400",
+      "update_date": "2026/12/13",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "Desktop Cute フリーレン ルームウェア ver.",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「Desktop Cute フリーレン ルームウェア ver.」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Desktop Cute フリーレン ルームウェア ver. (再販)",
+      "price": "2400",
+      "update_date": "2026/12/13",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "Desktop Cute フリーレン ルームウェア ver.",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「Desktop Cute フリーレン ルームウェア ver.」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Desktop Cute フリーレン トランク ver.",
+      "price": "900",
+      "update_date": "2026/12/13",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "Desktop Cute フリーレン トランク ver.",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「Desktop Cute フリーレン トランク ver.」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Desktop Cute フリーレン トランク ver. (再販)",
+      "price": "900",
+      "update_date": "2026/12/13",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "Desktop Cute フリーレン トランク ver.",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「Desktop Cute フリーレン トランク ver.」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Desktop Cute フリーレン サマーワンピース ver.",
+      "price": "900",
+      "update_date": "2026/12/13",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "Desktop Cute フリーレン トランク ver.",
+        "source": "登録済み/sheet1",
+        "score": 0.714,
+        "unmatched": [
+          "サマーワンピース"
+        ],
+        "missing": [
+          "トランク"
+        ],
+        "suggestion": "",
+        "reason": "「サマーワンピース」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Luminasta ヒンメル フォーリヒにて",
+      "price": "1500",
+      "update_date": "2026/12/13",
+      "model_number": "1114871",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta ヒンメル フォーリヒにて",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1114871 で登録済みの「Luminasta ヒンメル フォーリヒにて」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta ヒンメル 久遠の愛情",
+      "price": "1300",
+      "update_date": "2026/12/13",
+      "model_number": "1124895",
+      "_check": {
+        "status": "verified",
+        "ref": "葬送のフリーレン Luminasta -ヒンメル- 久遠の愛情",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "葬送のフリーレン"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「葬送のフリーレン Luminasta -ヒンメル- 久遠の愛情」（入荷カレンダー/入荷予定）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta ユーベル 大体なんでも切る魔法",
+      "price": "1400",
+      "update_date": "2026/12/13",
+      "model_number": "1121428",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta ユーベル 大体なんでも切る魔法",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1121428 で登録済みの「Luminasta ユーベル 大体なんでも切る魔法」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Yumemirize フリーレン ルームウェア",
+      "price": "1000",
+      "update_date": "2026/12/13",
+      "model_number": "1123579",
+      "_check": {
+        "status": "suspect",
+        "ref": "Yumemirize フリーレン あの頃",
+        "source": "登録済み/sheet1",
+        "score": 0.714,
+        "unmatched": [
+          "ルームウェア"
+        ],
+        "missing": [
+          "あの頃"
+        ],
+        "suggestion": "",
+        "reason": "「ルームウェア」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Yumemirize フリーレン～あの頃～",
+      "price": "800",
+      "update_date": "2026/12/13",
+      "model_number": "1115802",
+      "_check": {
+        "status": "verified",
+        "ref": "Yumemirize フリーレン～あの頃～",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1115802 で登録済みの「Yumemirize フリーレン～あの頃～」と一致"
+      },
+      "_ocr_name": "Yumemirize フリーレン あの頃",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Yumemirize フェルン あの頃",
+      "price": "1200",
+      "update_date": "2026/12/13",
+      "model_number": "1115804",
+      "_check": {
+        "status": "verified",
+        "ref": "Yumemirize フェルン あの頃",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "あの頃"
+        ],
+        "missing": [
+          "一眠り"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 1115804 で登録済みの「Yumemirize フェルン あの頃」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Yumemirize ユーベル ルームウェア",
+      "price": "700",
+      "update_date": "2026/12/13",
+      "model_number": "1123581",
+      "_check": {
+        "status": "suspect",
+        "ref": "Yumemirize 狗巻棘",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "ユーベル",
+          "ルームウェア"
+        ],
+        "missing": [
+          "狗巻棘"
+        ],
+        "suggestion": "",
+        "reason": "「ユーベル」「ルームウェア」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Desktop Cute フェルン",
+      "price": "1000",
+      "update_date": "2026/12/13",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "Desktop Cute フェルン",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「Desktop Cute フェルン」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Desktop Cute 断頭台のアウラ",
+      "price": "800",
+      "update_date": "2026/12/13",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "Desktop Cute 断頭台のアウラ",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「Desktop Cute 断頭台のアウラ」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Coreful ユーベル",
+      "price": "900",
+      "update_date": "2026/12/13",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "Coreful ユーベル",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「Coreful ユーベル」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "FIGURIZMα フリーレン 魔法の高み",
+      "price": "1000",
+      "update_date": "2026/12/13",
+      "model_number": "1121536",
+      "_check": {
+        "status": "verified",
+        "ref": "FIGURIZMα フリーレン 魔法の高み",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1121536 で登録済みの「FIGURIZMα フリーレン 魔法の高み」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "FIGURIZMα フリーレン 花舞",
+      "price": "800",
+      "update_date": "2026/12/13",
+      "model_number": "1123577",
+      "_check": {
+        "status": "verified",
+        "ref": "FIGURIZMα フリーレン 花舞",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1123577 で登録済みの「FIGURIZMα フリーレン 花舞」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ハイプレミアム フリーレン 鉱山で 300 年",
+      "price": "1100",
+      "update_date": "2026/12/13",
+      "model_number": "1122371",
+      "_check": {
+        "status": "verified",
+        "ref": "ハイプレミアム フリーレン 鉱山で 300 年",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1122371 で登録済みの「ハイプレミアム フリーレン 鉱山で 300 年」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "XStellar フリーレン 雪遊び",
+      "price": "700",
+      "update_date": "2026/12/13",
+      "model_number": "1121927",
+      "_check": {
+        "status": "verified",
+        "ref": "XStellar フリーレン 雪遊び",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1121927 で登録済みの「XStellar フリーレン 雪遊び」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "XStellar フェルン 雪遊び",
+      "price": "1000",
+      "update_date": "2026/12/13",
+      "model_number": "1121929",
+      "_check": {
+        "status": "verified",
+        "ref": "XStellar フェルン 雪遊び",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1121929 で登録済みの「XStellar フェルン 雪遊び」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "XStellar シュタルク 雪遊び",
+      "price": "1000",
+      "update_date": "2026/12/13",
+      "model_number": "1121931",
+      "_check": {
+        "status": "verified",
+        "ref": "XStellar シュタルク 雪遊び",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1121931 で登録済みの「XStellar シュタルク 雪遊び」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "XStellar フェルン とある祭りにて",
+      "price": "600",
+      "update_date": "2026/12/13",
+      "model_number": "1120951",
+      "_check": {
+        "status": "verified",
+        "ref": "XStellar フェルン とある祭りにて",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1120951 で登録済みの「XStellar フェルン とある祭りにて」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "XStellar フリーレン とある祭りにて",
+      "price": "800",
+      "update_date": "2026/12/13",
+      "model_number": "1120949",
+      "_check": {
+        "status": "verified",
+        "ref": "XStellar フリーレン とある祭りにて",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1120949 で登録済みの「XStellar フリーレン とある祭りにて」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta フリーレン 久遠の愛情",
+      "price": "1300",
+      "update_date": "2026/12/13",
+      "model_number": "1124893",
+      "_check": {
+        "status": "verified",
+        "ref": "葬送のフリーレン Luminasta -フリーレン- 久遠の愛情",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "葬送のフリーレン"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「葬送のフリーレン Luminasta -フリーレン- 久遠の愛情」（入荷カレンダー/入荷予定）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta フリーレン Magic of Halloween",
+      "price": "1000",
+      "update_date": "2026/12/13",
+      "model_number": "1125657",
+      "_check": {
+        "status": "verified",
+        "ref": "葬送のフリーレン Luminasta -フリーレン- Magic of Halloween",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "葬送のフリーレン"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「葬送のフリーレン Luminasta -フリーレン- Magic of Halloween」（入荷カレンダー/入荷予定）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta フリーレン〜葬送のフリーレン〜",
+      "price": "900",
+      "update_date": "2026/12/13",
+      "model_number": "1109107",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta フリーレン〜葬送のフリーレン〜",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1109107 で登録済みの「Luminasta フリーレン〜葬送のフリーレン〜」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta フリーレン〜葬送のフリーレン〜(再販)",
+      "price": "900",
+      "update_date": "2026/12/13",
+      "model_number": "1125190",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta フリーレン〜葬送のフリーレン〜(再販)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1125190 で登録済みの「Luminasta フリーレン〜葬送のフリーレン〜(再販)」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta / フリーレン インミミック PLUS",
+      "price": "1000",
+      "update_date": "2026/12/13",
+      "model_number": "1125343",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta / フリーレン インミミック PLUS",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1125343 で登録済みの「Luminasta / フリーレン インミミック PLUS」と一致"
+      },
+      "_ocr_name": "Luminasta フリーレン インミミック PLUS",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta フリーレン インミミック",
+      "price": "1800",
+      "update_date": "2026/12/13",
+      "model_number": "1113628",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta フリーレン インミミック",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1113628 で登録済みの「Luminasta フリーレン インミミック」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta フリーレン インミミック（再販）",
+      "price": "1800",
+      "update_date": "2026/12/13",
+      "model_number": "1120780",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta フリーレン インミミック（再販）",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1120780 で登録済みの「Luminasta フリーレン インミミック（再販）」と一致"
+      },
+      "_ocr_name": "Luminasta フリーレン インミミック (再販)",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta フリーレン",
+      "price": "1200",
+      "update_date": "2026/12/13",
+      "model_number": "1107464",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta フリーレン",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1107464 で登録済みの「Luminasta フリーレン」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta フリーレン 花畑",
+      "price": "1400",
+      "update_date": "2026/12/13",
+      "model_number": "1118950",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta フリーレン 花畑",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1118950 で登録済みの「Luminasta フリーレン 花畑」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta フリーレンの日常",
+      "price": "900",
+      "update_date": "2026/12/13",
+      "model_number": "1108933",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta フリーレンの日常",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1108933 で登録済みの「Luminasta フリーレンの日常」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta フリーレン メイド服",
+      "price": "1400",
+      "update_date": "2026/12/13",
+      "model_number": "1119425",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta フリーレン メイド服",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1119425 で登録済みの「Luminasta フリーレン メイド服」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta フリーレン SUMMER DRESS",
+      "price": "700",
+      "update_date": "2026/12/13",
+      "model_number": "1122369",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta フリーレン SUMMER DRESS",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1122369 で登録済みの「Luminasta フリーレン SUMMER DRESS」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta フリーレン フォーリヒにて",
+      "price": "1300",
+      "update_date": "2026/12/13",
+      "model_number": "1114879",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta フリーレン フォーリヒにて",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1114879 で登録済みの「Luminasta フリーレン フォーリヒにて」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Yumemirize フリーレン 一眠り",
+      "price": "2000",
+      "update_date": "2026/12/13",
+      "model_number": "1115220",
+      "_check": {
+        "status": "verified",
+        "ref": "Yumemirize フリーレン 一眠り",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1115220 で登録済みの「Yumemirize フリーレン 一眠り」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Yumemirize フェルン 一眠り",
+      "price": "700",
+      "update_date": "2026/12/13",
+      "model_number": "1115221",
+      "_check": {
+        "status": "verified",
+        "ref": "Yumemirize フェルン 一眠り",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1115221 で登録済みの「Yumemirize フェルン 一眠り」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ちょこのせ ツンツンのフリーレン",
+      "price": "500",
+      "update_date": "2026/12/13",
+      "model_number": "1123561",
+      "_check": {
+        "status": "unknown",
+        "ref": "ちょこのせ フリーレン",
+        "source": "登録済み/sheet1",
+        "score": 0.333,
+        "unmatched": [
+          "ツンツンのフリーレン"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちょこのせ フェルン 拘束魔法",
+      "price": "700",
+      "update_date": "2026/12/13",
+      "model_number": "1123563",
+      "_check": {
+        "status": "verified",
+        "ref": "ちょこのせ フェルン 拘束魔法",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1123563 で登録済みの「ちょこのせ フェルン 拘束魔法」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ちょこのせ シュタルク 腰が抜けて歩けない…",
+      "price": "700",
+      "update_date": "2026/12/13",
+      "model_number": "1123565",
+      "_check": {
+        "status": "verified",
+        "ref": "ちょこのせ シュタルク 腰が抜けて歩けない…",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "腰が抜けて歩けない..."
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1123565 で登録済みの「ちょこのせ シュタルク 腰が抜けて歩けない…」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "フリーレン / うお～ん",
+      "price": "2200",
+      "update_date": "2026/12/13",
+      "model_number": "2823441",
+      "_check": {
+        "status": "verified",
+        "ref": "フリーレン / うお～ん",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2823441 で登録済みの「フリーレン / うお～ん」と一致"
+      },
+      "_ocr_name": "フリーレン うお〜ん",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "フリーレン むふーver.",
+      "price": "1600",
+      "update_date": "2026/12/13",
+      "model_number": "2758945",
+      "_check": {
+        "status": "unknown",
+        "ref": "フリーレン / うお～ん",
+        "source": "登録済み/sheet1",
+        "score": 0.417,
+        "unmatched": [
+          "むふーver."
+        ],
+        "missing": [
+          "うお"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "MAXIMATIC フェルン",
+      "price": "1200",
+      "update_date": "2026/12/13",
+      "model_number": "2803497",
+      "_check": {
+        "status": "verified",
+        "ref": "MAXIMATIC フェルン",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2803497 で登録済みの「MAXIMATIC フェルン」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "MAXIMATIC シュタルク",
+      "price": "2000",
+      "update_date": "2026/12/13",
+      "model_number": "2803499",
+      "_check": {
+        "status": "verified",
+        "ref": "MAXIMATIC シュタルク",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2803499 で登録済みの「MAXIMATIC シュタルク」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "EFFECTREME フリーレン",
+      "price": "1000",
+      "update_date": "2026/12/13",
+      "model_number": "2758947",
+      "_check": {
+        "status": "suspect",
+        "ref": "EFFECTREME デイダラ",
+        "source": "登録済み/sheet1",
+        "score": 0.667,
+        "unmatched": [
+          "フリーレン"
+        ],
+        "missing": [
+          "デイダラ"
+        ],
+        "suggestion": "",
+        "reason": "「フリーレン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "EFFECTREME フェルン",
+      "price": "700",
+      "update_date": "2026/12/13",
+      "model_number": "2758946",
+      "_check": {
+        "status": "suspect",
+        "ref": "EFFECTREME デイダラ",
+        "source": "登録済み/sheet1",
+        "score": 0.714,
+        "unmatched": [
+          "フェルン"
+        ],
+        "missing": [
+          "デイダラ"
+        ],
+        "suggestion": "",
+        "reason": "「フェルン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Grandista フリーレン",
+      "price": "700",
+      "update_date": "2026/12/13",
+      "model_number": "2798229",
+      "_check": {
+        "status": "verified",
+        "ref": "Grandista フリーレン",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2798229 で登録済みの「Grandista フリーレン」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "くれーんぽっぷ フリーレン",
+      "price": "1300",
+      "update_date": "2026/12/13",
+      "model_number": "2838443",
+      "_check": {
+        "status": "unknown",
+        "ref": "フリーレン / うお～ん",
+        "source": "登録済み/sheet1",
+        "score": 0.417,
+        "unmatched": [
+          "くれーんぽっぷ"
+        ],
+        "missing": [
+          "うお"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Relax time フリーレン",
+      "price": "1000",
+      "update_date": "2026/12/13",
+      "model_number": "2758944",
+      "_check": {
+        "status": "verified",
+        "ref": "Relax time フリーレン",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2758944 で登録済みの「Relax time フリーレン」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "おおきな SOFVIMATES 縦ロールになっちゃった",
+      "price": "800",
+      "update_date": "2026/12/13",
+      "model_number": "2819253",
+      "_check": {
+        "status": "verified",
+        "ref": "おおきな SOFVIMATES 縦ロールになっちゃった",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "縦ロールになっちゃった"
+        ],
+        "missing": [
+          "ポチタは泣きながら"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2819253 で登録済みの「おおきな SOFVIMATES 縦ロールになっちゃった」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "おおきな SOFVIMATES ぬくぬくフリーレン",
+      "price": "1600",
+      "update_date": "2026/12/13",
+      "model_number": "2823004",
+      "_check": {
+        "status": "verified",
+        "ref": "おおきな SOFVIMATES ぬくぬくフリーレン",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2823004 で登録済みの「おおきな SOFVIMATES ぬくぬくフリーレン」と一致"
+      },
+      "_ocr_name": "おおきな SOFVIMATES ぬくぬく フリーレン",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ティッシュに取り付け！フリーレン",
+      "price": "1200",
+      "update_date": "2026/12/13",
+      "model_number": "2834810",
+      "_check": {
+        "status": "unknown",
+        "ref": "フリーレン / うお～ん",
+        "source": "登録済み/sheet1",
+        "score": 0.333,
+        "unmatched": [
+          "ティッシュに取り付け"
+        ],
+        "missing": [
+          "うお"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "フィギュアライト フリーレン ゾルトラーク",
+      "price": "800",
+      "update_date": "2026/12/13",
+      "model_number": "2812709",
+      "_check": {
+        "status": "verified",
+        "ref": "フィギュアライト フリーレン ゾルトラーク",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2812709 で登録済みの「フィギュアライト フリーレン ゾルトラーク」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ぬーどるストッパー しょぼしょぼなフリーレン",
+      "price": "1000",
+      "update_date": "2026/12/13",
+      "model_number": "22167",
+      "_check": {
+        "status": "unknown",
+        "ref": "ぬーどるストッパー L",
+        "source": "登録済み/sheet1",
+        "score": 0.429,
+        "unmatched": [
+          "しょぼしょぼなフリーレン"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ぬーどるストッパー むっすーなフェルン",
+      "price": "700",
+      "update_date": "2026/12/13",
+      "model_number": "22166",
+      "_check": {
+        "status": "suspect",
+        "ref": "ぬーどるストッパー L",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "むっすーなフェルン"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「むっすーなフェルン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ぬーどるストッパー しょぼしょぼなシュタルク",
+      "price": "700",
+      "update_date": "2026/12/13",
+      "model_number": "22165",
+      "_check": {
+        "status": "unknown",
+        "ref": "ぬーどるストッパー L",
+        "source": "登録済み/sheet1",
+        "score": 0.429,
+        "unmatched": [
+          "しょぼしょぼなシュタルク"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "フリーレンの杖",
+      "price": "600",
+      "update_date": "2026/12/13",
+      "model_number": "19719",
+      "_check": {
+        "status": "verified",
+        "ref": "フリーレンの杖",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 19719 で登録済みの「フリーレンの杖」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "フリーレンの杖 (再販)",
+      "price": "600",
+      "update_date": "2026/12/13",
+      "model_number": "21531",
+      "_check": {
+        "status": "verified",
+        "ref": "フリーレンの杖 (再販)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 21531 で登録済みの「フリーレンの杖 (再販)」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta フェルン",
+      "price": "900",
+      "update_date": "2026/12/13",
+      "model_number": "1109108",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta フェルン",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1109108 で登録済みの「Luminasta フェルン」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta フェルン 花畑",
+      "price": "800",
+      "update_date": "2026/12/13",
+      "model_number": "1118952",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta フェルン 花畑",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1118952 で登録済みの「Luminasta フェルン 花畑」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta フェルン フォーリヒにて",
+      "price": "600",
+      "update_date": "2026/12/13",
+      "model_number": "1108934",
+      "_check": {
+        "status": "suspect",
+        "ref": "Luminasta ヒンメル フォーリヒにて",
+        "source": "登録済み/sheet1",
+        "score": 0.8,
+        "unmatched": [
+          "フェルン"
+        ],
+        "missing": [
+          "ヒンメル"
+        ],
+        "suggestion": "",
+        "reason": "「フェルン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Luminasta フェルン 一般攻撃魔法",
+      "price": "800",
+      "update_date": "2026/12/13",
+      "model_number": "1115222",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta フェルン 一般攻撃魔法",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1115222 で登録済みの「Luminasta フェルン 一般攻撃魔法」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta フェルン メイド服",
+      "price": "1500",
+      "update_date": "2026/12/13",
+      "model_number": "1119427",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta フェルン メイド服",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1119427 で登録済みの「Luminasta フェルン メイド服」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Luminasta フェルン Magic of Halloween",
+      "price": "1000",
+      "update_date": "2026/12/13",
+      "model_number": "1125659",
+      "_check": {
+        "status": "verified",
+        "ref": "葬送のフリーレン Luminasta -フェルン- Magic of Halloween",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "葬送のフリーレン"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「葬送のフリーレン Luminasta -フェルン- Magic of Halloween」（入荷カレンダー/入荷予定）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "フェルンの杖",
+      "price": "600",
+      "update_date": "2026/12/13",
+      "model_number": "20421",
+      "_check": {
+        "status": "verified",
+        "ref": "フェルンの杖",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 20421 で登録済みの「フェルンの杖」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "フリーレン スケールフィギュア (エルココ)",
+      "price": "1400",
+      "update_date": "2026/12/13",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "LH賞 スケールフィギュア",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "フリーレン",
+          "エルココ"
+        ],
+        "missing": [
+          "lh賞"
+        ],
+        "suggestion": "",
+        "reason": "「フリーレン」「エルココ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "フェルン スケールフィギュア (エルココ)",
+      "price": "600",
+      "update_date": "2026/12/13",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "LH賞 スケールフィギュア",
+        "source": "登録済み/sheet1",
+        "score": 0.529,
+        "unmatched": [
+          "フェルン",
+          "エルココ"
+        ],
+        "missing": [
+          "lh賞"
+        ],
+        "suggestion": "",
+        "reason": "「フェルン」「エルココ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "一番くじ 葬送のフリーレン A賞 フリーレン",
+      "price": "4800",
+      "update_date": "2026/12/13",
+      "model_number": "68003",
+      "_check": {
+        "status": "verified",
+        "ref": "一番くじ 葬送のフリーレン A賞 フリーレン",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "一番くじ",
+          "A賞"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 68003 で登録済みの「一番くじ 葬送のフリーレン A賞 フリーレン」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "一番くじ 葬送のフリーレン ラストワン賞 フリーレン",
+      "price": "9500",
+      "update_date": "2026/12/13",
+      "model_number": "68003",
+      "_check": {
+        "status": "suspect",
+        "ref": "葬送のフリーレン",
+        "source": "ポスト本文",
+        "score": 0.565,
+        "unmatched": [
+          "一番くじ",
+          "ラストワン賞"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「一番くじ」「ラストワン賞」が参照名に見当たりません"
+      }
+    }
+  ],
+  "auto_checked_at": "2026/12/13 17:25"
+}
