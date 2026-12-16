@@ -1,0 +1,1111 @@
+{
+  "tweet_id": "2132480081008410805_2",
+  "original_tweet_id": "2132480081008410805",
+  "store": "ムラ中",
+  "text": "📢12/15更新📢\n『NARUTO ナルト』プライズフィギュア\n一番くじフィギュア買取速報です🍃🔥\n有効期限は2026年12月29日迄💨\n\n※査定日に応じて店頭優先になります\n※予告なく終了している場合がございます\n\n皆様のお持込みをお待ちしております🙇\n\n#ムラ中買取 https://t.co/fwVDzrS1a7",
+  "image_file": "2132480081008410805_2.jpg",
+  "tweet_url": "https://x.com/mulanakiba_chuo/status/2132480081008410805",
+  "posted_at": "2026/12/14 23:17",
+  "ocr_at": "2026/12/16 15:28",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "Figuno A ナルト",
+      "price": "1300",
+      "update_date": "2026/12/15",
+      "model_number": "2809834",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno 伏黒恵 C",
+        "source": "登録済み/sheet1",
+        "score": 0.667,
+        "unmatched": [
+          "ナルト"
+        ],
+        "missing": [
+          "伏黒恵"
+        ],
+        "suggestion": "",
+        "reason": "「ナルト」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno B ナルト",
+      "price": "1200",
+      "update_date": "2026/12/15",
+      "model_number": "2809834",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno 伏黒恵 C",
+        "source": "登録済み/sheet1",
+        "score": 0.667,
+        "unmatched": [
+          "ナルト"
+        ],
+        "missing": [
+          "伏黒恵"
+        ],
+        "suggestion": "",
+        "reason": "「ナルト」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno C サスケ",
+      "price": "1000",
+      "update_date": "2026/12/15",
+      "model_number": "2809834",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno 伏黒恵 C",
+        "source": "登録済み/sheet1",
+        "score": 0.667,
+        "unmatched": [
+          "サスケ"
+        ],
+        "missing": [
+          "伏黒恵"
+        ],
+        "suggestion": "",
+        "reason": "「サスケ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno D サスケ",
+      "price": "1000",
+      "update_date": "2026/12/15",
+      "model_number": "2809834",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno 伏黒恵 C",
+        "source": "登録済み/sheet1",
+        "score": 0.667,
+        "unmatched": [
+          "サスケ"
+        ],
+        "missing": [
+          "伏黒恵"
+        ],
+        "suggestion": "",
+        "reason": "「サスケ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno A カカシ",
+      "price": "1000",
+      "update_date": "2026/12/15",
+      "model_number": "2809835",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno 伏黒恵 C",
+        "source": "登録済み/sheet1",
+        "score": 0.667,
+        "unmatched": [
+          "カカシ"
+        ],
+        "missing": [
+          "伏黒恵"
+        ],
+        "suggestion": "",
+        "reason": "「カカシ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno B カカシ",
+      "price": "1000",
+      "update_date": "2026/12/15",
+      "model_number": "2809835",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno 伏黒恵 C",
+        "source": "登録済み/sheet1",
+        "score": 0.667,
+        "unmatched": [
+          "カカシ"
+        ],
+        "missing": [
+          "伏黒恵"
+        ],
+        "suggestion": "",
+        "reason": "「カカシ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "うずまきナルト 一楽でのひととき",
+      "price": "2000",
+      "update_date": "2026/12/15",
+      "model_number": "2703274",
+      "_check": {
+        "status": "verified",
+        "ref": "うずまきナルト 一楽でのひととき",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「うずまきナルト 一楽でのひととき」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "うみのイルカ 一楽でのひととき",
+      "price": "1200",
+      "update_date": "2026/12/15",
+      "model_number": "2703275",
+      "_check": {
+        "status": "verified",
+        "ref": "うみのイルカ 一楽でのひととき",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2703275 で登録済みの「うみのイルカ 一楽でのひととき」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "うずまきナルト 72 series 16",
+      "price": "2000",
+      "update_date": "2026/12/15",
+      "model_number": "2827329",
+      "_check": {
+        "status": "suspect",
+        "ref": "-NARUTO 72 series- 19 忍界造形列伝-うずまきナルト-",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 0.882,
+        "unmatched": [
+          "16"
+        ],
+        "missing": [
+          "naruto",
+          "19",
+          "忍界造形列伝"
+        ],
+        "suggestion": "",
+        "reason": "「16」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "うみのイルカ 72 series 16",
+      "price": "800",
+      "update_date": "2026/12/15",
+      "model_number": "2827329",
+      "_check": {
+        "status": "unknown",
+        "ref": "うみのイルカ 一楽でのひととき",
+        "source": "登録済み/sheet1",
+        "score": 0.375,
+        "unmatched": [
+          "72",
+          "series",
+          "16"
+        ],
+        "missing": [
+          "一楽でのひととき"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ナルト 72 series 03",
+      "price": "1300",
+      "update_date": "2026/12/15",
+      "model_number": "2797893",
+      "_check": {
+        "status": "suspect",
+        "ref": "-NARUTO 72 series- 19 忍界造形列伝-うずまきナルト-",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 0.846,
+        "unmatched": [
+          "03"
+        ],
+        "missing": [
+          "naruto",
+          "19",
+          "忍界造形列伝",
+          "うずまきナルト"
+        ],
+        "suggestion": "",
+        "reason": "「03」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "カカシ 72 series 03",
+      "price": "2000",
+      "update_date": "2026/12/15",
+      "model_number": "2797893",
+      "_check": {
+        "status": "suspect",
+        "ref": "VIBRATION STARS 72 series 63 A はたけカカシ",
+        "source": "登録済み/sheet1",
+        "score": 0.846,
+        "unmatched": [
+          "03"
+        ],
+        "missing": [
+          "vibration",
+          "stars",
+          "63",
+          "はたけカカシ"
+        ],
+        "suggestion": "",
+        "reason": "「03」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "うずまきナルト GiGO 限定",
+      "price": "2500",
+      "update_date": "2026/12/15",
+      "model_number": "2761791",
+      "_check": {
+        "status": "suspect",
+        "ref": "うずまきナルト",
+        "source": "登録済み/sheet1",
+        "score": 0.538,
+        "unmatched": [
+          "GiGO",
+          "限定"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「GiGO」「限定」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno C イタチ",
+      "price": "1500",
+      "update_date": "2026/12/15",
+      "model_number": "2809835",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno 伏黒恵 C",
+        "source": "登録済み/sheet1",
+        "score": 0.667,
+        "unmatched": [
+          "イタチ"
+        ],
+        "missing": [
+          "伏黒恵"
+        ],
+        "suggestion": "",
+        "reason": "「イタチ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno D イタチ",
+      "price": "2500",
+      "update_date": "2026/12/15",
+      "model_number": "2809835",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno 伏黒恵 C",
+        "source": "登録済み/sheet1",
+        "score": 0.667,
+        "unmatched": [
+          "イタチ"
+        ],
+        "missing": [
+          "伏黒恵"
+        ],
+        "suggestion": "",
+        "reason": "「イタチ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno B デイダラ",
+      "price": "900",
+      "update_date": "2026/12/15",
+      "model_number": "2809836",
+      "_check": {
+        "status": "verified",
+        "ref": "Figuno B デイダラ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "デイダラ"
+        ],
+        "missing": [
+          "伏黒恵"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2809836 で登録済みの「Figuno B デイダラ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Figuno C ペイン",
+      "price": "1600",
+      "update_date": "2026/12/15",
+      "model_number": "2809836",
+      "_check": {
+        "status": "verified",
+        "ref": "Figuno C ペイン",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "ペイン"
+        ],
+        "missing": [
+          "伏黒恵"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2809836 で登録済みの「Figuno C ペイン」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Figuno D 小南",
+      "price": "900",
+      "update_date": "2026/12/15",
+      "model_number": "2809836",
+      "_check": {
+        "status": "verified",
+        "ref": "Figuno D 小南",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "小南"
+        ],
+        "missing": [
+          "伏黒恵"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2809836 で登録済みの「Figuno D 小南」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Figuno A. ナルト",
+      "price": "800",
+      "update_date": "2026/12/15",
+      "model_number": "2864722",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno 伏黒恵 C",
+        "source": "登録済み/sheet1",
+        "score": 0.545,
+        "unmatched": [
+          "A.",
+          "ナルト"
+        ],
+        "missing": [
+          "伏黒恵"
+        ],
+        "suggestion": "",
+        "reason": "「A.」「ナルト」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno B. ナルト",
+      "price": "800",
+      "update_date": "2026/12/15",
+      "model_number": "2864722",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno 伏黒恵 C",
+        "source": "登録済み/sheet1",
+        "score": 0.545,
+        "unmatched": [
+          "B.",
+          "ナルト"
+        ],
+        "missing": [
+          "伏黒恵"
+        ],
+        "suggestion": "",
+        "reason": "「B.」「ナルト」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno C. ミナト",
+      "price": "800",
+      "update_date": "2026/12/15",
+      "model_number": "2864722",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno 伏黒恵 C",
+        "source": "登録済み/sheet1",
+        "score": 0.545,
+        "unmatched": [
+          "C.",
+          "ミナト"
+        ],
+        "missing": [
+          "伏黒恵"
+        ],
+        "suggestion": "",
+        "reason": "「C.」「ミナト」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno D. ミナト",
+      "price": "800",
+      "update_date": "2026/12/15",
+      "model_number": "2864722",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno 伏黒恵 C",
+        "source": "登録済み/sheet1",
+        "score": 0.545,
+        "unmatched": [
+          "D.",
+          "ミナト"
+        ],
+        "missing": [
+          "伏黒恵"
+        ],
+        "suggestion": "",
+        "reason": "「D.」「ミナト」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "その他プライズフィギュア Portrelic サスケ & イタチ",
+      "price": "1000",
+      "update_date": "2026/12/15",
+      "model_number": "2800809",
+      "_check": {
+        "status": "unknown",
+        "ref": "NARUTO-ナルト- 疾風伝 Portrelic -うちはサスケ&うちはイタチ-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "naruto",
+          "ナルト",
+          "疾風伝",
+          "うちはサスケ",
+          "うちはイタチ"
+        ],
+        "suggestion": "",
+        "reason": "参照名「NARUTO-ナルト- 疾風伝 Portrelic -うちはサスケ&うちはイタチ-」と比べて商品名に足りない部分が多いので、別の商品の可能性があります"
+      }
+    },
+    {
+      "name": "その他プライズフィギュア うちはマダラ (GiGO 限定)",
+      "price": "2000",
+      "update_date": "2026/12/15",
+      "model_number": "2836570",
+      "_check": {
+        "status": "suspect",
+        "ref": "オール・フォー・ワン (GiGO 限定)",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "うちはマダラ"
+        ],
+        "missing": [
+          "オール",
+          "フォー",
+          "ワン"
+        ],
+        "suggestion": "うちはマダラ (GiGO 限定)",
+        "reason": "「うちはマダラ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "その他プライズフィギュア Noir Edge Collection うずまきナルト",
+      "price": "1500",
+      "update_date": "2026/12/15",
+      "model_number": "2821245",
+      "_check": {
+        "status": "suspect",
+        "ref": "Noir Edge Collection 緑谷出久",
+        "source": "登録済み/sheet1",
+        "score": 0.72,
+        "unmatched": [
+          "うずまきナルト"
+        ],
+        "missing": [
+          "緑谷出久"
+        ],
+        "suggestion": "Noir Edge Collection うずまきナルト",
+        "reason": "「うずまきナルト」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "忍界造形列伝 うずまきナルト",
+      "price": "800",
+      "update_date": "2026/12/15",
+      "model_number": "2817132",
+      "_check": {
+        "status": "verified",
+        "ref": "忍界造形列伝 うずまきナルト",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "忍界造形烈伝"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2817132 で登録済みの「忍界造形列伝 うずまきナルト」と一致"
+      },
+      "_ocr_name": "その他プライズフィギュア 忍界造形烈伝 うずまきナルト",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "その他プライズフィギュア 忍界造形烈伝 ナルト 72 series 19",
+      "price": "800",
+      "update_date": "2026/12/15",
+      "model_number": "2831150",
+      "_check": {
+        "status": "suspect",
+        "ref": "-NARUTO 72 series- 19 忍界造形列伝-うずまきナルト-",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 0.684,
+        "unmatched": [
+          "忍界造形烈伝"
+        ],
+        "missing": [
+          "naruto",
+          "忍界造形列伝",
+          "うずまきナルト"
+        ],
+        "suggestion": "忍界造形列伝 ナルト 72 series 19",
+        "reason": "「忍界造形烈伝」が参照名に見当たりません（候補: 忍界造形烈伝→忍界造形列伝）"
+      }
+    },
+    {
+      "name": "その他プライズフィギュア 忍界造形烈伝 ナルト 72 series 72",
+      "price": "700",
+      "update_date": "2026/12/15",
+      "model_number": "2800785",
+      "_check": {
+        "status": "suspect",
+        "ref": "-NARUTO 72 series- 19 忍界造形列伝-うずまきナルト-",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 0.684,
+        "unmatched": [
+          "忍界造形烈伝"
+        ],
+        "missing": [
+          "naruto",
+          "19",
+          "忍界造形列伝",
+          "うずまきナルト"
+        ],
+        "suggestion": "忍界造形列伝 ナルト 72 series 72",
+        "reason": "「忍界造形烈伝」が参照名に見当たりません（候補: 忍界造形烈伝→忍界造形列伝）"
+      }
+    },
+    {
+      "name": "その他プライズフィギュア 忍界造形烈伝 波風ミナト",
+      "price": "1100",
+      "update_date": "2026/12/15",
+      "model_number": "2807803",
+      "_check": {
+        "status": "unknown",
+        "ref": "波風ミナト",
+        "source": "登録済み/sheet1",
+        "score": 0.455,
+        "unmatched": [
+          "忍界造形烈伝"
+        ],
+        "missing": [],
+        "suggestion": "忍界造形烈伝 波風ミナト",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "造形忍界大戦 うずまきナルト",
+      "price": "3800",
+      "update_date": "2026/12/15",
+      "model_number": "2697441",
+      "_check": {
+        "status": "verified",
+        "ref": "造形忍界大戦 うずまきナルト",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2697441 で登録済みの「造形忍界大戦 うずまきナルト」と一致"
+      },
+      "_ocr_name": "その他プライズフィギュア 造形忍界大戦 うずまきナルト",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "造形忍界大戦 はたけカカシ",
+      "price": "1400",
+      "update_date": "2026/12/15",
+      "model_number": "2697442",
+      "_check": {
+        "status": "verified",
+        "ref": "造形忍界大戦 はたけカカシ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2697442 で登録済みの「造形忍界大戦 はたけカカシ」と一致"
+      },
+      "_ocr_name": "その他プライズフィギュア 造形忍界大戦 はたけカカシ",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "造形忍界大戦 ロック・リー",
+      "price": "4500",
+      "update_date": "2026/12/15",
+      "model_number": "2700214",
+      "_check": {
+        "status": "verified",
+        "ref": "造形忍界大戦 ロック・リー",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2700214 で登録済みの「造形忍界大戦 ロック・リー」と一致"
+      },
+      "_ocr_name": "その他プライズフィギュア 造形忍界大戦 ロック・リー",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "造形忍界大戦 自来也",
+      "price": "3800",
+      "update_date": "2026/12/15",
+      "model_number": "2697443",
+      "_check": {
+        "status": "verified",
+        "ref": "造形忍界大戦 自来也",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2697443 で登録済みの「造形忍界大戦 自来也」と一致"
+      },
+      "_ocr_name": "その他プライズフィギュア 造形忍界大戦 自来也",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "波風ミナト GiGO 限定",
+      "price": "1800",
+      "update_date": "2026/12/15",
+      "model_number": "2761791",
+      "_check": {
+        "status": "unknown",
+        "ref": "波風ミナト",
+        "source": "登録済み/sheet1",
+        "score": 0.455,
+        "unmatched": [
+          "GiGO",
+          "限定"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "うちはイタチ GiGO 限定",
+      "price": "1800",
+      "update_date": "2026/12/15",
+      "model_number": "2809317",
+      "_check": {
+        "status": "suspect",
+        "ref": "オール・フォー・ワン (GiGO 限定)",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "うちはイタチ"
+        ],
+        "missing": [
+          "オール",
+          "フォー",
+          "ワン"
+        ],
+        "suggestion": "",
+        "reason": "「うちはイタチ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "螺旋丸エフェクトライト",
+      "price": "1400",
+      "update_date": "2026/12/15",
+      "model_number": "2793785",
+      "_check": {
+        "status": "verified",
+        "ref": "螺旋丸エフェクトライト",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2793785 で登録済みの「螺旋丸エフェクトライト」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "うずまきナルト TV アニメ 20 周年記念衣装",
+      "price": "3200",
+      "update_date": "2026/12/15",
+      "model_number": "2654022",
+      "_check": {
+        "status": "verified",
+        "ref": "うずまきナルト TV アニメ 20 周年記念衣装",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2654022 で登録済みの「うずまきナルト TV アニメ 20 周年記念衣装」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "うちはサスケ TV アニメ 20 周年記念衣装",
+      "price": "2400",
+      "update_date": "2026/12/15",
+      "model_number": "2654023",
+      "_check": {
+        "status": "verified",
+        "ref": "うちはサスケ TV アニメ 20 周年記念衣装",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2654023 で登録済みの「うちはサスケ TV アニメ 20 周年記念衣装」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "EFFECTREME うちはイタチ II",
+      "price": "2500",
+      "update_date": "2026/12/15",
+      "model_number": "2756251",
+      "_check": {
+        "status": "verified",
+        "ref": "EFFECTREME うちはイタチ II",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2756251 で登録済みの「EFFECTREME うちはイタチ II」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "自来也 口寄せの術 !!",
+      "price": "1000",
+      "update_date": "2026/12/15",
+      "model_number": "2800607",
+      "_check": {
+        "status": "unknown",
+        "ref": "造形忍界大戦 自来也",
+        "source": "登録済み/sheet1",
+        "score": 0.375,
+        "unmatched": [
+          "口寄せの術"
+        ],
+        "missing": [
+          "造形忍界大戦"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Relax time 綱手",
+      "price": "2000",
+      "update_date": "2026/12/15",
+      "model_number": "2656615",
+      "_check": {
+        "status": "verified",
+        "ref": "Relax time 綱手",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2656615 で登録済みの「Relax time 綱手」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ガマブン太 II",
+      "price": "1000",
+      "update_date": "2026/12/15",
+      "model_number": "2800608",
+      "_check": {
+        "status": "suspect",
+        "ref": "ガマブン太 ソフビフィギュア",
+        "source": "登録済み/sheet1",
+        "score": 0.714,
+        "unmatched": [
+          "II"
+        ],
+        "missing": [
+          "ソフビフィギュア"
+        ],
+        "suggestion": "",
+        "reason": "「II」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "守鶴 ソフビフィギュア",
+      "price": "1000",
+      "update_date": "2026/12/15",
+      "model_number": "2749920",
+      "_check": {
+        "status": "verified",
+        "ref": "守鶴 ソフビフィギュア",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2749920 で登録済みの「守鶴 ソフビフィギュア」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ガマ吉 ソフビフィギュア",
+      "price": "1200",
+      "update_date": "2026/12/15",
+      "model_number": "2784752",
+      "_check": {
+        "status": "suspect",
+        "ref": "守鶴 ソフビフィギュア",
+        "source": "登録済み/sheet1",
+        "score": 0.727,
+        "unmatched": [
+          "ガマ吉"
+        ],
+        "missing": [
+          "守鶴"
+        ],
+        "suggestion": "",
+        "reason": "「ガマ吉」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "九喇嘛 II A",
+      "price": "1200",
+      "update_date": "2026/12/15",
+      "model_number": "2746562",
+      "_check": {
+        "status": "unknown",
+        "ref": "DX 茶毘 II",
+        "source": "登録済み/sheet1",
+        "score": 0.4,
+        "unmatched": [
+          "九喇嘛"
+        ],
+        "missing": [
+          "dx",
+          "茶毘"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "九喇嘛 ( 九喇嘛リンクモード )",
+      "price": "1200",
+      "update_date": "2026/12/15",
+      "model_number": "2791302",
+      "_check": {
+        "status": "unknown",
+        "ref": "九喇嘛ルームライト",
+        "source": "登録済み/sheet1",
+        "score": 0.25,
+        "unmatched": [
+          "九喇嘛リンクモード"
+        ],
+        "missing": [
+          "九喇嘛ルームライト"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "須佐能乎",
+      "price": "1200",
+      "update_date": "2026/12/15",
+      "model_number": "2791302",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "フィグライフ! 終末の谷 千手柱間",
+      "price": "1500",
+      "update_date": "2026/12/15",
+      "model_number": "2749921",
+      "_check": {
+        "status": "verified",
+        "ref": "フィグライフ! 終末の谷 千手柱間",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2749921 で登録済みの「フィグライフ! 終末の谷 千手柱間」と一致"
+      },
+      "_ocr_name": "フィグライフ ! 終末の谷 千手柱間",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "フィグライフ! 終末の谷 うちはマダラ",
+      "price": "1500",
+      "update_date": "2026/12/15",
+      "model_number": "2749922",
+      "_check": {
+        "status": "verified",
+        "ref": "フィグライフ! 終末の谷 うちはマダラ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2749922 で登録済みの「フィグライフ! 終末の谷 うちはマダラ」と一致"
+      },
+      "_ocr_name": "フィグライフ ! 終末の谷 うちはマダラ",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "フィグライフ! 火影岩 (NARUTO)",
+      "price": "1200",
+      "update_date": "2026/12/15",
+      "model_number": "2727864",
+      "_check": {
+        "status": "verified",
+        "ref": "フィグライフ! 火影岩 (NARUTO)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "NARUTO"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2727864 で登録済みの「フィグライフ! 火影岩 (NARUTO)」と一致"
+      },
+      "_ocr_name": "フィグライフ ! 火影岩 (NARUTO)",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "フィグライフ! 火影岩 (BORUTO)",
+      "price": "800",
+      "update_date": "2026/12/15",
+      "model_number": "2735641",
+      "_check": {
+        "status": "verified",
+        "ref": "フィグライフ! 火影岩 (BORUTO)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "BORUTO"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2735641 で登録済みの「フィグライフ! 火影岩 (BORUTO)」と一致"
+      },
+      "_ocr_name": "フィグライフ ! 火影岩 (BORUTO)",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "フィグライフ ! 火影岩 SP A",
+      "price": "1200",
+      "update_date": "2026/12/15",
+      "model_number": "2788091",
+      "_check": {
+        "status": "suspect",
+        "ref": "フィグライフ! 火影岩",
+        "source": "登録済み/sheet1",
+        "score": 0.818,
+        "unmatched": [
+          "SP"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「SP」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "フィグライフ ! 火影岩 SP B",
+      "price": "800",
+      "update_date": "2026/12/15",
+      "model_number": "2788091",
+      "_check": {
+        "status": "suspect",
+        "ref": "フィグライフ! 火影岩",
+        "source": "登録済み/sheet1",
+        "score": 0.818,
+        "unmatched": [
+          "SP"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「SP」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "その他プライズフィギュア フィグライフ! 火影岩 SP A",
+      "price": "1200",
+      "update_date": "2026/12/15",
+      "model_number": "2788091",
+      "_check": {
+        "status": "suspect",
+        "ref": "フィグライフ! 火影岩",
+        "source": "登録済み/sheet1",
+        "score": 0.818,
+        "unmatched": [
+          "SP"
+        ],
+        "missing": [],
+        "suggestion": "フィグライフ! 火影岩 SP A",
+        "reason": "「SP」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "その他プライズフィギュア フィグライフ! 火影岩 SP B",
+      "price": "800",
+      "update_date": "2026/12/15",
+      "model_number": "2788091",
+      "_check": {
+        "status": "suspect",
+        "ref": "フィグライフ! 火影岩",
+        "source": "登録済み/sheet1",
+        "score": 0.818,
+        "unmatched": [
+          "SP"
+        ],
+        "missing": [],
+        "suggestion": "フィグライフ! 火影岩 SP B",
+        "reason": "「SP」が参照名に見当たりません"
+      }
+    }
+  ],
+  "auto_checked_at": "2026/12/16 15:28"
+}
