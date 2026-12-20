@@ -1,0 +1,1433 @@
+{
+  "tweet_id": "2134648529364947198_1",
+  "original_tweet_id": "2134648529364947198",
+  "store": "ムラ中",
+  "text": "📢12/21更新📢\n『僕のヒーローアカデミア ヒロアカ』\nプライズフィギュア 一番くじフィギュア買取速報です✨️\n有効期限は2027年1月4日迄💨\n\n※査定日に応じて店頭優先になります\n※予告なく終了している場合がございます\n\n皆様のお持込みをお待ちしております🙇\n\n#ムラ中買取 https://t.co/ngnLJlAzVU",
+  "image_file": "2134648529364947198_1.jpg",
+  "tweet_url": "https://x.com/mulanakiba_chuo/status/2134648529364947198",
+  "posted_at": "2026/12/20 22:54",
+  "ocr_at": "2026/12/21 03:11",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "Grandista 緑谷出久 (2025 年)",
+      "price": "800",
+      "update_date": "2026/12/21",
+      "model_number": "2775400",
+      "_check": {
+        "status": "verified",
+        "ref": "Grandista 緑谷出久 (2025 年)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2775400 で登録済みの「Grandista 緑谷出久 (2025 年)」と一致"
+      },
+      "_ocr_name": "Grandista 緑谷出久 (2025年)",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Grandista 爆豪勝己",
+      "price": "900",
+      "update_date": "2026/12/21",
+      "model_number": "2791296",
+      "_check": {
+        "status": "verified",
+        "ref": "Grandista 爆豪勝己",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2791296 で登録済みの「Grandista 爆豪勝己」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Grandista オールマイト (2020年10月)",
+      "price": "1500",
+      "update_date": "2026/12/21",
+      "model_number": "82249",
+      "_check": {
+        "status": "suspect",
+        "ref": "Grandista オールマイト (再販)",
+        "source": "登録済み/sheet1",
+        "score": 0.714,
+        "unmatched": [
+          "2020",
+          "10"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「2020」「10」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Grandista オールマイト (2025年5月)",
+      "price": "1500",
+      "update_date": "2026/12/21",
+      "model_number": "2751057",
+      "_check": {
+        "status": "suspect",
+        "ref": "Grandista オールマイト (再販)",
+        "source": "登録済み/sheet1",
+        "score": 0.75,
+        "unmatched": [
+          "2025",
+          "5"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「2025」「5」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Grandista オールマイト (2026年5月)",
+      "price": "800",
+      "update_date": "2026/12/21",
+      "model_number": "2836500",
+      "_check": {
+        "status": "suspect",
+        "ref": "Grandista オールマイト (再販)",
+        "source": "登録済み/sheet1",
+        "score": 0.75,
+        "unmatched": [
+          "2026",
+          "5"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「2026」「5」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Combination Battle 緑谷出久",
+      "price": "3000",
+      "update_date": "2026/12/21",
+      "model_number": "2692054",
+      "_check": {
+        "status": "verified",
+        "ref": "Combination Battle 緑谷出久",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2692054 で登録済みの「Combination Battle 緑谷出久」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Combination Battle 爆豪勝己",
+      "price": "3500",
+      "update_date": "2026/12/21",
+      "model_number": "2692055",
+      "_check": {
+        "status": "verified",
+        "ref": "Combination Battle 爆豪勝己",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2692055 で登録済みの「Combination Battle 爆豪勝己」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "MAXIMATIC 轟焦凍",
+      "price": "1800",
+      "update_date": "2026/12/21",
+      "model_number": "2750954",
+      "_check": {
+        "status": "verified",
+        "ref": "MAXIMATIC 轟焦凍",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "dx"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2750954 で登録済みの「MAXIMATIC 轟焦凍」と一致"
+      },
+      "_ocr_name": "轟焦凍",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "MAXIMATIC 轟焦凍 II",
+      "price": "1000",
+      "update_date": "2026/12/21",
+      "model_number": "2791299",
+      "_check": {
+        "status": "verified",
+        "ref": "MAXIMATIC 轟焦凍 II",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "II"
+        ],
+        "missing": [
+          "dx"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2791299 で登録済みの「MAXIMATIC 轟焦凍 II」と一致"
+      },
+      "_ocr_name": "轟焦凍 II",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "イレイザー・ヘッド",
+      "price": "900",
+      "update_date": "2026/12/21",
+      "model_number": "2814990",
+      "_check": {
+        "status": "unknown",
+        "ref": "DXFシリーズ エッグヘッド ゾロ",
+        "source": "登録済み/sheet1",
+        "score": 0.375,
+        "unmatched": [
+          "イレイザー"
+        ],
+        "missing": [
+          "dxfシリーズ",
+          "エッグヘッド",
+          "ゾロ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "切島鋭児郎",
+      "price": "800",
+      "update_date": "2026/12/21",
+      "model_number": "2840617",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Figuno A 緑谷出久",
+      "price": "900",
+      "update_date": "2026/12/21",
+      "model_number": "2809838",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno D 小南",
+        "source": "登録済み/sheet1",
+        "score": 0.6,
+        "unmatched": [
+          "緑谷出久"
+        ],
+        "missing": [
+          "小南"
+        ],
+        "suggestion": "",
+        "reason": "「緑谷出久」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno B 緑谷出久",
+      "price": "900",
+      "update_date": "2026/12/21",
+      "model_number": "2809838",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno D 小南",
+        "source": "登録済み/sheet1",
+        "score": 0.6,
+        "unmatched": [
+          "緑谷出久"
+        ],
+        "missing": [
+          "小南"
+        ],
+        "suggestion": "",
+        "reason": "「緑谷出久」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Combination Battle オール・フォー・ワン",
+      "price": "1000",
+      "update_date": "2026/12/21",
+      "model_number": "2692052",
+      "_check": {
+        "status": "verified",
+        "ref": "Combination Battle オール・フォー・ワン",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2692052 で登録済みの「Combination Battle オール・フォー・ワン」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Combination Battle オールマイト",
+      "price": "2000",
+      "update_date": "2026/12/21",
+      "model_number": "2692053",
+      "_check": {
+        "status": "verified",
+        "ref": "Combination Battle オールマイト",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2692053 で登録済みの「Combination Battle オールマイト」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Combination Battle 死柄木弔 終章",
+      "price": "600",
+      "update_date": "2026/12/21",
+      "model_number": "2712747",
+      "_check": {
+        "status": "verified",
+        "ref": "Combination Battle 死柄木弔 終章",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2712747 で登録済みの「Combination Battle 死柄木弔 終章」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Noir Edge Collection 緑谷出久",
+      "price": "2000",
+      "update_date": "2026/12/21",
+      "model_number": "2802490",
+      "_check": {
+        "status": "verified",
+        "ref": "Noir Edge Collection 緑谷出久",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2802490 で登録済みの「Noir Edge Collection 緑谷出久」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ティザービジュアル 緑谷出久",
+      "price": "1500",
+      "update_date": "2026/12/21",
+      "model_number": "2727641",
+      "_check": {
+        "status": "verified",
+        "ref": "ティザービジュアル 緑谷出久",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2727641 で登録済みの「ティザービジュアル 緑谷出久」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "7TH SEASON 緑谷出久 COLOR ver.",
+      "price": "1000",
+      "update_date": "2026/12/21",
+      "model_number": "2735980",
+      "_check": {
+        "status": "verified",
+        "ref": "7TH SEASON 緑谷出久 COLOR ver.",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2735980 で登録済みの「7TH SEASON 緑谷出久 COLOR ver.」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "7TH SEASON 緑谷出久 (モノクロ)",
+      "price": "1500",
+      "update_date": "2026/12/21",
+      "model_number": "2724161",
+      "_check": {
+        "status": "verified",
+        "ref": "7TH SEASON 緑谷出久 (モノクロ)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2724161 で登録済みの「7TH SEASON 緑谷出久 (モノクロ)」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "爆豪勝己 GIGO 限定 ver.2",
+      "price": "1500",
+      "update_date": "2026/12/21",
+      "model_number": "2729791",
+      "_check": {
+        "status": "verified",
+        "ref": "爆豪勝己 GIGO 限定 ver.2",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2729791 で登録済みの「爆豪勝己 GIGO 限定 ver.2」と一致"
+      },
+      "_ocr_name": "爆豪勝己 GiGO限定 ver.2",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "爆豪勝己 GiGO 限定 ver.3",
+      "price": "1500",
+      "update_date": "2026/12/21",
+      "model_number": "2790354",
+      "_check": {
+        "status": "verified",
+        "ref": "爆豪勝己 GiGO 限定 ver.3",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2790354 で登録済みの「爆豪勝己 GiGO 限定 ver.3」と一致"
+      },
+      "_ocr_name": "爆豪勝己 GiGO限定 ver.3",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "7TH SEASON 爆豪勝己",
+      "price": "1600",
+      "update_date": "2026/12/21",
+      "model_number": "2734791",
+      "_check": {
+        "status": "verified",
+        "ref": "7TH SEASON 爆豪勝己",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2734791 で登録済みの「7TH SEASON 爆豪勝己」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "轟焦凍 (バンプレスト / 2026年5月)",
+      "price": "700",
+      "update_date": "2026/12/21",
+      "model_number": "2802576",
+      "_check": {
+        "status": "unknown",
+        "ref": "DX 轟焦凍",
+        "source": "登録済み/sheet1",
+        "score": 0.214,
+        "unmatched": [
+          "バンプレスト",
+          "2026",
+          "5"
+        ],
+        "missing": [
+          "dx"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "緑谷出久 ×ちいかわ",
+      "price": "2000",
+      "update_date": "2026/12/21",
+      "model_number": "2696210",
+      "_check": {
+        "status": "verified",
+        "ref": "緑谷出久 ×ちいかわ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2696210 で登録済みの「緑谷出久 ×ちいかわ」と一致"
+      },
+      "_ocr_name": "緑谷出久 × ちいかわ",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "爆豪勝己 ×ハチワレ",
+      "price": "2500",
+      "update_date": "2026/12/21",
+      "model_number": "2696211",
+      "_check": {
+        "status": "verified",
+        "ref": "爆豪勝己 ×ハチワレ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2696211 で登録済みの「爆豪勝己 ×ハチワレ」と一致"
+      },
+      "_ocr_name": "爆豪勝己 × ハチワレ",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "轟焦凍 × うさぎ",
+      "price": "2500",
+      "update_date": "2026/12/21",
+      "model_number": "2696212",
+      "_check": {
+        "status": "verified",
+        "ref": "轟焦凍 × うさぎ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2696212 で登録済みの「轟焦凍 × うさぎ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "めちゃもふぐっとぬいぐるみ 緑谷出久ちいかわ",
+      "price": "1800",
+      "update_date": "2026/12/21",
+      "model_number": "2651297",
+      "_check": {
+        "status": "verified",
+        "ref": "めちゃもふぐっとぬいぐるみ 緑谷出久ちいかわ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2651297 で登録済みの「めちゃもふぐっとぬいぐるみ 緑谷出久ちいかわ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "めちゃもふぐっとぬいぐるみ 爆豪勝己ハチワレ",
+      "price": "2000",
+      "update_date": "2026/12/21",
+      "model_number": "2651298",
+      "_check": {
+        "status": "verified",
+        "ref": "めちゃもふぐっとぬいぐるみ 爆豪勝己ハチワレ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2651298 で登録済みの「めちゃもふぐっとぬいぐるみ 爆豪勝己ハチワレ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "めちゃもふぐっとぬいぐるみ 轟焦凍うさぎ",
+      "price": "2000",
+      "update_date": "2026/12/21",
+      "model_number": "2651299",
+      "_check": {
+        "status": "verified",
+        "ref": "めちゃもふぐっとぬいぐるみ 轟焦凍うさぎ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2651299 で登録済みの「めちゃもふぐっとぬいぐるみ 轟焦凍うさぎ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Fluffy Puffy バクドッグ II",
+      "price": "1000",
+      "update_date": "2026/12/21",
+      "model_number": "2802492",
+      "_check": {
+        "status": "verified",
+        "ref": "Fluffy Puffy バクドッグ II",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "II"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2802492 で登録済みの「Fluffy Puffy バクドッグ II」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Trio-Try-iT 緑谷出久",
+      "price": "700",
+      "update_date": "2026/12/21",
+      "model_number": "18476",
+      "_check": {
+        "status": "verified",
+        "ref": "Trio-Try-iT 緑谷出久",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 18476 で登録済みの「Trio-Try-iT 緑谷出久」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Trio-Try-iT 緑谷出久 (再販)",
+      "price": "700",
+      "update_date": "2026/12/21",
+      "model_number": "21501",
+      "_check": {
+        "status": "verified",
+        "ref": "Trio-Try-iT 緑谷出久 (再販)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 21501 で登録済みの「Trio-Try-iT 緑谷出久 (再販)」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Trio-Try-iT 爆豪勝己",
+      "price": "800",
+      "update_date": "2026/12/21",
+      "model_number": "18496",
+      "_check": {
+        "status": "verified",
+        "ref": "Trio-Try-iT 爆豪勝己",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 18496 で登録済みの「Trio-Try-iT 爆豪勝己」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Trio-Try-iT 爆豪勝己 (再販)",
+      "price": "800",
+      "update_date": "2026/12/21",
+      "model_number": "21502",
+      "_check": {
+        "status": "verified",
+        "ref": "Trio-Try-iT 爆豪勝己 (再販)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 21502 で登録済みの「Trio-Try-iT 爆豪勝己 (再販)」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "XrossLink 緑谷出久 Vol.2",
+      "price": "700",
+      "update_date": "2026/12/21",
+      "model_number": "1122919",
+      "_check": {
+        "status": "verified",
+        "ref": "XrossLink 緑谷出久 Vol.2",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1122919 で登録済みの「XrossLink 緑谷出久 Vol.2」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "XrossLink 轟焦凍",
+      "price": "800",
+      "update_date": "2026/12/21",
+      "model_number": "1122913",
+      "_check": {
+        "status": "verified",
+        "ref": "XrossLink 轟焦凍",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1122913 で登録済みの「XrossLink 轟焦凍」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Figuno C 爆豪勝己",
+      "price": "1000",
+      "update_date": "2026/12/21",
+      "model_number": "2809838",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno D 小南",
+        "source": "登録済み/sheet1",
+        "score": 0.6,
+        "unmatched": [
+          "爆豪勝己"
+        ],
+        "missing": [
+          "小南"
+        ],
+        "suggestion": "",
+        "reason": "「爆豪勝己」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno D 爆豪勝己",
+      "price": "1000",
+      "update_date": "2026/12/21",
+      "model_number": "2809838",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno D 小南",
+        "source": "登録済み/sheet1",
+        "score": 0.6,
+        "unmatched": [
+          "爆豪勝己"
+        ],
+        "missing": [
+          "小南"
+        ],
+        "suggestion": "",
+        "reason": "「爆豪勝己」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno A 轟焦凍",
+      "price": "900",
+      "update_date": "2026/12/21",
+      "model_number": "2809839",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno D 小南",
+        "source": "登録済み/sheet1",
+        "score": 0.667,
+        "unmatched": [
+          "轟焦凍"
+        ],
+        "missing": [
+          "小南"
+        ],
+        "suggestion": "",
+        "reason": "「轟焦凍」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno B 轟焦凍",
+      "price": "900",
+      "update_date": "2026/12/21",
+      "model_number": "2809839",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno D 小南",
+        "source": "登録済み/sheet1",
+        "score": 0.667,
+        "unmatched": [
+          "轟焦凍"
+        ],
+        "missing": [
+          "小南"
+        ],
+        "suggestion": "",
+        "reason": "「轟焦凍」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno C オールマイト",
+      "price": "1000",
+      "update_date": "2026/12/21",
+      "model_number": "2809839",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno D 小南",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "オールマイト"
+        ],
+        "missing": [
+          "小南"
+        ],
+        "suggestion": "",
+        "reason": "「オールマイト」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno D オールマイト",
+      "price": "1000",
+      "update_date": "2026/12/21",
+      "model_number": "2809839",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno D 小南",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "オールマイト"
+        ],
+        "missing": [
+          "小南"
+        ],
+        "suggestion": "",
+        "reason": "「オールマイト」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno A. 緑谷出久",
+      "price": "900",
+      "update_date": "2026/12/21",
+      "model_number": "2838444",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno D 小南",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "A.",
+          "緑谷出久"
+        ],
+        "missing": [
+          "小南"
+        ],
+        "suggestion": "",
+        "reason": "「A.」「緑谷出久」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno B. 緑谷出久",
+      "price": "1000",
+      "update_date": "2026/12/21",
+      "model_number": "2838444",
+      "_check": {
+        "status": "suspect",
+        "ref": "Figuno D 小南",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "B.",
+          "緑谷出久"
+        ],
+        "missing": [
+          "小南"
+        ],
+        "suggestion": "",
+        "reason": "「B.」「緑谷出久」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Figuno C. 麗日お茶子",
+      "price": "800",
+      "update_date": "2026/12/21",
+      "model_number": "2838444",
+      "_check": {
+        "status": "unknown",
+        "ref": "Figuno D 小南",
+        "source": "登録済み/sheet1",
+        "score": 0.462,
+        "unmatched": [
+          "C.",
+          "麗日お茶子"
+        ],
+        "missing": [
+          "小南"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Figuno D. 麗日お茶子",
+      "price": "800",
+      "update_date": "2026/12/21",
+      "model_number": "2838444",
+      "_check": {
+        "status": "unknown",
+        "ref": "Figuno D 小南",
+        "source": "登録済み/sheet1",
+        "score": 0.462,
+        "unmatched": [
+          "D.",
+          "麗日お茶子"
+        ],
+        "missing": [
+          "小南"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "THE AMAZING HEROES PLUS 緑谷出久 II",
+      "price": "800",
+      "update_date": "2026/12/21",
+      "model_number": "2699200",
+      "_check": {
+        "status": "suspect",
+        "ref": "THE AMAZING HEROES PLUS 緑谷出久 (2024 年 11 月)",
+        "source": "登録済み/sheet1",
+        "score": 0.923,
+        "unmatched": [
+          "II"
+        ],
+        "missing": [
+          "2024",
+          "11"
+        ],
+        "suggestion": "",
+        "reason": "「II」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "THE AMAZING HEROES PLUS 緑谷出久 III",
+      "price": "1000",
+      "update_date": "2026/12/21",
+      "model_number": "2785730",
+      "_check": {
+        "status": "suspect",
+        "ref": "THE AMAZING HEROES PLUS 緑谷出久 (2024 年 11 月)",
+        "source": "登録済み/sheet1",
+        "score": 0.889,
+        "unmatched": [
+          "III"
+        ],
+        "missing": [
+          "2024",
+          "11"
+        ],
+        "suggestion": "",
+        "reason": "「III」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "THE AMAZING HEROES PLUS 緑谷出久 SPECIAL",
+      "price": "3000",
+      "update_date": "2026/12/21",
+      "model_number": "2750945",
+      "_check": {
+        "status": "suspect",
+        "ref": "THE AMAZING HEROES PLUS 緑谷出久 (2024 年 11 月)",
+        "source": "登録済み/sheet1",
+        "score": 0.774,
+        "unmatched": [
+          "SPECIAL"
+        ],
+        "missing": [
+          "2024",
+          "11"
+        ],
+        "suggestion": "",
+        "reason": "「SPECIAL」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "THE AMAZING HEROES DX 緑谷出久 オーバーレイ",
+      "price": "1000",
+      "update_date": "2026/12/21",
+      "model_number": "2773228",
+      "_check": {
+        "status": "verified",
+        "ref": "THE AMAZING HEROES DX 緑谷出久 オーバーレイ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "緑谷出久",
+          "オーバーレイ"
+        ],
+        "missing": [
+          "轟焦凍"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2773228 で登録済みの「THE AMAZING HEROES DX 緑谷出久 オーバーレイ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "THE AMAZING HEROES PLUS 爆豪勝己 II",
+      "price": "900",
+      "update_date": "2026/12/21",
+      "model_number": "2711055",
+      "_check": {
+        "status": "verified",
+        "ref": "THE AMAZING HEROES PLUS 爆豪勝己 II",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2711055 で登録済みの「THE AMAZING HEROES PLUS 爆豪勝己 II」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "THE AMAZING HEROES PLUS 轟焦凍 III",
+      "price": "900",
+      "update_date": "2026/12/21",
+      "model_number": "2785025",
+      "_check": {
+        "status": "suspect",
+        "ref": "THE AMAZING HEROES DX 轟焦凍",
+        "source": "登録済み/sheet1",
+        "score": 0.731,
+        "unmatched": [
+          "PLUS",
+          "III"
+        ],
+        "missing": [
+          "dx"
+        ],
+        "suggestion": "",
+        "reason": "「PLUS」「III」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "THE AMAZING HEROES PLUS 常闇踏陰",
+      "price": "2200",
+      "update_date": "2026/12/21",
+      "model_number": "2704305",
+      "_check": {
+        "status": "verified",
+        "ref": "THE AMAZING HEROES PLUS 常闇踏陰",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2704305 で登録済みの「THE AMAZING HEROES PLUS 常闇踏陰」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "THE AMAZING HEROES PLUS ホークス II",
+      "price": "1800",
+      "update_date": "2026/12/21",
+      "model_number": "2751664",
+      "_check": {
+        "status": "verified",
+        "ref": "THE AMAZING HEROES PLUS ホークス II",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2751664 で登録済みの「THE AMAZING HEROES PLUS ホークス II」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "THE AMAZING HEROES PLUS オールマイト TRUE FORM",
+      "price": "3400",
+      "update_date": "2026/12/21",
+      "model_number": "2750946",
+      "_check": {
+        "status": "verified",
+        "ref": "THE AMAZING HEROES PLUS オールマイト TRUE FORM",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2750946 で登録済みの「THE AMAZING HEROES PLUS オールマイト TRUE FORM」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "THE AMAZING HEROES DX 波動ねじれ",
+      "price": "900",
+      "update_date": "2026/12/21",
+      "model_number": "2720091",
+      "_check": {
+        "status": "suspect",
+        "ref": "THE AMAZING HEROES DX 轟焦凍",
+        "source": "登録済み/sheet1",
+        "score": 0.783,
+        "unmatched": [
+          "波動ねじれ"
+        ],
+        "missing": [
+          "轟焦凍"
+        ],
+        "suggestion": "",
+        "reason": "「波動ねじれ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "GLITTER&GLAMOURS 麗日お茶子 (2025年 / 再販含)",
+      "price": "900",
+      "update_date": "2026/12/21",
+      "model_number": "2735981",
+      "_check": {
+        "status": "suspect",
+        "ref": "GLITTER&GLAMOURS 麗日お茶子",
+        "source": "登録済み/sheet1",
+        "score": 0.741,
+        "unmatched": [
+          "2025",
+          "再販含"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「2025」「再販含」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "GLITTER&GLAMOURS 麗日お茶子 (2026年5月)",
+      "price": "800",
+      "update_date": "2026/12/21",
+      "model_number": "2802496",
+      "_check": {
+        "status": "suspect",
+        "ref": "GLITTER&GLAMOURS 麗日お茶子",
+        "source": "登録済み/sheet1",
+        "score": 0.8,
+        "unmatched": [
+          "2026",
+          "5"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「2026」「5」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "THE EVIL VILLAINS DX 荼毘 (2025 年)",
+      "price": "2000",
+      "update_date": "2026/12/21",
+      "model_number": "2775403",
+      "_check": {
+        "status": "verified",
+        "ref": "THE EVIL VILLAINS DX 荼毘 (2025 年)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "荼毘",
+          "2025"
+        ],
+        "missing": [
+          "トガヒミコ",
+          "iv"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2775403 で登録済みの「THE EVIL VILLAINS DX 荼毘 (2025 年)」と一致"
+      },
+      "_ocr_name": "THE EVIL VILLAINS DX 荼毘 (2025年)",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "死柄木弔 FINAL SEASON",
+      "price": "900",
+      "update_date": "2026/12/21",
+      "model_number": "2831677",
+      "_check": {
+        "status": "suspect",
+        "ref": "FINAL SEASON FIGURE 緑谷出久",
+        "source": "登録済み/sheet1",
+        "score": 0.733,
+        "unmatched": [
+          "死柄木弔"
+        ],
+        "missing": [
+          "figure",
+          "緑谷出久"
+        ],
+        "suggestion": "",
+        "reason": "「死柄木弔」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "MAXIMATIC 緑谷出久 II",
+      "price": "1800",
+      "update_date": "2026/12/21",
+      "model_number": "2791298",
+      "_check": {
+        "status": "verified",
+        "ref": "MAXIMATIC 緑谷出久 II",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2791298 で登録済みの「MAXIMATIC 緑谷出久 II」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "MAXIMATIC 緑谷出久 III",
+      "price": "1800",
+      "update_date": "2026/12/21",
+      "model_number": "2750953",
+      "_check": {
+        "status": "verified",
+        "ref": "MAXIMATIC 緑谷出久 III",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2750953 で登録済みの「MAXIMATIC 緑谷出久 III」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "MAXIMATIC 爆豪勝己 III",
+      "price": "700",
+      "update_date": "2026/12/21",
+      "model_number": "2814859",
+      "_check": {
+        "status": "suspect",
+        "ref": "MAXIMATIC 爆豪勝己",
+        "source": "登録済み/sheet1",
+        "score": 0.812,
+        "unmatched": [
+          "III"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「III」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "MAXIMATIC 緑谷出久 THE BEGINNING",
+      "price": "1000",
+      "update_date": "2026/12/21",
+      "model_number": "2831690",
+      "_check": {
+        "status": "suspect",
+        "ref": "MAXIMATIC 緑谷出久 II",
+        "source": "登録済み/sheet1",
+        "score": 0.52,
+        "unmatched": [
+          "THE",
+          "BEGINNING"
+        ],
+        "missing": [
+          "ii"
+        ],
+        "suggestion": "",
+        "reason": "「THE」「BEGINNING」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "MAXIMATIC 爆豪勝己 THE BEGINNING",
+      "price": "1200",
+      "update_date": "2026/12/21",
+      "model_number": "2831691",
+      "_check": {
+        "status": "suspect",
+        "ref": "MAXIMATIC 爆豪勝己",
+        "source": "登録済み/sheet1",
+        "score": 0.52,
+        "unmatched": [
+          "THE",
+          "BEGINNING"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「THE」「BEGINNING」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "GLITTER&GLAMOURS A. 麗日お茶子",
+      "price": "800",
+      "update_date": "2026/12/21",
+      "model_number": "2775406",
+      "_check": {
+        "status": "suspect",
+        "ref": "GLITTER&GLAMOURS 麗日お茶子",
+        "source": "登録済み/sheet1",
+        "score": 0.909,
+        "unmatched": [
+          "A."
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「A.」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "GLITTER&GLAMOURS 発目明",
+      "price": "1200",
+      "update_date": "2026/12/21",
+      "model_number": "2749155",
+      "_check": {
+        "status": "verified",
+        "ref": "GLITTER&GLAMOURS 発目明",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "発目明"
+        ],
+        "missing": [
+          "マキマ"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2749155 で登録済みの「GLITTER&GLAMOURS 発目明」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "GLITTER&GLAMOURS A. 葉隠透",
+      "price": "1300",
+      "update_date": "2026/12/21",
+      "model_number": "2836501",
+      "_check": {
+        "status": "suspect",
+        "ref": "GLITTER&GLAMOURS マキマ",
+        "source": "登録済み/sheet1",
+        "score": 0.75,
+        "unmatched": [
+          "A.",
+          "葉隠透"
+        ],
+        "missing": [
+          "マキマ"
+        ],
+        "suggestion": "",
+        "reason": "「A.」「葉隠透」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "GLITTER&GLAMOURS ミルコ",
+      "price": "1200",
+      "update_date": "2026/12/21",
+      "model_number": "2749156",
+      "_check": {
+        "status": "verified",
+        "ref": "GLITTER&GLAMOURS ミルコ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2749156 で登録済みの「GLITTER&GLAMOURS ミルコ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "GLITTER&GLAMOURS トガヒミコ (2025年 1月 / 再販含)",
+      "price": "1000",
+      "update_date": "2026/12/21",
+      "model_number": "2735981",
+      "_check": {
+        "status": "suspect",
+        "ref": "GLITTER&GLAMOURS マキマ",
+        "source": "登録済み/sheet1",
+        "score": 0.536,
+        "unmatched": [
+          "トガヒミコ",
+          "2025",
+          "1",
+          "再販含"
+        ],
+        "missing": [
+          "マキマ"
+        ],
+        "suggestion": "",
+        "reason": "「トガヒミコ」「2025」「1」「再販含」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "GLITTER&GLAMOURS トガヒミコ II",
+      "price": "1100",
+      "update_date": "2026/12/21",
+      "model_number": "2775407",
+      "_check": {
+        "status": "suspect",
+        "ref": "GLITTER&GLAMOURS マキマ",
+        "source": "登録済み/sheet1",
+        "score": 0.682,
+        "unmatched": [
+          "トガヒミコ",
+          "II"
+        ],
+        "missing": [
+          "マキマ"
+        ],
+        "suggestion": "",
+        "reason": "「トガヒミコ」「II」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "GLITTER&GLAMOURS トガヒミコ duffel coat ver.",
+      "price": "1400",
+      "update_date": "2026/12/21",
+      "model_number": "2730050",
+      "_check": {
+        "status": "verified",
+        "ref": "GLITTER&GLAMOURS トガヒミコ duffel coat ver.",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "GLITTER",
+          "GLAMOURS"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2730050 で登録済みの「GLITTER&GLAMOURS トガヒミコ duffel coat ver.」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    }
+  ],
+  "auto_checked_at": "2026/12/21 03:11"
+}
