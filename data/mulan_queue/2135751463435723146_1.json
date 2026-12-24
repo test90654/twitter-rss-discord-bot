@@ -1,0 +1,589 @@
+{
+  "tweet_id": "2135751463435723146_1",
+  "original_tweet_id": "2135751463435723146",
+  "store": "ムラ中",
+  "text": "📢12/24更新📢\nプライズフィギュア臨時買取速報です🔥\n有効期限は2026年12月30日迄💨\n\n※査定日に応じて店頭優先になります\n※予告なく終了している場合がございます\n\n皆様のお持込みをお待ちしております🙇\n\n#ムラ中買取 https://t.co/QrJcmzpSu1",
+  "image_file": "2135751463435723146_1.jpg",
+  "tweet_url": "https://x.com/mulanakiba_chuo/status/2135751463435723146",
+  "posted_at": "2026/12/23 23:56",
+  "ocr_at": "2026/12/25 01:59",
+  "ocr_model": "gemini-2.5-flash",
+  "parsed_items": [
+    {
+      "name": "FIGURIZMα アスカ",
+      "price": "1600",
+      "update_date": "2026/12/24",
+      "model_number": "1126259",
+      "_check": {
+        "status": "suspect",
+        "ref": "FIGURIZMα 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.75,
+        "unmatched": [
+          "アスカ"
+        ],
+        "missing": [
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "「アスカ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ぬーどるストッパー 重音テト 王様 ver.",
+      "price": "1300",
+      "update_date": "2026/12/24",
+      "model_number": "21628",
+      "_check": {
+        "status": "verified",
+        "ref": "ぬーどるストッパー 重音テト 王様 ver.",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 21628 で登録済みの「ぬーどるストッパー 重音テト 王様 ver.」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ESPRESTO Twilight blossom 猫猫",
+      "price": "1000",
+      "update_date": "2026/12/24",
+      "model_number": "2841979",
+      "_check": {
+        "status": "verified",
+        "ref": "薬屋のひとりごと ESPRESTO -Twilight blossom- 猫猫",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "薬屋のひとりごと"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「薬屋のひとりごと ESPRESTO -Twilight blossom- 猫猫」（入荷カレンダー/入荷報告）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "BANPRESTO EVOLVE C.C.",
+      "price": "1200",
+      "update_date": "2026/12/24",
+      "model_number": "2809690",
+      "_check": {
+        "status": "unknown",
+        "ref": "コードギアス 反逆のルルーシュ BANPRESTO EVOLVE C.C.フィギュア",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "コードギアス",
+          "反逆のルルーシュ",
+          "c.c.フィギュア"
+        ],
+        "suggestion": "",
+        "reason": "参照名「コードギアス 反逆のルルーシュ BANPRESTO EVOLVE C.C.フィギュア」と比べて商品名に足りない部分が多いので、別の商品の可能性があります"
+      }
+    },
+    {
+      "name": "Luminasta 五条悟 虚式「茈」",
+      "price": "2500",
+      "update_date": "2026/12/24",
+      "model_number": "1119902",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta 五条悟 虚式「茈」",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1119902 で登録済みの「Luminasta 五条悟 虚式「茈」」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Grandista 五条悟",
+      "price": "2400",
+      "update_date": "2026/12/24",
+      "model_number": "2775419",
+      "_check": {
+        "status": "verified",
+        "ref": "Grandista 五条悟",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2775419 で登録済みの「Grandista 五条悟」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "FIGURIZMα 五条悟 術式反転「赫」",
+      "price": "1500",
+      "update_date": "2026/12/24",
+      "model_number": "1116367",
+      "_check": {
+        "status": "verified",
+        "ref": "FIGURIZMα 五条悟 術式反転「赫」",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「FIGURIZMα 五条悟 術式反転「赫」」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ぬーどるストッパー プラン",
+      "price": "1400",
+      "update_date": "2026/12/24",
+      "model_number": "21920",
+      "_check": {
+        "status": "suspect",
+        "ref": "ぬーどるストッパー L",
+        "source": "登録済み/sheet1",
+        "score": 0.75,
+        "unmatched": [
+          "プラン"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「プラン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ぬーどるストッパー レッドフード:ナンセンスレッド",
+      "price": "1500",
+      "update_date": "2026/12/24",
+      "model_number": "20012",
+      "_check": {
+        "status": "verified",
+        "ref": "ぬーどるストッパー レッドフード:ナンセンスレッド",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 20012 で登録済みの「ぬーどるストッパー レッドフード:ナンセンスレッド」と一致"
+      },
+      "_ocr_name": "ぬーどるストッパー レッドフード：ナンセンスレッド",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "コンティニュー矢印ライト",
+      "price": "2500",
+      "update_date": "2026/12/24",
+      "model_number": "2889761",
+      "_check": {
+        "status": "verified",
+        "ref": "ジョジョの奇妙な冒険 コンティニュー矢印ライト",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "ジョジョの奇妙な冒険"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「ジョジョの奇妙な冒険 コンティニュー矢印ライト」（入荷カレンダー/入荷予定）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ムチュート 鈴木",
+      "price": "1200",
+      "update_date": "2026/12/24",
+      "model_number": "21602",
+      "_check": {
+        "status": "suspect",
+        "ref": "初音ミク ムチュートフィギュア -チアガール-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.714,
+        "unmatched": [
+          "鈴木"
+        ],
+        "missing": [
+          "初音ミク",
+          "ムチュートフィギュア",
+          "チアガール"
+        ],
+        "suggestion": "",
+        "reason": "「鈴木」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Desktop Cute ルイズ 巫女服 ver.",
+      "price": "900",
+      "update_date": "2026/12/24",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "ゼロの使い魔 Desktop Cute フィギュア ルイズ ~巫女服ver.~",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "ゼロの使い魔",
+          "フィギュア"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「ゼロの使い魔 Desktop Cute フィギュア ルイズ ~巫女服ver.~」（入荷カレンダー/入荷予定）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "FIGURIZMα 五条悟 術式反転『赤』",
+      "price": "1500",
+      "update_date": "2026/12/24",
+      "model_number": "1116367",
+      "_check": {
+        "status": "verified",
+        "ref": "FIGURIZMα 五条悟 術式反転「赫」",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「FIGURIZMα 五条悟 術式反転「赫」」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ぬーどるストッパー ブラン",
+      "price": "1400",
+      "update_date": "2026/12/24",
+      "model_number": "21920",
+      "_check": {
+        "status": "suspect",
+        "ref": "ぬーどるストッパー L",
+        "source": "登録済み/sheet1",
+        "score": 0.75,
+        "unmatched": [
+          "ブラン"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「ブラン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ぬーどるストッパー レッドフード:ナンセンスレッド",
+      "price": "1500",
+      "update_date": "2026/12/24",
+      "model_number": "20012",
+      "_check": {
+        "status": "verified",
+        "ref": "ぬーどるストッパー レッドフード:ナンセンスレッド",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 20012 で登録済みの「ぬーどるストッパー レッドフード:ナンセンスレッド」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "コンティニュー 矢印ライト",
+      "price": "2500",
+      "update_date": "2026/12/24",
+      "model_number": "2889761",
+      "_check": {
+        "status": "verified",
+        "ref": "ジョジョの奇妙な冒険 コンティニュー矢印ライト",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "ジョジョの奇妙な冒険"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「ジョジョの奇妙な冒険 コンティニュー矢印ライト」（入荷カレンダー/入荷予定）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ムチュート 鈴木",
+      "price": "1200",
+      "update_date": "2026/12/24",
+      "model_number": "21602",
+      "_check": {
+        "status": "suspect",
+        "ref": "初音ミク ムチュートフィギュア -チアガール-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.714,
+        "unmatched": [
+          "鈴木"
+        ],
+        "missing": [
+          "初音ミク",
+          "ムチュートフィギュア",
+          "チアガール"
+        ],
+        "suggestion": "",
+        "reason": "「鈴木」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "死神リュークのリンゴスタンド",
+      "price": "2400",
+      "update_date": "2026/12/24",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ムチュート 博麗霊夢",
+      "price": "1100",
+      "update_date": "2026/12/24",
+      "model_number": "21762",
+      "_check": {
+        "status": "unknown",
+        "ref": "東方Project ムチュートフィギュア -博麗霊夢-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "東方project",
+          "ムチュートフィギュア"
+        ],
+        "suggestion": "",
+        "reason": "参照名「東方Project ムチュートフィギュア -博麗霊夢-」と比べて商品名に足りない部分が多いので、別の商品の可能性があります"
+      }
+    },
+    {
+      "name": "ムチュート 霧雨魔理沙",
+      "price": "1000",
+      "update_date": "2026/12/24",
+      "model_number": "21914",
+      "_check": {
+        "status": "unknown",
+        "ref": "東方Project ムチュートフィギュア -霧雨魔理沙-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "東方project",
+          "ムチュートフィギュア"
+        ],
+        "suggestion": "",
+        "reason": "参照名「東方Project ムチュートフィギュア -霧雨魔理沙-」と比べて商品名に足りない部分が多いので、別の商品の可能性があります"
+      }
+    },
+    {
+      "name": "History Box / 孫悟天 & トランクス",
+      "price": "1000",
+      "update_date": "2026/12/24",
+      "model_number": "2785670",
+      "_check": {
+        "status": "verified",
+        "ref": "History Box / 孫悟天 & トランクス",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "孫悟空天"
+        ],
+        "missing": [
+          "孫悟天"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2785670 で登録済みの「History Box / 孫悟天 & トランクス」と一致"
+      },
+      "_ocr_name": "History Box 孫悟空天 ＆ トランクス",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "Grandista ベジット",
+      "price": "1000",
+      "update_date": "2026/12/24",
+      "model_number": "2789969",
+      "_check": {
+        "status": "verified",
+        "ref": "Grandista ベジット",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2789969 で登録済みの「Grandista ベジット」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "超戦士シールウエハース 10TH ANNIVERSARY",
+      "price": "1800",
+      "update_date": "2026/12/24",
+      "model_number": "2870050",
+      "_check": {
+        "status": "verified",
+        "ref": "超戦士シールウエハース 10TH ANNIVERSARY",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "ドラゴンボール",
+          "figure"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2870050 で登録済みの「超戦士シールウエハース 10TH ANNIVERSARY」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "フィグライフッ!! 範馬勇次郎",
+      "price": "2000",
+      "update_date": "2026/12/24",
+      "model_number": "2841459",
+      "_check": {
+        "status": "verified",
+        "ref": "フィグライフッ!! 範馬勇次郎",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "フィグライフッ"
+        ],
+        "missing": [
+          "刃牙シリーズ",
+          "28fig",
+          "エア夜食",
+          "豆腐の味噌汁"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2841459 で登録済みの「フィグライフッ!! 範馬勇次郎」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "AMP+ SNOW MIKU ALL STARS 2012ver.",
+      "price": "1200",
+      "update_date": "2026/12/24",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "雪ミク AMP+ SNOW MIKU ALL STARS フィギュア 2017ver.〜",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.704,
+        "unmatched": [
+          "2012ver."
+        ],
+        "missing": [
+          "雪ミク",
+          "フィギュア",
+          "2017ver."
+        ],
+        "suggestion": "AMP+ SNOW MIKU ALL STARS 2017ver.",
+        "reason": "「2012ver.」が参照名に見当たりません（候補: 2012ver.→2017ver.）"
+      }
+    },
+    {
+      "name": "AMP+ SNOW MIKU ALL STARS 2014ver.",
+      "price": "1200",
+      "update_date": "2026/12/24",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "雪ミク AMP+ SNOW MIKU ALL STARS フィギュア ~2014ver.~",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "雪ミク",
+          "フィギュア"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「雪ミク AMP+ SNOW MIKU ALL STARS フィギュア ~2014ver.~」（入荷カレンダー/入荷報告）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "レーシングミク SPA 2025Ver.",
+      "price": "1500",
+      "update_date": "2026/12/24",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "EVOLVE ガンダム 45周年 × 初音ミク レーシングミク 2023 Tropical Ver.",
+        "source": "登録済み/sheet1",
+        "score": 0.389,
+        "unmatched": [
+          "SPA",
+          "2025Ver."
+        ],
+        "missing": [
+          "evolve",
+          "ガンダム",
+          "45",
+          "周年",
+          "初音ミク",
+          "2023",
+          "tropical"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Desktop Cute 初音ミク 猫耳 Tシャツ ver.",
+      "price": "1300",
+      "update_date": "2026/12/24",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "Desktop Cute 猫耳Tシャツ ver.",
+        "source": "登録済み/sheet1",
+        "score": 0.84,
+        "unmatched": [
+          "初音ミク"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「初音ミク」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "Grandista ボア・ハンコック",
+      "price": "1000",
+      "update_date": "2026/12/24",
+      "model_number": "2774190",
+      "_check": {
+        "status": "suspect",
+        "ref": "Grandista ハンコック",
+        "source": "登録済み/sheet1",
+        "score": 0.875,
+        "unmatched": [
+          "ボア"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「ボア」が参照名に見当たりません"
+      }
+    }
+  ],
+  "auto_checked_at": "2026/12/25 02:01"
+}

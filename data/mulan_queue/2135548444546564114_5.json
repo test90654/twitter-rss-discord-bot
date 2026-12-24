@@ -1,0 +1,1904 @@
+{
+  "tweet_id": "2135548444546564114_5",
+  "original_tweet_id": "2135548444546564114",
+  "store": "ムラ中",
+  "text": "📢12/23更新📢\nちいかわプライズ買取速報です✨️\n有効期限は2027年1月10日迄💨\n\n※査定日に応じて店頭優先になります\n※予告なく終了している場合がございます\n⚠️タグ欠品、汚れや傷の著しいものはジャンク品扱いとなります⚠️\n\n皆様のお持込みをお待ちしております🙇\n\n#ムラ中買取 https://t.co/ZOA6TTjwXs",
+  "image_file": "2135548444546564114_5.jpg",
+  "tweet_url": "https://x.com/mulanakiba_chuo/status/2135548444546564114",
+  "posted_at": "2026/12/23 10:30",
+  "ocr_at": "2026/12/25 02:01",
+  "ocr_model": "gemini-2.5-flash",
+  "parsed_items": [
+    {
+      "name": "ちいかわだらけくじ A賞 超 BIG ぬいぐるみ ヤダッ",
+      "price": "6500",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.364,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "A賞",
+          "ヤダッ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ A賞 超 BIG ぬいぐるみ ピース",
+      "price": "7500",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.364,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "A賞",
+          "ピース"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ B賞 なかよしぬいぐるみ",
+      "price": "4000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ B賞 七海建人",
+        "source": "登録済み/sheet1",
+        "score": 0.1,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "なかよしぬいぐるみ"
+        ],
+        "missing": [
+          "一番くじ",
+          "七海建人"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ B賞 救出! 着脱ぬいぐるみ",
+      "price": "2500",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ B賞 七海建人",
+        "source": "登録済み/sheet1",
+        "score": 0.1,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "救出",
+          "着脱ぬいぐるみ"
+        ],
+        "missing": [
+          "一番くじ",
+          "七海建人"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ C賞 ピピーポピポピ",
+      "price": "1800",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ C賞 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.111,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "ピピーポピポピ"
+        ],
+        "missing": [
+          "一番くじ",
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ C賞 目薬",
+      "price": "1800",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ C賞 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.154,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "目薬"
+        ],
+        "missing": [
+          "一番くじ",
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ B賞 フェイスクッション 垂れ耳",
+      "price": "2800",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ B賞 七海建人",
+        "source": "登録済み/sheet1",
+        "score": 0.087,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "フェイスクッション",
+          "垂れ耳"
+        ],
+        "missing": [
+          "一番くじ",
+          "七海建人"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ C賞 ぬいぐるみポシェット 罠",
+      "price": "1800",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ C賞 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.095,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "ぬいぐるみポシェット"
+        ],
+        "missing": [
+          "一番くじ",
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ C賞 ぬいぐるみポシェット 蔦",
+      "price": "1800",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ C賞 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.095,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "ぬいぐるみポシェット"
+        ],
+        "missing": [
+          "一番くじ",
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 マスコット どんぐり DJ",
+      "price": "2000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.227,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "D賞",
+          "どんぐり",
+          "DJ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 マスコット ハサミ",
+      "price": "3200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.263,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "D賞",
+          "ハサミ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 マスコット カヌレ",
+      "price": "1800",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.263,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "D賞",
+          "カヌレ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 マスコット ピザまん",
+      "price": "2600",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.25,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "D賞",
+          "ピザまん"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 おともだちマスコット ハチワレ",
+      "price": "2500",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "爆豪勝己 × ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.16,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "D賞",
+          "おともだちマスコット"
+        ],
+        "missing": [
+          "爆豪勝己"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 おともだちマスコット うさぎ",
+      "price": "3000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "轟焦凍 × うさぎ",
+        "source": "登録済み/sheet1",
+        "score": 0.125,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "D賞",
+          "おともだちマスコット"
+        ],
+        "missing": [
+          "轟焦凍"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 おともだちマスコット モモンガ",
+      "price": "2000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "がま口ポーチ モモンガ",
+        "source": "登録済み/sheet1",
+        "score": 0.16,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "D賞",
+          "おともだちマスコット"
+        ],
+        "missing": [
+          "がま口ポーチ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 おともだちマスコット くりまんじゅう",
+      "price": "2000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ くりまんじゅう",
+        "source": "登録済み/sheet1",
+        "score": 0.25,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "D賞",
+          "おともだちマスコット"
+        ],
+        "missing": [
+          "big",
+          "ぬいぐるみ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 おともだちマスコット シーサー",
+      "price": "2000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 D賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.08,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "おともだちマスコット",
+          "シーサー"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 おともだちマスコット ラッコ",
+      "price": "3500",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "討伐マスコット ② ラッコ",
+        "source": "登録済み/sheet1",
+        "score": 0.125,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "D賞",
+          "おともだちマスコット"
+        ],
+        "missing": [
+          "討伐マスコット",
+          "2"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ D賞 おともだちマスコット 古本屋",
+      "price": "2200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 D賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.083,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "おともだちマスコット",
+          "古本屋"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ E賞 ぬいぐるみバッチ イヤッ",
+      "price": "900",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 E賞 夏油傑",
+        "source": "登録済み/sheet1",
+        "score": 0.091,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "ぬいぐるみバッチ",
+          "イヤッ"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "夏油傑"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ E賞 ぬいぐるみバッチ あーん…",
+      "price": "900",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 E賞 夏油傑",
+        "source": "登録済み/sheet1",
+        "score": 0.08,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "ぬいぐるみバッチ",
+          "あーん..."
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "夏油傑"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ E賞 ぬいぐるみバッチ フッ!!",
+      "price": "900",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 E賞 夏油傑",
+        "source": "登録済み/sheet1",
+        "score": 0.095,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "ぬいぐるみバッチ",
+          "フッ"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "夏油傑"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ E賞 ぬいぐるみバッチ 口だけは出してッ!!",
+      "price": "3500",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 E賞 夏油傑",
+        "source": "登録済み/sheet1",
+        "score": 0.074,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "ぬいぐるみバッチ",
+          "口だけは出してッ"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "夏油傑"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ E賞 ぬいぐるみバッチ わ~んツ",
+      "price": "1200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 E賞 夏油傑",
+        "source": "登録済み/sheet1",
+        "score": 0.095,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "ぬいぐるみバッチ",
+          "んツ"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "夏油傑"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ちいかわだらけくじ E賞 ぬいぐるみバッチ 入れ替わっちゃった",
+      "price": "2000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 E賞 夏油傑",
+        "source": "登録済み/sheet1",
+        "score": 0.071,
+        "unmatched": [
+          "ちいかわだらけくじ",
+          "ぬいぐるみバッチ",
+          "入れ替わっちゃった"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "夏油傑"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ A賞 超 BIG ぬいぐるみ 撮るよーッ !!!",
+      "price": "10000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.333,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "A賞",
+          "撮るよーッ"
+        ],
+        "missing": [
+          "ちいかわ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ A賞 超 BIG ぬいぐるみ ピース",
+      "price": "8500",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.364,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "A賞",
+          "ピース"
+        ],
+        "missing": [
+          "ちいかわ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ B賞 フェイスクッション 下剋上",
+      "price": "3000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ B賞 七海建人",
+        "source": "登録済み/sheet1",
+        "score": 0.087,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "フェイスクッション",
+          "下剋上"
+        ],
+        "missing": [
+          "一番くじ",
+          "七海建人"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ B賞 フェイスクッション …ってコト!?",
+      "price": "2000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ B賞 七海建人",
+        "source": "登録済み/sheet1",
+        "score": 0.074,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "フェイスクッション",
+          "...ってコト"
+        ],
+        "missing": [
+          "一番くじ",
+          "七海建人"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ C賞 ぬいぐるみポシェット ザザァァツ",
+      "price": "2000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ C賞 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.077,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "ぬいぐるみポシェット",
+          "ザザァァツ"
+        ],
+        "missing": [
+          "一番くじ",
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ C賞 ぬいぐるみポシェット 全滅しちゃう~",
+      "price": "1800",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ C賞 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.074,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "ぬいぐるみポシェット",
+          "全滅しちゃう"
+        ],
+        "missing": [
+          "一番くじ",
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ D賞 マスコット 汁はねガード",
+      "price": "1200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.227,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "D賞",
+          "汁はねガード"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ D賞 マスコット ピーマンの肉詰め",
+      "price": "2500",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.208,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "D賞",
+          "ピーマンの肉詰め"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ D賞 マスコット すぐにしたかったんだッ…「共有」ッ",
+      "price": "1200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.156,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "D賞",
+          "すぐにしたかったんだッ...",
+          "共有"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ D賞 マスコット まちがっ…ちゃったかも…",
+      "price": "1500",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.156,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "D賞",
+          "まちがっ...ちゃったかも..."
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ C賞 ぬいぐるみポシェット 罠",
+      "price": "1800",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ C賞 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.095,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "ぬいぐるみポシェット"
+        ],
+        "missing": [
+          "一番くじ",
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ C賞 ぬいぐるみポシェット 蔦",
+      "price": "1800",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ C賞 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.095,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "ぬいぐるみポシェット"
+        ],
+        "missing": [
+          "一番くじ",
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ D賞 マスコット どんぐり DJ",
+      "price": "2000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.227,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "D賞",
+          "どんぐり",
+          "DJ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ D賞 マスコット ハサミ",
+      "price": "3200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.263,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "D賞",
+          "ハサミ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ D賞 マスコット カヌレ",
+      "price": "1800",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.263,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "D賞",
+          "カヌレ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ D賞 マスコット ピザまん",
+      "price": "2600",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.25,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "D賞",
+          "ピザまん"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ E賞 ぬいぐるみバッジ ヤハ",
+      "price": "1200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "ウラヤハボズ BIG ぬいぐるみ",
+        "source": "登録済み/sheet1",
+        "score": 0.095,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "E賞",
+          "ぬいぐるみバッジ"
+        ],
+        "missing": [
+          "ウラヤハボズ",
+          "big"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ E賞 ぬいぐるみバッジ ぐー",
+      "price": "1200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 E賞 夏油傑",
+        "source": "登録済み/sheet1",
+        "score": 0.095,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "ぬいぐるみバッジ",
+          "ぐー"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "夏油傑"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ E賞 ぬいぐるみバッジ ハァ!?",
+      "price": "1200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 E賞 夏油傑",
+        "source": "登録済み/sheet1",
+        "score": 0.095,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "ぬいぐるみバッジ",
+          "ハァ"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "夏油傑"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ E賞 ぬいぐるみバッジ フーツ",
+      "price": "1200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 E賞 夏油傑",
+        "source": "登録済み/sheet1",
+        "score": 0.091,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "ぬいぐるみバッジ",
+          "フーツ"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "夏油傑"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ E賞 ぬいぐるみバッジ ほかッ",
+      "price": "1200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 E賞 夏油傑",
+        "source": "登録済み/sheet1",
+        "score": 0.091,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "ぬいぐるみバッジ",
+          "ほかッ"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "夏油傑"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ E賞 ぬいぐるみバッジ トンカチ",
+      "price": "1200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 E賞 夏油傑",
+        "source": "登録済み/sheet1",
+        "score": 0.087,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "ぬいぐるみバッジ",
+          "トンカチ"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "夏油傑"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "寝めろッ モモンガだらけくじ A賞 超 BIG 寄り添いぬいぐるみ",
+      "price": "12000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.111,
+        "unmatched": [
+          "寝めろッ",
+          "モモンガだらけくじ",
+          "A賞",
+          "寄り添いぬいぐるみ"
+        ],
+        "missing": [
+          "ちいかわ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "寝めろッ モモンガだらけくじ B賞 抱っこサイズぬいぐるみ",
+      "price": "7000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ B賞 七海建人",
+        "source": "登録済み/sheet1",
+        "score": 0.077,
+        "unmatched": [
+          "寝めろッ",
+          "モモンガだらけくじ",
+          "抱っこサイズぬいぐるみ"
+        ],
+        "missing": [
+          "一番くじ",
+          "七海建人"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "寝めろッ モモンガだらけくじ C賞 おかおクッション (ふつうのおかお)",
+      "price": "1500",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ C賞 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.067,
+        "unmatched": [
+          "寝めろッ",
+          "モモンガだらけくじ",
+          "おかおクッション",
+          "ふつうのおかお"
+        ],
+        "missing": [
+          "一番くじ",
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "寝めろッ モモンガだらけくじ C賞 おかおクッション (ツバーン!!)",
+      "price": "1500",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ C賞 宿儺",
+        "source": "登録済み/sheet1",
+        "score": 0.074,
+        "unmatched": [
+          "寝めろッ",
+          "モモンガだらけくじ",
+          "おかおクッション",
+          "ツバーン"
+        ],
+        "missing": [
+          "一番くじ",
+          "宿儺"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "寝めろッ モモンガだらけくじ D賞 おかおショルダーバッグ",
+      "price": "1500",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "一番くじ 懐玉・玉折 参 D賞 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.077,
+        "unmatched": [
+          "寝めろッ",
+          "モモンガだらけくじ",
+          "おかおショルダーバッグ"
+        ],
+        "missing": [
+          "一番くじ",
+          "懐玉",
+          "玉折",
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "寝めろッ モモンガだらけくじ E賞 マスコット (あくび)",
+      "price": "1500",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.217,
+        "unmatched": [
+          "寝めろッ",
+          "モモンガだらけくじ",
+          "E賞",
+          "あくび"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "寝めろッ モモンガだらけくじ E賞 マスコット (やったゾ!!)",
+      "price": "1200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.208,
+        "unmatched": [
+          "寝めろッ",
+          "モモンガだらけくじ",
+          "E賞",
+          "やったゾ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "寝めろッ モモンガだらけくじ E賞 マスコット (キラキラ)",
+      "price": "1200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.208,
+        "unmatched": [
+          "寝めろッ",
+          "モモンガだらけくじ",
+          "E賞",
+          "キラキラ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "寝めろッ モモンガだらけくじ E賞 マスコット (さくら)",
+      "price": "1200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.217,
+        "unmatched": [
+          "寝めろッ",
+          "モモンガだらけくじ",
+          "E賞",
+          "さくら"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "寝めろッ モモンガだらけくじ E賞 マスコット (もぐもぐ)",
+      "price": "1200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.208,
+        "unmatched": [
+          "寝めろッ",
+          "モモンガだらけくじ",
+          "E賞",
+          "もぐもぐ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "寝めろッ モモンガだらけくじ E賞 マスコット (オロ...)",
+      "price": "1200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.2,
+        "unmatched": [
+          "寝めろッ",
+          "モモンガだらけくじ",
+          "E賞",
+          "オロ..."
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "寝めろッ モモンガだらけくじ E賞 マスコット (サイッコーに決まってるッ)",
+      "price": "1200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.156,
+        "unmatched": [
+          "寝めろッ",
+          "モモンガだらけくじ",
+          "E賞",
+          "サイッコーに決まってるッ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "たぬきだもんくじ A賞 ドデカたぬき ちいかわ",
+      "price": "6500",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "緑谷出久 × ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.2,
+        "unmatched": [
+          "たぬきだもんくじ",
+          "A賞",
+          "ドデカたぬき"
+        ],
+        "missing": [
+          "緑谷出久"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "たぬきだもんくじ A賞 ドデカたぬき ハチワレ",
+      "price": "6000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "爆豪勝己 × ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.2,
+        "unmatched": [
+          "たぬきだもんくじ",
+          "A賞",
+          "ドデカたぬき"
+        ],
+        "missing": [
+          "爆豪勝己"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "たぬきだもんくじ A賞 ドデカたぬき うさぎ",
+      "price": "13000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "轟焦凍 × うさぎ",
+        "source": "登録済み/sheet1",
+        "score": 0.158,
+        "unmatched": [
+          "たぬきだもんくじ",
+          "A賞",
+          "ドデカたぬき"
+        ],
+        "missing": [
+          "轟焦凍"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "たぬきだもんくじ B賞 たぬきぬいぐるみS ちいかわ",
+      "price": "2000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.174,
+        "unmatched": [
+          "たぬきだもんくじ",
+          "B賞",
+          "たぬきぬいぐるみS"
+        ],
+        "missing": [
+          "big"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ C 賞 ぬいぐるみポシェット 全滅しちゃう〜",
+      "price": "1800",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ E 賞 ぬいぐるみバッジ いつもの姿",
+      "price": "900",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ E 賞 ぬいぐるみバッジ 生え変わり",
+      "price": "900",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ E 賞 ぬいぐるみバッジ スポーツ刈り",
+      "price": "1000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ E 賞 ぬいぐるみバッジ つん",
+      "price": "900",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ E 賞 ぬいぐるみバッジ フー",
+      "price": "1200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "勝利の女神:NIKKE フィグライフ! レッドフード",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 0.105,
+        "unmatched": [
+          "ハチワレだらけくじ",
+          "ぬいぐるみバッジ"
+        ],
+        "missing": [
+          "勝利の女神",
+          "nikke",
+          "フィグライフ",
+          "レッドフード"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ハチワレだらけくじ E 賞 ぬいぐるみバッジ 神様？",
+      "price": "900",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "うさぎだらけくじ A 賞 超 BIG ぬいぐるみ 腕組み",
+      "price": "14000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.421,
+        "unmatched": [
+          "うさぎだらけくじ",
+          "腕組み"
+        ],
+        "missing": [
+          "ちいかわ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "うさぎだらけくじ A 賞 超 BIG ぬいぐるみ ジャンプ",
+      "price": "10000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.4,
+        "unmatched": [
+          "うさぎだらけくじ",
+          "ジャンプ"
+        ],
+        "missing": [
+          "ちいかわ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "うさぎだらけくじ B 賞 フェイスクッション ウラララ",
+      "price": "2500",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "褒めろッ モモンガだらけくじ E 賞 マスコット（サイッコーに決まってるッ）",
+      "price": "1200",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.167,
+        "unmatched": [
+          "褒めろッ",
+          "モモンガだらけくじ",
+          "サイッコーに決まってるッ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "たぬきだもんくじ A 賞 ドデカタぬき ちいかわ",
+      "price": "6500",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "緑谷出久 × ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.222,
+        "unmatched": [
+          "たぬきだもんくじ",
+          "ドデカタぬき"
+        ],
+        "missing": [
+          "緑谷出久"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "たぬきだもんくじ A 賞 ドデカタぬき ハチワレ",
+      "price": "6000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "爆豪勝己 × ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.222,
+        "unmatched": [
+          "たぬきだもんくじ",
+          "ドデカタぬき"
+        ],
+        "missing": [
+          "爆豪勝己"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "たぬきだもんくじ A 賞 ドデカタぬき うさぎ",
+      "price": "13000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "轟焦凍 × うさぎ",
+        "source": "登録済み/sheet1",
+        "score": 0.176,
+        "unmatched": [
+          "たぬきだもんくじ",
+          "ドデカタぬき"
+        ],
+        "missing": [
+          "轟焦凍"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "たぬきだもんくじ B 賞 たぬきぬいぐるみ S ハチワレ",
+      "price": "2000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "爆豪勝己 × ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.2,
+        "unmatched": [
+          "たぬきだもんくじ",
+          "たぬきぬいぐるみ"
+        ],
+        "missing": [
+          "爆豪勝己"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "たぬきだもんくじ B 賞 たぬきぬいぐるみ S うさぎ",
+      "price": "3000",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "轟焦凍 × うさぎ",
+        "source": "登録済み/sheet1",
+        "score": 0.158,
+        "unmatched": [
+          "たぬきだもんくじ",
+          "たぬきぬいぐるみ"
+        ],
+        "missing": [
+          "轟焦凍"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "たぬきだもんくじ C 賞 マスコット ちいかわ",
+      "price": "1600",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "討伐マスコット ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.529,
+        "unmatched": [
+          "たぬきだもんくじ"
+        ],
+        "missing": [
+          "討伐マスコット"
+        ],
+        "suggestion": "",
+        "reason": "「たぬきだもんくじ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "たぬきだもんくじ C 賞 マスコット ハチワレ",
+      "price": "1600",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "討伐マスコット ハチワレ",
+        "source": "登録済み/sheet1",
+        "score": 0.529,
+        "unmatched": [
+          "たぬきだもんくじ"
+        ],
+        "missing": [
+          "討伐マスコット"
+        ],
+        "suggestion": "",
+        "reason": "「たぬきだもんくじ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "たぬきだもんくじ C 賞 マスコット うさぎ",
+      "price": "3500",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.312,
+        "unmatched": [
+          "たぬきだもんくじ",
+          "うさぎ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "たぬきだもんくじ C 賞 マスコット モモンガ",
+      "price": "1600",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.294,
+        "unmatched": [
+          "たぬきだもんくじ",
+          "モモンガ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "たぬきだもんくじ C 賞 マスコット くりまんじゅう",
+      "price": "2800",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.25,
+        "unmatched": [
+          "たぬきだもんくじ",
+          "くりまんじゅう"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "たぬきだもんくじ C 賞 マスコット シーサー",
+      "price": "1600",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.294,
+        "unmatched": [
+          "たぬきだもんくじ",
+          "シーサー"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "たぬきだもんくじ C 賞 マスコット ラッコ",
+      "price": "1800",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.312,
+        "unmatched": [
+          "たぬきだもんくじ",
+          "ラッコ"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "たぬきだもんくじ C 賞 マスコット 古本屋",
+      "price": "1600",
+      "update_date": "2026/12/23",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "パレード ぬいぐるみ / マスコット",
+        "source": "登録済み/sheet1",
+        "score": 0.312,
+        "unmatched": [
+          "たぬきだもんくじ",
+          "古本屋"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    }
+  ],
+  "auto_checked_at": "2026/12/25 02:01"
+}
