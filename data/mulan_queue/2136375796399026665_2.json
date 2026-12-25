@@ -1,0 +1,1722 @@
+{
+  "tweet_id": "2136375796399026665_2",
+  "original_tweet_id": "2136375796399026665",
+  "store": "ムラ中",
+  "text": "📢12/25更新📢\n作品別プライズフィギュア買取速報です✨️\n有効期限は2027年1月10日迄💨\n\n※査定日に応じて店頭優先になります\n※予告なく終了している場合がございます\n\n皆様のお持込みをお待ちしております🙇\n\n#ムラ中買取 https://t.co/vkyTR2sPFZ",
+  "image_file": "2136375796399026665_2.jpg",
+  "tweet_url": "https://x.com/mulanakiba_chuo/status/2136375796399026665",
+  "posted_at": "2026/12/25 17:17",
+  "ocr_at": "2026/12/25 19:03",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "ブルーアーカイブ モニタートップフィギュア アロナ",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "2822572",
+      "_check": {
+        "status": "verified",
+        "ref": "ブルーアーカイブ モニタートップフィギュア アロナ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2822572 で登録済みの「ブルーアーカイブ モニタートップフィギュア アロナ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ブルーアーカイブ モニタートップフィギュア プラナ",
+      "price": "1300",
+      "update_date": "2027/01/10",
+      "model_number": "2822573",
+      "_check": {
+        "status": "verified",
+        "ref": "ブルーアーカイブ モニタートップフィギュア プラナ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2822573 で登録済みの「ブルーアーカイブ モニタートップフィギュア プラナ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ブルーアーカイブ おすわり アロナ",
+      "price": "700",
+      "update_date": "2027/01/10",
+      "model_number": "2739261",
+      "_check": {
+        "status": "verified",
+        "ref": "ブルーアーカイブ おすわり アロナ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "おすわり"
+        ],
+        "missing": [
+          "モニタートップフィギュア"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2739261 で登録済みの「ブルーアーカイブ おすわり アロナ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ブルーアーカイブ おすわり プラナ",
+      "price": "700",
+      "update_date": "2027/01/10",
+      "model_number": "2739262",
+      "_check": {
+        "status": "verified",
+        "ref": "ブルーアーカイブ おすわり プラナ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "おすわり"
+        ],
+        "missing": [
+          "モニタートップフィギュア"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2739262 で登録済みの「ブルーアーカイブ おすわり プラナ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ブルーアーカイブ おすわり ヒナ",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "2822574",
+      "_check": {
+        "status": "suspect",
+        "ref": "ブルーアーカイブ モニタートップフィギュア アロナ",
+        "source": "登録済み/sheet1",
+        "score": 0.571,
+        "unmatched": [
+          "おすわり",
+          "ヒナ"
+        ],
+        "missing": [
+          "モニタートップフィギュア",
+          "アロナ"
+        ],
+        "suggestion": "",
+        "reason": "「おすわり」「ヒナ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ブルーアーカイブ おすわり イオリ",
+      "price": "700",
+      "update_date": "2027/01/10",
+      "model_number": "2822577",
+      "_check": {
+        "status": "suspect",
+        "ref": "ブルーアーカイブ モニタートップフィギュア アロナ",
+        "source": "登録済み/sheet1",
+        "score": 0.533,
+        "unmatched": [
+          "おすわり",
+          "イオリ"
+        ],
+        "missing": [
+          "モニタートップフィギュア",
+          "アロナ"
+        ],
+        "suggestion": "",
+        "reason": "「おすわり」「イオリ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "ブルーアーカイブ XStellar ミカ（水着）",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "1124681",
+      "_check": {
+        "status": "unknown",
+        "ref": "Xstellar 乙骨憂太",
+        "source": "登録済み/sheet1",
+        "score": 0.4,
+        "unmatched": [
+          "ブルーアーカイブ",
+          "ミカ",
+          "水着"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "遊☆戯☆王 ケーブルホルダー エクゾディア",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "遊☆戯☆王 デュエルモンスターズ Core Creature Impact ラーの翼神竜 フィギュア",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.263,
+        "unmatched": [
+          "ケーブルホルダー",
+          "エクゾディア"
+        ],
+        "missing": [
+          "デュエルモンスターズ",
+          "core",
+          "creature",
+          "impact",
+          "ラーの翼神竜",
+          "フィギュア"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "遊☆戯☆王 ケーブルホルダー エクゾディア（再販）",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "遊☆戯☆王 デュエルモンスターズ Core Creature Impact ラーの翼神竜 フィギュア",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.263,
+        "unmatched": [
+          "ケーブルホルダー",
+          "エクゾディア"
+        ],
+        "missing": [
+          "デュエルモンスターズ",
+          "core",
+          "creature",
+          "impact",
+          "ラーの翼神竜",
+          "フィギュア"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Re:ゼロから始める異世界生活 王選候補者と騎士 エミリア",
+      "price": "1500",
+      "update_date": "2027/01/10",
+      "model_number": "22097",
+      "_check": {
+        "status": "unknown",
+        "ref": "王選候補者と騎士 エミリア",
+        "source": "登録済み/sheet1",
+        "score": 0.462,
+        "unmatched": [
+          "Re",
+          "ゼロから始める異世界生活"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Re:ゼロから始める異世界生活 王選候補者と騎士 スバル",
+      "price": "1500",
+      "update_date": "2027/01/10",
+      "model_number": "22097",
+      "_check": {
+        "status": "unknown",
+        "ref": "王選候補者と騎士 スバル",
+        "source": "登録済み/sheet1",
+        "score": 0.44,
+        "unmatched": [
+          "Re",
+          "ゼロから始める異世界生活"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Re:ゼロから始める異世界生活 王選候補者と騎士 アル",
+      "price": "2400",
+      "update_date": "2027/01/10",
+      "model_number": "22026",
+      "_check": {
+        "status": "unknown",
+        "ref": "王選候補者と騎士 スバル",
+        "source": "登録済み/sheet1",
+        "score": 0.333,
+        "unmatched": [
+          "Re",
+          "ゼロから始める異世界生活",
+          "アル"
+        ],
+        "missing": [
+          "スバル"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Re:ゼロから始める異世界生活 GLITTER&GLAMOURS レム maid ver.",
+      "price": "1200",
+      "update_date": "2027/01/10",
+      "model_number": "2751956",
+      "_check": {
+        "status": "unknown",
+        "ref": "GLITTER & GLAMOURS 喜多川海夢 文化祭 ver.",
+        "source": "登録済み/sheet1",
+        "score": 0.487,
+        "unmatched": [
+          "Re",
+          "ゼロから始める異世界生活",
+          "レム",
+          "maid"
+        ],
+        "missing": [
+          "喜多川海夢",
+          "文化祭"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Re:ゼロから始める異世界生活 Relax time レム Sweet Angel ver.",
+      "price": "2500",
+      "update_date": "2027/01/10",
+      "model_number": "2798284",
+      "_check": {
+        "status": "unknown",
+        "ref": "Relax time 綱手",
+        "source": "登録済み/sheet1",
+        "score": 0.282,
+        "unmatched": [
+          "ゼロから始める異世界生活",
+          "レム",
+          "Sweet",
+          "Angel",
+          "ver."
+        ],
+        "missing": [
+          "綱手"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ブルーアーカイブ XStellar ナギサ（水着）",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "1124907",
+      "_check": {
+        "status": "unknown",
+        "ref": "Xstellar 乙骨憂太",
+        "source": "登録済み/sheet1",
+        "score": 0.381,
+        "unmatched": [
+          "ブルーアーカイブ",
+          "ナギサ",
+          "水着"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ブルーアーカイブ XStellar セイア（水着）",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "1124683",
+      "_check": {
+        "status": "unknown",
+        "ref": "Xstellar 乙骨憂太",
+        "source": "登録済み/sheet1",
+        "score": 0.381,
+        "unmatched": [
+          "ブルーアーカイブ",
+          "セイア",
+          "水着"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ブルーアーカイブ Yumemirize カヨコ",
+      "price": "700",
+      "update_date": "2027/01/10",
+      "model_number": "1123583",
+      "_check": {
+        "status": "verified",
+        "ref": "ブルーアーカイブ Yumemirize カヨコ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "ブルーアーカイブ",
+          "カヨコ"
+        ],
+        "missing": [
+          "狗巻棘"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 1123583 で登録済みの「ブルーアーカイブ Yumemirize カヨコ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ブルーアーカイブ Yumemirize ムツキ",
+      "price": "600",
+      "update_date": "2027/01/10",
+      "model_number": "1123038",
+      "_check": {
+        "status": "verified",
+        "ref": "ブルーアーカイブ Yumemirize ムツキ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "ブルーアーカイブ",
+          "ムツキ"
+        ],
+        "missing": [
+          "狗巻棘"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 1123038 で登録済みの「ブルーアーカイブ Yumemirize ムツキ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ぼっち・ざ・ろっく！ 鎮座獣 承認欲求モンスター",
+      "price": "1400",
+      "update_date": "2027/01/10",
+      "model_number": "2771444",
+      "_check": {
+        "status": "unknown",
+        "ref": "ぼっち・ざ・ろっく！ 全力造形 廣井きくり",
+        "source": "登録済み/sheet1",
+        "score": 0.333,
+        "unmatched": [
+          "鎮座獣",
+          "承認欲求モンスター"
+        ],
+        "missing": [
+          "全力造形",
+          "廣井きくり"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ぼっち・ざ・ろっく！ ちょこのせ 廣井きくり",
+      "price": "3400",
+      "update_date": "2027/01/10",
+      "model_number": "1114889",
+      "_check": {
+        "status": "verified",
+        "ref": "ぼっち・ざ・ろっく！ ちょこのせ 廣井きくり",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1114889 で登録済みの「ぼっち・ざ・ろっく！ ちょこのせ 廣井きくり」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ぼっち・ざ・ろっく！ 承認欲求モンスター ひとり BIG ぬいぐるみ",
+      "price": "1500",
+      "update_date": "2027/01/10",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "超 BIG ぬいぐるみ ちいかわ",
+        "source": "登録済み/sheet1",
+        "score": 0.308,
+        "unmatched": [
+          "ぼっち",
+          "ろっく",
+          "承認欲求モンスター",
+          "ひとり"
+        ],
+        "missing": [
+          "ちいかわ"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "魔法少女まどか☆マギカ / マギアレコード BANPRESTO EVOLVE アルティメットまどか",
+      "price": "2400",
+      "update_date": "2027/01/10",
+      "model_number": "2725387",
+      "_check": {
+        "status": "unknown",
+        "ref": "コードギアス 反逆のルルーシュ BANPRESTO EVOLVE C.C.フィギュア",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.349,
+        "unmatched": [
+          "魔法少女まどか☆マギカ",
+          "マギアレコード",
+          "アルティメットまどか"
+        ],
+        "missing": [
+          "コードギアス",
+          "反逆のルルーシュ",
+          "c.c.フィギュア"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "魔法少女まどか☆マギカ / マギアレコード 鹿目まどか 〈ワルプルギスの廻天〉",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "2774392",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "魔法少女まどか☆マギカ / マギアレコード 暁美ほむら 〈ワルプルギスの廻天〉",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "2774393",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "魔法少女まどか☆マギカ / マギアレコード 鹿目まどか 叛逆の物語",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "2725382",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "魔法少女まどか☆マギカ / マギアレコード 暁美ほむら 叛逆の物語",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "2725383",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "魔法少女まどか☆マギカ / マギアレコード SPM 鹿目まどか",
+      "price": "1100",
+      "update_date": "2027/01/10",
+      "model_number": "1053152",
+      "_check": {
+        "status": "unknown",
+        "ref": "SPM 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.115,
+        "unmatched": [
+          "魔法少女まどか☆マギカ",
+          "マギアレコード",
+          "鹿目まどか"
+        ],
+        "missing": [
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "魔法少女まどか☆マギカ / マギアレコード SPM 鹿目まどか (再販)",
+      "price": "1100",
+      "update_date": "2027/01/10",
+      "model_number": "1121664",
+      "_check": {
+        "status": "unknown",
+        "ref": "SPM 五条悟",
+        "source": "登録済み/sheet1",
+        "score": 0.115,
+        "unmatched": [
+          "魔法少女まどか☆マギカ",
+          "マギアレコード",
+          "鹿目まどか"
+        ],
+        "missing": [
+          "五条悟"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "無職転生 ハイプレミアム エリス",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "1123948",
+      "_check": {
+        "status": "verified",
+        "ref": "無職転生 ハイプレミアム エリス",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "無職転生",
+          "エリス"
+        ],
+        "missing": [
+          "レゼ"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 1123948 で登録済みの「無職転生 ハイプレミアム エリス」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "無職転生 Yumemirize ロキシー",
+      "price": "1200",
+      "update_date": "2027/01/10",
+      "model_number": "1123950",
+      "_check": {
+        "status": "suspect",
+        "ref": "Yumemirize / ロキシー",
+        "source": "登録済み/sheet1",
+        "score": 0.778,
+        "unmatched": [
+          "無職転生"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「無職転生」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "無職転生 Yumemirize シルフィエット",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "1123952",
+      "_check": {
+        "status": "unknown",
+        "ref": "Yumemirize 狗巻棘",
+        "source": "登録済み/sheet1",
+        "score": 0.476,
+        "unmatched": [
+          "無職転生",
+          "シルフィエット"
+        ],
+        "missing": [
+          "狗巻棘"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "無職転生 Vivit ロキシー バニー Ver.",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "SS15701",
+      "_check": {
+        "status": "verified",
+        "ref": "無職転生 Vivit ロキシー バニー Ver.",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "無職転生",
+          "ロキシー",
+          "バニー"
+        ],
+        "missing": [
+          "五条悟",
+          "呪術高専"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN SS15701 で登録済みの「無職転生 Vivit ロキシー バニー Ver.」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "無職転生 Vivit ロキシー バニー偏光カラー Ver.",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "SS16691",
+      "_check": {
+        "status": "verified",
+        "ref": "無職転生 Vivit ロキシー バニー偏光カラー Ver.",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "無職転生",
+          "ロキシー",
+          "バニー偏光カラー"
+        ],
+        "missing": [
+          "五条悟",
+          "呪術高専"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN SS16691 で登録済みの「無職転生 Vivit ロキシー バニー偏光カラー Ver.」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "無職転生 Vivit ロキシー 競泳水着",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "SS16564",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vivit 五条悟 呪術高専 Ver.",
+        "source": "登録済み/sheet1",
+        "score": 0.294,
+        "unmatched": [
+          "無職転生",
+          "ロキシー",
+          "競泳水着"
+        ],
+        "missing": [
+          "五条悟",
+          "呪術高専",
+          "ver."
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "無職転生 Vivit エリス 競泳水着",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "SS16565",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vivit 五条悟 呪術高専 Ver.",
+        "source": "登録済み/sheet1",
+        "score": 0.312,
+        "unmatched": [
+          "無職転生",
+          "エリス",
+          "競泳水着"
+        ],
+        "missing": [
+          "五条悟",
+          "呪術高専",
+          "ver."
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "Re: ゼロから始める異世界生活 XStellar レム もふもふパック",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "1124473",
+      "_check": {
+        "status": "unknown",
+        "ref": "Xstellar 乙骨憂太",
+        "source": "登録済み/sheet1",
+        "score": 0.258,
+        "unmatched": [
+          "Re",
+          "ゼロから始める異世界生活",
+          "レム",
+          "もふもふパック"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ワンパンマン Grandista サイタマ",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "2768892",
+      "_check": {
+        "status": "verified",
+        "ref": "ワンパンマン Grandista サイタマ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2768892 で登録済みの「ワンパンマン Grandista サイタマ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ワンパンマン Grandista サイタマ METALLIC ver.",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "2823772",
+      "_check": {
+        "status": "verified",
+        "ref": "ワンパンマン Grandista サイタマ METALLIC ver.",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2823772 で登録済みの「ワンパンマン Grandista サイタマ METALLIC ver.」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ワンパンマン One Punch Life サイタマ 買い物",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "2768914",
+      "_check": {
+        "status": "verified",
+        "ref": "ワンパンマン One Punch Life サイタマ 買い物",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2768914 で登録済みの「ワンパンマン One Punch Life サイタマ 買い物」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ワンパンマン ジオラマフィギュア サイタマ",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "2768893",
+      "_check": {
+        "status": "verified",
+        "ref": "ワンパンマン ジオラマフィギュア サイタマ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2768893 で登録済みの「ワンパンマン ジオラマフィギュア サイタマ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "その他 (作品名 50 音順) ぬーどるストッパー スルト",
+      "price": "2200",
+      "update_date": "2027/01/10",
+      "model_number": "20400",
+      "_check": {
+        "status": "suspect",
+        "ref": "ぬーどるストッパー スルト",
+        "source": "登録済み/sheet1",
+        "score": 0.632,
+        "unmatched": [
+          "作品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "(作品名 50 音順) ぬーどるストッパー スルト",
+        "reason": "「作品名」「50」「音順」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "その他 (作品名 50 音順) Trio-Try-iT 犬夜叉 vol.2",
+      "price": "1200",
+      "update_date": "2027/01/10",
+      "model_number": "21413",
+      "_check": {
+        "status": "suspect",
+        "ref": "Trio-Try-iT 犬夜叉 vol.2",
+        "source": "登録済み/sheet1",
+        "score": 0.708,
+        "unmatched": [
+          "作品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "(作品名 50 音順) Trio-Try-iT 犬夜叉 vol.2",
+        "reason": "「作品名」「50」「音順」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "その他 (作品名 50 音順) ぬーどるストッパー 犬夜叉 vol.2",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "22843",
+      "_check": {
+        "status": "unknown",
+        "ref": "ぬーどるストッパー L",
+        "source": "登録済み/sheet1",
+        "score": 0.375,
+        "unmatched": [
+          "作品名",
+          "50",
+          "音順",
+          "犬夜叉",
+          "vol.2"
+        ],
+        "missing": [],
+        "suggestion": "(作品名 50 音順) ぬーどるストッパー 犬夜叉 vol.2",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "その他 (作品名 50 音順) BANPRESTO EVOLVE オグリキャップ",
+      "price": "1500",
+      "update_date": "2027/01/10",
+      "model_number": "2761641",
+      "_check": {
+        "status": "suspect",
+        "ref": "コードギアス 反逆のルルーシュ BANPRESTO EVOLVE C.C.フィギュア",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.517,
+        "unmatched": [
+          "作品名",
+          "50",
+          "音順",
+          "オグリキャップ"
+        ],
+        "missing": [
+          "コードギアス",
+          "反逆のルルーシュ",
+          "c.c.フィギュア"
+        ],
+        "suggestion": "(作品名 50 音順) BANPRESTO EVOLVE オグリキャップ",
+        "reason": "「作品名」「50」「音順」「オグリキャップ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "その他 (作品名 50 音順) 椎名真昼 ワンピース ver.",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "2765968",
+      "_check": {
+        "status": "unknown",
+        "ref": "AMP+ 桜ミク 桜提灯 ver.",
+        "source": "登録済み/sheet1",
+        "score": 0.2,
+        "unmatched": [
+          "作品名",
+          "50",
+          "音順",
+          "椎名真昼",
+          "ワンピース"
+        ],
+        "missing": [
+          "amp",
+          "桜ミク",
+          "桜提灯"
+        ],
+        "suggestion": "(作品名 50 音順) 椎名真昼 ワンピース ver.",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "その他 (作品名 50 音順) 椎名真昼 (バンプレスト)",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "2758475",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "その他 (作品名 50 音順) Trio-Try-iT Figure 水篠旬",
+      "price": "1400",
+      "update_date": "2027/01/10",
+      "model_number": "17754",
+      "_check": {
+        "status": "suspect",
+        "ref": "アニメ「鬼滅の刃」 Trio-Try-iT Figure -冨岡義勇-",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 0.6,
+        "unmatched": [
+          "作品名",
+          "50",
+          "音順",
+          "水篠旬"
+        ],
+        "missing": [
+          "アニメ",
+          "鬼滅の刃",
+          "冨岡義勇"
+        ],
+        "suggestion": "(作品名 50 音順) Trio-Try-iT Figure 水篠旬",
+        "reason": "「作品名」「50」「音順」「水篠旬」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "その他 (作品名 50 音順) Trio-Try-iT Figure 水篠旬 (再販)",
+      "price": "1400",
+      "update_date": "2027/01/10",
+      "model_number": "20009",
+      "_check": {
+        "status": "suspect",
+        "ref": "アニメ「鬼滅の刃」 Trio-Try-iT Figure -冨岡義勇-",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 0.6,
+        "unmatched": [
+          "作品名",
+          "50",
+          "音順",
+          "水篠旬"
+        ],
+        "missing": [
+          "アニメ",
+          "鬼滅の刃",
+          "冨岡義勇"
+        ],
+        "suggestion": "(作品名 50 音順) Trio-Try-iT Figure 水篠旬 (再販)",
+        "reason": "「作品名」「50」「音順」「水篠旬」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "その他 (作品名 50 音順) ESPRESTO Excite Motions vol.1 水篠旬",
+      "price": "2000",
+      "update_date": "2027/01/10",
+      "model_number": "2702436",
+      "_check": {
+        "status": "suspect",
+        "ref": "ESPRESTO Excite Motions vol.1 水篠旬",
+        "source": "登録済み/sheet1",
+        "score": 0.806,
+        "unmatched": [
+          "作品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "(作品名 50 音順) ESPRESTO Excite Motions vol.1 水篠旬",
+        "reason": "「作品名」「50」「音順」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "その他 (作品名 50 音順) 木之本桜 クリアカード編",
+      "price": "1200",
+      "update_date": "2027/01/10",
+      "model_number": "2798227",
+      "_check": {
+        "status": "unknown",
+        "ref": "",
+        "source": "",
+        "score": 0.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "その他 (作品名 50 音順) GLITTER&GLAMOURS 原村和",
+      "price": "1100",
+      "update_date": "2027/01/10",
+      "model_number": "2837328",
+      "_check": {
+        "status": "suspect",
+        "ref": "GLITTER&GLAMOURS マキマ",
+        "source": "登録済み/sheet1",
+        "score": 0.6,
+        "unmatched": [
+          "作品名",
+          "50",
+          "音順",
+          "原村和"
+        ],
+        "missing": [
+          "マキマ"
+        ],
+        "suggestion": "(作品名 50 音順) GLITTER&GLAMOURS 原村和",
+        "reason": "「作品名」「50」「音順」「原村和」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "その他 (作品名 50 音順) ぬーどるストッパー 牧瀬紅莉栖",
+      "price": "1800",
+      "update_date": "2027/01/10",
+      "model_number": "21610",
+      "_check": {
+        "status": "suspect",
+        "ref": "ぬーどるストッパー 牧瀬紅莉栖",
+        "source": "登録済み/sheet1",
+        "score": 0.667,
+        "unmatched": [
+          "作品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "(作品名 50 音順) ぬーどるストッパー 牧瀬紅莉栖",
+        "reason": "「作品名」「50」「音順」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "その他 (作品名 50 音順) Aqua Float Girls 牧瀬紅莉栖",
+      "price": "1500",
+      "update_date": "2027/01/10",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "Aqua Float Girls",
+        "source": "登録済み/sheet1",
+        "score": 0.538,
+        "unmatched": [
+          "作品名",
+          "50",
+          "音順",
+          "牧瀬紅莉栖"
+        ],
+        "missing": [],
+        "suggestion": "(作品名 50 音順) Aqua Float Girls 牧瀬紅莉栖",
+        "reason": "「作品名」「50」「音順」「牧瀬紅莉栖」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "その他 (作品名 50 音順) AMP+ 桜島麻衣 バニー ver.",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "AMP+ 桜ミク 桜提灯 ver.",
+        "source": "登録済み/sheet1",
+        "score": 0.333,
+        "unmatched": [
+          "作品名",
+          "50",
+          "音順",
+          "桜島麻衣",
+          "バニー"
+        ],
+        "missing": [
+          "桜ミク",
+          "桜提灯"
+        ],
+        "suggestion": "(作品名 50 音順) AMP+ 桜島麻衣 バニー ver.",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "その他 (作品名 50 音順) ムチュート 鈴木",
+      "price": "1200",
+      "update_date": "2027/01/10",
+      "model_number": "21602",
+      "_check": {
+        "status": "unknown",
+        "ref": "初音ミク ムチュートフィギュア -チアガール-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.357,
+        "unmatched": [
+          "作品名",
+          "50",
+          "音順",
+          "鈴木"
+        ],
+        "missing": [
+          "初音ミク",
+          "ムチュートフィギュア",
+          "チアガール"
+        ],
+        "suggestion": "(作品名 50 音順) ムチュート 鈴木",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "その他 (作品名 50 音順) Grandista オカルン (変身)",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "2802512",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista S・F",
+        "source": "登録済み/sheet1",
+        "score": 0.409,
+        "unmatched": [
+          "作品名",
+          "50",
+          "音順",
+          "オカルン",
+          "変身"
+        ],
+        "missing": [],
+        "suggestion": "(作品名 50 音順) Grandista オカルン (変身)",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "その他 (作品名 50 音順) Grandista オカルン (変身) メタリックカラー",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "2846953",
+      "_check": {
+        "status": "unknown",
+        "ref": "Grandista S・F",
+        "source": "登録済み/sheet1",
+        "score": 0.3,
+        "unmatched": [
+          "作品名",
+          "50",
+          "音順",
+          "オカルン",
+          "変身",
+          "メタリックカラー"
+        ],
+        "missing": [],
+        "suggestion": "(作品名 50 音順) Grandista オカルン (変身) メタリックカラー",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "無職転生 One-Seventh Carat ロキシー バニー Ver.",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "SS16696",
+      "_check": {
+        "status": "verified",
+        "ref": "無職転生 One-Seventh Carat ロキシー バニー Ver.",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "無職転生",
+          "ロキシー",
+          "バニー",
+          "Ver."
+        ],
+        "missing": [
+          "薬屋のひとりごと",
+          "caratフィギュア",
+          "猫猫"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN SS16696 で登録済みの「無職転生 One-Seventh Carat ロキシー バニー Ver.」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "無職転生 One-Seventh Carat ロキシー バニー偏光カラー Ver.",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "SS17221",
+      "_check": {
+        "status": "unknown",
+        "ref": "薬屋のひとりごと One-Seventh Caratフィギュア 猫猫",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.429,
+        "unmatched": [
+          "無職転生",
+          "ロキシー",
+          "バニー偏光カラー",
+          "Ver."
+        ],
+        "missing": [
+          "薬屋のひとりごと",
+          "caratフィギュア",
+          "猫猫"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "無職転生 Desktop Cute ロキシー チャイナドレス ver.",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "無職転生III ~異世界行ったら本気だす~ Desktop Cute フィギュア ロキシー・ミグルディア ~チャイナドレスver.~",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "無職転生iii",
+          "異世界行ったら本気だす",
+          "フィギュア",
+          "ミグルディア"
+        ],
+        "suggestion": "",
+        "reason": "参照名「無職転生III ~異世界行ったら本気だす~ Desktop Cute フィギュア ロキシー・ミグルディア ~チャイナドレスver.~」と比べて商品名に足りない部分が多いので、別の商品の可能性があります"
+      }
+    },
+    {
+      "name": "無職転生 Desktop Cute エリス チャイナドレス",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Desktop Cute フェルン",
+        "source": "登録済み/sheet1",
+        "score": 0.44,
+        "unmatched": [
+          "無職転生",
+          "エリス",
+          "チャイナドレス"
+        ],
+        "missing": [
+          "フェルン"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "無職転生 Ravitier ロキシー 水着 ver.",
+      "price": "2500",
+      "update_date": "2027/01/10",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "B-Style 松本乱菊 水着 Ver.",
+        "source": "登録済み/sheet1",
+        "score": 0.273,
+        "unmatched": [
+          "無職転生",
+          "Ravitier",
+          "ロキシー"
+        ],
+        "missing": [
+          "style",
+          "松本乱菊"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "遊☆戯☆王 青眼の白龍 ( バンプレスト )",
+      "price": "1500",
+      "update_date": "2027/01/10",
+      "model_number": "2685645",
+      "_check": {
+        "status": "unknown",
+        "ref": "遊☆戯☆王 デュエルモンスターズ Core Creature Impact ラーの翼神竜 フィギュア",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.312,
+        "unmatched": [
+          "青眼の白龍",
+          "バンプレスト"
+        ],
+        "missing": [
+          "デュエルモンスターズ",
+          "core",
+          "creature",
+          "impact",
+          "ラーの翼神竜",
+          "フィギュア"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "遊☆戯☆王 真紅眼の黒竜 ( バンプレスト )",
+      "price": "1400",
+      "update_date": "2027/01/10",
+      "model_number": "2685646",
+      "_check": {
+        "status": "unknown",
+        "ref": "遊☆戯☆王 デュエルモンスターズ Core Creature Impact ラーの翼神竜 フィギュア",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.294,
+        "unmatched": [
+          "真紅眼の黒竜",
+          "バンプレスト"
+        ],
+        "missing": [
+          "デュエルモンスターズ",
+          "core",
+          "creature",
+          "impact",
+          "ラーの翼神竜",
+          "フィギュア"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "遊☆戯☆王 Monsters LEGION オシリスの天空竜",
+      "price": "1800",
+      "update_date": "2027/01/10",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "遊☆戯☆王 デュエルモンスターズ Core Creature Impact オシリスの天空竜 フィギュア",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.481,
+        "unmatched": [
+          "Monsters",
+          "LEGION"
+        ],
+        "missing": [
+          "デュエルモンスターズ",
+          "core",
+          "creature",
+          "impact",
+          "フィギュア"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "遊☆戯☆王 Monsters LEGION オベリスクの巨神兵",
+      "price": "1500",
+      "update_date": "2027/01/10",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "遊☆戯☆王 デュエルモンスターズ Core Creature Impact オベリスクの巨神兵 フィギュア",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.5,
+        "unmatched": [
+          "Monsters",
+          "LEGION"
+        ],
+        "missing": [
+          "デュエルモンスターズ",
+          "core",
+          "creature",
+          "impact",
+          "フィギュア"
+        ],
+        "suggestion": "",
+        "reason": "「Monsters」「LEGION」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "遊☆戯☆王 Monsters LEGION ラーの翼神竜",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "遊☆戯☆王 デュエルモンスターズ Core Creature Impact ラーの翼神竜 フィギュア",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.44,
+        "unmatched": [
+          "Monsters",
+          "LEGION"
+        ],
+        "missing": [
+          "デュエルモンスターズ",
+          "core",
+          "creature",
+          "impact",
+          "フィギュア"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "その他（作品名 50 音順） ぬーどるストッパー 夜神月",
+      "price": "1500",
+      "update_date": "2027/01/10",
+      "model_number": "20755",
+      "_check": {
+        "status": "unknown",
+        "ref": "ぬーどるストッパー L",
+        "source": "登録済み/sheet1",
+        "score": 0.409,
+        "unmatched": [
+          "その他",
+          "作品名",
+          "50",
+          "音順",
+          "夜神月"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "その他（作品名 50 音順） ぬーどるストッパー リューク",
+      "price": "1800",
+      "update_date": "2027/01/10",
+      "model_number": "20924",
+      "_check": {
+        "status": "unknown",
+        "ref": "ぬーどるストッパー L",
+        "source": "登録済み/sheet1",
+        "score": 0.391,
+        "unmatched": [
+          "その他",
+          "作品名",
+          "50",
+          "音順",
+          "リューク"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "その他（作品名 50 音順） Grandista 金木研 II",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "2775422",
+      "_check": {
+        "status": "suspect",
+        "ref": "Grandista 金木研II",
+        "source": "登録済み/sheet1",
+        "score": 0.583,
+        "unmatched": [
+          "その他",
+          "作品名",
+          "50",
+          "音順"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「その他」「作品名」「50」「音順」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "その他（作品名 50 音順） Yumemirize エルザ",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "1123846",
+      "_check": {
+        "status": "unknown",
+        "ref": "Yumemirize 狗巻棘",
+        "source": "登録済み/sheet1",
+        "score": 0.435,
+        "unmatched": [
+          "その他",
+          "作品名",
+          "50",
+          "音順",
+          "エルザ"
+        ],
+        "missing": [
+          "狗巻棘"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "その他（作品名 50 音順） Vivit レヴィ",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "SS16817",
+      "_check": {
+        "status": "unknown",
+        "ref": "Vivit 五条悟 呪術高専 Ver.",
+        "source": "登録済み/sheet1",
+        "score": 0.278,
+        "unmatched": [
+          "その他",
+          "作品名",
+          "50",
+          "音順",
+          "レヴィ"
+        ],
+        "missing": [
+          "五条悟",
+          "呪術高専",
+          "ver."
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "その他（作品名 50 音順） One-Seventh Carat レヴィ バニー Ver.",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "SS16818",
+      "_check": {
+        "status": "unknown",
+        "ref": "薬屋のひとりごと One-Seventh Caratフィギュア 猫猫",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.429,
+        "unmatched": [
+          "その他",
+          "作品名",
+          "50",
+          "音順",
+          "レヴィ",
+          "バニー",
+          "Ver."
+        ],
+        "missing": [
+          "薬屋のひとりごと",
+          "caratフィギュア",
+          "猫猫"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "その他（作品名 50 音順） Luminasta スパイダーマン (2026年)",
+      "price": "1200",
+      "update_date": "2027/01/10",
+      "model_number": "1124314",
+      "_check": {
+        "status": "unknown",
+        "ref": "Luminasta 脹相",
+        "source": "登録済み/sheet1",
+        "score": 0.3,
+        "unmatched": [
+          "その他",
+          "作品名",
+          "50",
+          "音順",
+          "スパイダーマン",
+          "2026"
+        ],
+        "missing": [
+          "脹相"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "その他（作品名 50 音順） Luminasta ヴェノム キング・イン・ブラック",
+      "price": "1300",
+      "update_date": "2027/01/10",
+      "model_number": "1119581",
+      "_check": {
+        "status": "unknown",
+        "ref": "Luminasta 脹相",
+        "source": "登録済み/sheet1",
+        "score": 0.281,
+        "unmatched": [
+          "その他",
+          "作品名",
+          "50",
+          "音順",
+          "ヴェノム",
+          "キング",
+          "イン",
+          "ブラック"
+        ],
+        "missing": [
+          "脹相"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "その他（作品名 50 音順） GLITTER&GLAMOURS 七草ナズナ",
+      "price": "1600",
+      "update_date": "2027/01/10",
+      "model_number": "2762257",
+      "_check": {
+        "status": "suspect",
+        "ref": "GLITTER&GLAMOURS マキマ",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "その他",
+          "作品名",
+          "50",
+          "音順",
+          "七草ナズナ"
+        ],
+        "missing": [
+          "マキマ"
+        ],
+        "suggestion": "",
+        "reason": "「その他」「作品名」「50」「音順」「七草ナズナ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "その他（作品名 50 音順） BiCute Bunnies ライザ",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "21596",
+      "_check": {
+        "status": "suspect",
+        "ref": "BiCute Bunnies / 貞子",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "その他",
+          "作品名",
+          "50",
+          "音順",
+          "ライザ"
+        ],
+        "missing": [
+          "貞子"
+        ],
+        "suggestion": "",
+        "reason": "「その他」「作品名」「50」「音順」「ライザ」が参照名に見当たりません"
+      }
+    }
+  ],
+  "auto_checked_at": "2026/12/25 19:04"
+}

@@ -1,0 +1,1297 @@
+{
+  "tweet_id": "2136375796399026665_1",
+  "original_tweet_id": "2136375796399026665",
+  "store": "ムラ中",
+  "text": "📢12/25更新📢\n作品別プライズフィギュア買取速報です✨️\n有効期限は2027年1月10日迄💨\n\n※査定日に応じて店頭優先になります\n※予告なく終了している場合がございます\n\n皆様のお持込みをお待ちしております🙇\n\n#ムラ中買取 https://t.co/vkyTR2sPFZ",
+  "image_file": "2136375796399026665_1.jpg",
+  "tweet_url": "https://x.com/mulanakiba_chuo/status/2136375796399026665",
+  "posted_at": "2026/12/25 17:17",
+  "ocr_at": "2026/12/25 18:53",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "オーバーロード T-most アルベド 純白の悪魔 ver.",
+      "price": "1800",
+      "update_date": "2027/01/10",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "オーバーロード T-most アルベド 純白の悪魔 ver.",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「オーバーロード T-most アルベド 純白の悪魔 ver.」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "オーバーロード T-most アルベド 純白の悪魔 ver. (タイクレ限定)",
+      "price": "1800",
+      "update_date": "2027/01/10",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "オーバーロード T-most アルベド 純白の悪魔 ver.",
+        "source": "登録済み/sheet1",
+        "score": 0.8,
+        "unmatched": [
+          "タイクレ限定"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「タイクレ限定」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "オーバーロード Desktop Cute アルベド バニー ver. Renewal",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "オーバーロード Desktop Cute アルベド バニー ver. Renewal",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「オーバーロード Desktop Cute アルベド バニー ver. Renewal」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "オーバーロード アインズ (パンプレスト)",
+      "price": "3000",
+      "update_date": "2027/01/10",
+      "model_number": "2752500",
+      "_check": {
+        "status": "verified",
+        "ref": "オーバーロード アインズ (パンプレスト)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "バンプレスト"
+        ],
+        "missing": [
+          "パンプレスト"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2752500 で登録済みの「オーバーロード アインズ (パンプレスト)」と一致"
+      },
+      "_ocr_name": "オーバーロード アインズ (バンプレスト)",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "オーバーロード EVOLVE Empress of Darkness アルベド",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "2799750",
+      "_check": {
+        "status": "verified",
+        "ref": "オーバーロード EVOLVE Empress of Darkness アルベド",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2799750 で登録済みの「オーバーロード EVOLVE Empress of Darkness アルベド」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "オーバーロード BiCute Bunnies ナーベラル",
+      "price": "1500",
+      "update_date": "2027/01/10",
+      "model_number": "20407",
+      "_check": {
+        "status": "verified",
+        "ref": "オーバーロード BiCute Bunnies ナーベラル",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 20407 で登録済みの「オーバーロード BiCute Bunnies ナーベラル」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "オーバーロード 武 モモン",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "",
+      "_check": {
+        "status": "suspect",
+        "ref": "オーバーロード アインズ (パンプレスト)",
+        "source": "登録済み/sheet1",
+        "score": 0.7,
+        "unmatched": [
+          "モモン"
+        ],
+        "missing": [
+          "アインズ",
+          "パンプレスト"
+        ],
+        "suggestion": "",
+        "reason": "「モモン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "五等分の花嫁 BiCute Dark 中野一花",
+      "price": "1300",
+      "update_date": "2027/01/10",
+      "model_number": "19199",
+      "_check": {
+        "status": "suspect",
+        "ref": "BiCute Dark 弥海砂",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "五等分の花嫁",
+          "中野一花"
+        ],
+        "missing": [
+          "弥海砂"
+        ],
+        "suggestion": "",
+        "reason": "「五等分の花嫁」「中野一花」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "五等分の花嫁 BiCute Dark 中野二乃",
+      "price": "1700",
+      "update_date": "2027/01/10",
+      "model_number": "19720",
+      "_check": {
+        "status": "suspect",
+        "ref": "BiCute Dark 中野二乃",
+        "source": "登録済み/sheet1",
+        "score": 0.7,
+        "unmatched": [
+          "五等分の花嫁"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「五等分の花嫁」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "五等分の花嫁 BiCute Dark 中野三玖",
+      "price": "1800",
+      "update_date": "2027/01/10",
+      "model_number": "19738",
+      "_check": {
+        "status": "suspect",
+        "ref": "BiCute Dark 中野三玖",
+        "source": "登録済み/sheet1",
+        "score": 0.7,
+        "unmatched": [
+          "五等分の花嫁"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「五等分の花嫁」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "五等分の花嫁 BiCute Dark 中野四葉",
+      "price": "1200",
+      "update_date": "2027/01/10",
+      "model_number": "20406",
+      "_check": {
+        "status": "suspect",
+        "ref": "BiCute Dark 弥海砂",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "五等分の花嫁",
+          "中野四葉"
+        ],
+        "missing": [
+          "弥海砂"
+        ],
+        "suggestion": "",
+        "reason": "「五等分の花嫁」「中野四葉」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "五等分の花嫁 BiCute Dark 中野五月",
+      "price": "1300",
+      "update_date": "2027/01/10",
+      "model_number": "20428",
+      "_check": {
+        "status": "suspect",
+        "ref": "BiCute Dark 弥海砂",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "五等分の花嫁",
+          "中野五月"
+        ],
+        "missing": [
+          "弥海砂"
+        ],
+        "suggestion": "",
+        "reason": "「五等分の花嫁」「中野五月」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "チェンソーマン Luminasta チェンソーの悪魔",
+      "price": "1800",
+      "update_date": "2027/01/10",
+      "model_number": "1066927",
+      "_check": {
+        "status": "suspect",
+        "ref": "Luminasta チェンソーの悪魔",
+        "source": "登録済み/sheet1",
+        "score": 0.708,
+        "unmatched": [
+          "チェンソーマン"
+        ],
+        "missing": [],
+        "suggestion": "チェンソーの悪 Luminasta チェンソーの悪魔",
+        "reason": "「チェンソーマン」が参照名に見当たりません（候補: チェンソーマン→チェンソーの悪）"
+      }
+    },
+    {
+      "name": "ガールズバンドクライ Coreful 井芹仁菜 不登校 T シャツ ver.",
+      "price": "1300",
+      "update_date": "2027/01/10",
+      "model_number": "",
+      "_check": {
+        "status": "unknown",
+        "ref": "Coreful 喜多川海夢 水着 ver.",
+        "source": "登録済み/sheet1",
+        "score": 0.355,
+        "unmatched": [
+          "ガールズバンドクライ",
+          "井芹仁菜",
+          "不登校",
+          "シャツ"
+        ],
+        "missing": [
+          "喜多川海夢",
+          "水着"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "ガールズバンドクライ Xstellar 井芹仁菜",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "1119906",
+      "_check": {
+        "status": "verified",
+        "ref": "ガールズバンドクライ Xstellar 井芹仁菜",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "ガールズバンドクライ",
+          "井芹仁菜"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 1119906 で登録済みの「ガールズバンドクライ Xstellar 井芹仁菜」と一致"
+      },
+      "_ocr_name": "ガールズバンドクライ XStellar 井芹仁菜",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ガールズバンドクライ Xstellar 河原木桃香",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "1119839",
+      "_check": {
+        "status": "verified",
+        "ref": "ガールズバンドクライ Xstellar 河原木桃香",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "ガールズバンドクライ",
+          "河原木桃香"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 1119839 で登録済みの「ガールズバンドクライ Xstellar 河原木桃香」と一致"
+      },
+      "_ocr_name": "ガールズバンドクライ XStellar 河原木桃香",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ガールズバンドクライ Xstellar 安和すばる",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "1119837",
+      "_check": {
+        "status": "verified",
+        "ref": "ガールズバンドクライ Xstellar 安和すばる",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "ガールズバンドクライ",
+          "安和すばる"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 1119837 で登録済みの「ガールズバンドクライ Xstellar 安和すばる」と一致"
+      },
+      "_ocr_name": "ガールズバンドクライ XStellar 安和すばる",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ガールズバンドクライ Xstellar ルパ",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "1119868",
+      "_check": {
+        "status": "verified",
+        "ref": "ガールズバンドクライ Xstellar ルパ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "ガールズバンドクライ",
+          "ルパ"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 1119868 で登録済みの「ガールズバンドクライ Xstellar ルパ」と一致"
+      },
+      "_ocr_name": "ガールズバンドクライ XStellar ルパ",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ガールズバンドクライ Xstellar 海老塚智",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "1119866",
+      "_check": {
+        "status": "verified",
+        "ref": "ガールズバンドクライ Xstellar 海老塚智",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "ガールズバンドクライ",
+          "海老塚智"
+        ],
+        "missing": [
+          "乙骨憂太"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 1119866 で登録済みの「ガールズバンドクライ Xstellar 海老塚智」と一致"
+      },
+      "_ocr_name": "ガールズバンドクライ XStellar 海老塚智",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ガチアクタ VIBRATION STARS ルド",
+      "price": "3000",
+      "update_date": "2027/01/10",
+      "model_number": "2722521",
+      "_check": {
+        "status": "verified",
+        "ref": "ガチアクタ VIBRATION STARS ルド",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2722521 で登録済みの「ガチアクタ VIBRATION STARS ルド」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ガチアクタ VIBRATION STARS エンジン",
+      "price": "1600",
+      "update_date": "2027/01/10",
+      "model_number": "2722522",
+      "_check": {
+        "status": "verified",
+        "ref": "ガチアクタ VIBRATION STARS エンジン",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2722522 で登録済みの「ガチアクタ VIBRATION STARS エンジン」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ガチアクタ VIBRATION STARS リヨウ",
+      "price": "3400",
+      "update_date": "2027/01/10",
+      "model_number": "2722524",
+      "_check": {
+        "status": "verified",
+        "ref": "ガチアクタ VIBRATION STARS リヨウ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2722524 で登録済みの「ガチアクタ VIBRATION STARS リヨウ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "鬼滅の刃 XrossLink 竈門炭治郎",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "1105899",
+      "_check": {
+        "status": "suspect",
+        "ref": "XrossLink 竈門炭治郎",
+        "source": "登録済み/sheet1",
+        "score": 0.778,
+        "unmatched": [
+          "鬼滅の刃"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「鬼滅の刃」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "鬼滅の刃 XrossLink 竈門炭治郎 (再販)",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "1125609",
+      "_check": {
+        "status": "suspect",
+        "ref": "XrossLink 竈門炭治郎",
+        "source": "登録済み/sheet1",
+        "score": 0.778,
+        "unmatched": [
+          "鬼滅の刃"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「鬼滅の刃」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "鬼滅の刃 XrossLink 竈門炭治郎 無限城編",
+      "price": "1200",
+      "update_date": "2027/01/10",
+      "model_number": "1120772",
+      "_check": {
+        "status": "suspect",
+        "ref": "XrossLink 竈門炭治郎 無限城編",
+        "source": "登録済み/sheet1",
+        "score": 0.818,
+        "unmatched": [
+          "鬼滅の刃"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「鬼滅の刃」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "鬼滅の刃 XrossLink 竈門禰豆子",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "1105900",
+      "_check": {
+        "status": "suspect",
+        "ref": "XrossLink 煉獄 (再販)",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "鬼滅の刃",
+          "竈門禰豆子"
+        ],
+        "missing": [
+          "煉獄"
+        ],
+        "suggestion": "",
+        "reason": "「鬼滅の刃」「竈門禰豆子」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "鬼滅の刃 XrossLink 竈門禰豆子 (再販)",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "1125611",
+      "_check": {
+        "status": "suspect",
+        "ref": "XrossLink 煉獄 (再販)",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "鬼滅の刃",
+          "竈門禰豆子"
+        ],
+        "missing": [
+          "煉獄"
+        ],
+        "suggestion": "",
+        "reason": "「鬼滅の刃」「竈門禰豆子」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "鬼滅の刃 XrossLink 煉獄杏寿郎",
+      "price": "1500",
+      "update_date": "2027/01/10",
+      "model_number": "1107116",
+      "_check": {
+        "status": "suspect",
+        "ref": "XrossLink 煉獄 (再販)",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "鬼滅の刃",
+          "煉獄杏寿郎"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「鬼滅の刃」「煉獄杏寿郎」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "鬼滅の刃 XrossLink 煉獄杏寿郎 (再販)",
+      "price": "1500",
+      "update_date": "2027/01/10",
+      "model_number": "1123669",
+      "_check": {
+        "status": "suspect",
+        "ref": "XrossLink 煉獄 (再販)",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "鬼滅の刃",
+          "煉獄杏寿郎"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「鬼滅の刃」「煉獄杏寿郎」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "鬼滅の刃 XrossLink 猗窩座 無限城編",
+      "price": "1400",
+      "update_date": "2027/01/10",
+      "model_number": "1120776",
+      "_check": {
+        "status": "suspect",
+        "ref": "XrossLink 猗窩座 無限城編",
+        "source": "登録済み/sheet1",
+        "score": 0.8,
+        "unmatched": [
+          "鬼滅の刃"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「鬼滅の刃」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "鬼滅の刃 XrossLink 冨岡義勇 無限城編",
+      "price": "1300",
+      "update_date": "2027/01/10",
+      "model_number": "1120774",
+      "_check": {
+        "status": "suspect",
+        "ref": "XrossLink 冨岡義勇 無限城編",
+        "source": "登録済み/sheet1",
+        "score": 0.81,
+        "unmatched": [
+          "鬼滅の刃"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「鬼滅の刃」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "鬼滅の刃 Luminasta 胡蝶しのぶ",
+      "price": "1300",
+      "update_date": "2027/01/10",
+      "model_number": "1119998",
+      "_check": {
+        "status": "suspect",
+        "ref": "アニメ「鬼滅の刃」 Luminasta -冨岡義勇-覚醒",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.722,
+        "unmatched": [
+          "胡蝶しのぶ"
+        ],
+        "missing": [
+          "アニメ",
+          "冨岡義勇",
+          "覚醒"
+        ],
+        "suggestion": "",
+        "reason": "「胡蝶しのぶ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "鬼滅の刃 Luminasta 胡蝶しのぶ (再販)",
+      "price": "1300",
+      "update_date": "2027/01/10",
+      "model_number": "1124822",
+      "_check": {
+        "status": "suspect",
+        "ref": "アニメ「鬼滅の刃」 Luminasta -冨岡義勇-覚醒",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 0.722,
+        "unmatched": [
+          "胡蝶しのぶ"
+        ],
+        "missing": [
+          "アニメ",
+          "冨岡義勇",
+          "覚醒"
+        ],
+        "suggestion": "",
+        "reason": "「胡蝶しのぶ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "鬼滅の刃 Grandista 煉獄杏寿郎",
+      "price": "1300",
+      "update_date": "2027/01/10",
+      "model_number": "2764368",
+      "_check": {
+        "status": "suspect",
+        "ref": "Grandista 煉獄杏寿郎",
+        "source": "登録済み/sheet1",
+        "score": 0.778,
+        "unmatched": [
+          "鬼滅の刃"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「鬼滅の刃」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "チェンソーマン Luminasta チェンソーの悪魔 (再販)",
+      "price": "1800",
+      "update_date": "2027/01/10",
+      "model_number": "1109732",
+      "_check": {
+        "status": "suspect",
+        "ref": "Luminasta チェンソーの悪魔",
+        "source": "登録済み/sheet1",
+        "score": 0.708,
+        "unmatched": [
+          "チェンソーマン"
+        ],
+        "missing": [],
+        "suggestion": "チェンソーの悪 Luminasta チェンソーの悪魔 (再販)",
+        "reason": "「チェンソーマン」が参照名に見当たりません（候補: チェンソーマン→チェンソーの悪）"
+      }
+    },
+    {
+      "name": "Luminasta チェンソーマン",
+      "price": "1800",
+      "update_date": "2027/01/10",
+      "model_number": "1124416",
+      "_check": {
+        "status": "verified",
+        "ref": "Luminasta チェンソーマン",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 1124416 で登録済みの「Luminasta チェンソーマン」と一致"
+      },
+      "_ocr_name": "チェンソーマン Luminasta チェンソーマン",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "MAXIMATIC チェンソーマン",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "2839961",
+      "_check": {
+        "status": "verified",
+        "ref": "MAXIMATIC チェンソーマン",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2839961 で登録済みの「MAXIMATIC チェンソーマン」と一致"
+      },
+      "_ocr_name": "チェンソーマン MAXIMATIC チェンソーマン",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "チェンソーマン MAXIMATIC ボム",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "2839960",
+      "_check": {
+        "status": "suspect",
+        "ref": "MAXIMATIC チェンソーマン",
+        "source": "登録済み/sheet1",
+        "score": 0.889,
+        "unmatched": [
+          "ボム"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「ボム」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "チェンソーマン GLITTER&GLAMOURS レゼ カフェ二道 ver.",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "2862680",
+      "_check": {
+        "status": "verified",
+        "ref": "劇場版『チェンソーマン レゼ篇』 GLITTER &amp; GLAMOURS -REZE- カフェ二道ver.",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "劇場版",
+          "レゼ篇",
+          "amp;",
+          "reze"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「劇場版『チェンソーマン レゼ篇』 GLITTER &amp; GLAMOURS -REZE- カフェ二道ver.」（入荷カレンダー/入荷報告）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "チェンソーマン GLITTER&GLAMOURS レゼ 夜の学校 ver.",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "2851943",
+      "_check": {
+        "status": "verified",
+        "ref": "劇場版『チェンソーマン レゼ篇』 GLITTER &amp; GLAMOURS -REZE- 夜の学校ver.",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "劇場版",
+          "レゼ篇",
+          "amp;",
+          "reze"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「劇場版『チェンソーマン レゼ篇』 GLITTER &amp; GLAMOURS -REZE- 夜の学校ver.」（入荷カレンダー/入荷報告）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "チェンソーマン VIBRATION STARS 天使の悪魔",
+      "price": "1700",
+      "update_date": "2027/01/10",
+      "model_number": "2786080",
+      "_check": {
+        "status": "suspect",
+        "ref": "VIBRATION STARS チェンソーマン",
+        "source": "登録済み/sheet1",
+        "score": 0.808,
+        "unmatched": [
+          "天使の悪魔"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「天使の悪魔」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "チェンソーマン フィグライフ！ こういう事だぁ!!",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "2862729",
+      "_check": {
+        "status": "verified",
+        "ref": "劇場版『チェンソーマン レゼ篇』 フィグライフ! -こういう事だぁ!!︎-",
+        "source": "入荷カレンダー/入荷報告",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [
+          "劇場版",
+          "レゼ篇"
+        ],
+        "suggestion": "",
+        "reason": "すべての単語が「劇場版『チェンソーマン レゼ篇』 フィグライフ! -こういう事だぁ!!︎-」（入荷カレンダー/入荷報告）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "チェンソーマン おおきな SOFVIMATES てくてくポチタ",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "2824632",
+      "_check": {
+        "status": "suspect",
+        "ref": "おおきな SOFVIMATES 猫猫",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "チェンソーマン",
+          "てくてくポチタ"
+        ],
+        "missing": [
+          "猫猫"
+        ],
+        "suggestion": "",
+        "reason": "「チェンソーマン」「てくてくポチタ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "チェンソーマン Break time collection vol.4 デンジ & ポチタ",
+      "price": "1400",
+      "update_date": "2027/01/10",
+      "model_number": "2803746",
+      "_check": {
+        "status": "suspect",
+        "ref": "Break time collection vol.4 デンジ＆ポチタ",
+        "source": "登録済み/sheet1",
+        "score": 0.811,
+        "unmatched": [
+          "チェンソーマン"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「チェンソーマン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "チェンソーマン Figuno B レゼ",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "2838397",
+      "_check": {
+        "status": "unknown",
+        "ref": "Figuno D 小南",
+        "source": "登録済み/sheet1",
+        "score": 0.4,
+        "unmatched": [
+          "チェンソーマン",
+          "レゼ"
+        ],
+        "missing": [
+          "小南"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "チェンソーマン ハイプレミアム 天使の悪魔",
+      "price": "2000",
+      "update_date": "2027/01/10",
+      "model_number": "1123164",
+      "_check": {
+        "status": "suspect",
+        "ref": "ハイプレミアム 天使の悪魔",
+        "source": "登録済み/sheet1",
+        "score": 0.632,
+        "unmatched": [
+          "チェンソーマン"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「チェンソーマン」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "転生したらスライムだった件 リムル=テンペスト 最強のスライム",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "2839730",
+      "_check": {
+        "status": "suspect",
+        "ref": "リムル=テンペスト 最強のスライム",
+        "source": "登録済み/sheet1",
+        "score": 0.552,
+        "unmatched": [
+          "転生したらスライムだった件"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「転生したらスライムだった件」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "転生したらスライムだった件 Otherworlder Plus 魔王リムル SP ver.",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "2835902",
+      "_check": {
+        "status": "unknown",
+        "ref": "転生したらスライムだった件 魔王リムル (蒼海の涙編)",
+        "source": "登録済み/sheet1",
+        "score": 0.45,
+        "unmatched": [
+          "Otherworlder",
+          "Plus",
+          "SP",
+          "ver."
+        ],
+        "missing": [
+          "蒼海の涙編"
+        ],
+        "suggestion": "",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "転生したらスライムだった件 ESPRESTO Phantom Effect リムル ver.2",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "2863289",
+      "_check": {
+        "status": "suspect",
+        "ref": "転生したらスライムだった件 ESPRESTO Phantom Effect リムル",
+        "source": "登録済み/sheet1",
+        "score": 0.881,
+        "unmatched": [
+          "ver.2"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「ver.2」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "転生したらスライムだった件 ESPRESTO Threefold union リムル",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "2818178",
+      "_check": {
+        "status": "verified",
+        "ref": "転生したらスライムだった件 ESPRESTO Threefold union リムル",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2818178 で登録済みの「転生したらスライムだった件 ESPRESTO Threefold union リムル」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "転生したらスライムだった件 ESPRESTO Tempest effect and motions リムル SP",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "2743844",
+      "_check": {
+        "status": "verified",
+        "ref": "転生したらスライムだった件 ESPRESTO Tempest effect and motions リムル SP",
+        "source": "登録済み/sheet1",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「転生したらスライムだった件 ESPRESTO Tempest effect and motions リムル SP」（登録済み/sheet1）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "転生したらスライムだった件 ESPRESTO Threefold union ミリム",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "2818179",
+      "_check": {
+        "status": "verified",
+        "ref": "転生したらスライムだった件 ESPRESTO Threefold union ミリム",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2818179 で登録済みの「転生したらスライムだった件 ESPRESTO Threefold union ミリム」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "転生したらスライムだった件 ESPRESTO Threefold union 悪魔ディアブロ",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "2818180",
+      "_check": {
+        "status": "verified",
+        "ref": "転生したらスライムだった件 ESPRESTO Threefold union 悪魔ディアブロ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [
+          "悪魔ディアブロ"
+        ],
+        "missing": [
+          "リムル"
+        ],
+        "suggestion": "",
+        "reason": "型番/JAN 2818180 で登録済みの「転生したらスライムだった件 ESPRESTO Threefold union 悪魔ディアブロ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "転生したらスライムだった件 EXQ リムル metallic color version",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "2834949",
+      "_check": {
+        "status": "verified",
+        "ref": "転生したらスライムだった件 EXQ リムル metallic color version",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2834949 で登録済みの「転生したらスライムだった件 EXQ リムル metallic color version」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "転生したらスライムだった件 EFFECTREME リムル 蒼海の涙編 SPカラー",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "2824454",
+      "_check": {
+        "status": "verified",
+        "ref": "転生したらスライムだった件 EFFECTREME リムル 蒼海の涙編 SPカラー",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2824454 で登録済みの「転生したらスライムだった件 EFFECTREME リムル 蒼海の涙編 SPカラー」と一致"
+      },
+      "_ocr_name": "転生したらスライムだった件 EFFECTREME リムル 蒼海の涙編 SP カラー",
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "転生したらスライムだった件 魔王リムル (蒼海の涙編)",
+      "price": "1200",
+      "update_date": "2027/01/10",
+      "model_number": "2810646",
+      "_check": {
+        "status": "verified",
+        "ref": "転生したらスライムだった件 魔王リムル (蒼海の涙編)",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2810646 で登録済みの「転生したらスライムだった件 魔王リムル (蒼海の涙編)」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "転生したらスライムだった件 リムル様 大きなソフビフィギュア",
+      "price": "1100",
+      "update_date": "2027/01/10",
+      "model_number": "2810335",
+      "_check": {
+        "status": "verified",
+        "ref": "転生したらスライムだった件 リムル様 大きなソフビフィギュア",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2810335 で登録済みの「転生したらスライムだった件 リムル様 大きなソフビフィギュア」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "鬼滅の刃 Grandista 冨岡義勇",
+      "price": "900",
+      "update_date": "2027/01/10",
+      "model_number": "2776813",
+      "_check": {
+        "status": "suspect",
+        "ref": "Grandista 冨岡義勇",
+        "source": "登録済み/sheet1",
+        "score": 0.765,
+        "unmatched": [
+          "鬼滅の刃"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「鬼滅の刃」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "鬼滅の刃 Grandista 猗窩座 II",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "2834946",
+      "_check": {
+        "status": "suspect",
+        "ref": "Grandista 猗窩座",
+        "source": "登録済み/sheet1",
+        "score": 0.667,
+        "unmatched": [
+          "鬼滅の刃",
+          "II"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「鬼滅の刃」「II」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "鬼滅の刃 VIBRATION STARS 胡蝶しのぶ",
+      "price": "1100",
+      "update_date": "2027/01/10",
+      "model_number": "2642661",
+      "_check": {
+        "status": "suspect",
+        "ref": "VIBRATION STARS ボム",
+        "source": "登録済み/sheet1",
+        "score": 0.609,
+        "unmatched": [
+          "鬼滅の刃",
+          "胡蝶しのぶ"
+        ],
+        "missing": [
+          "ボム"
+        ],
+        "suggestion": "",
+        "reason": "「鬼滅の刃」「胡蝶しのぶ」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "鬼滅の刃 フィグライフ! 童磨",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "2758900",
+      "_check": {
+        "status": "suspect",
+        "ref": "フィグライフ! 火影岩",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "鬼滅の刃",
+          "童磨"
+        ],
+        "missing": [
+          "火影岩"
+        ],
+        "suggestion": "",
+        "reason": "「鬼滅の刃」「童磨」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "転生したらスライムだった件 リムル & ランガ",
+      "price": "1200",
+      "update_date": "2027/01/10",
+      "model_number": "2797356",
+      "_check": {
+        "status": "verified",
+        "ref": "転生したらスライムだった件 リムル & ランガ",
+        "source": "型番/JAN一致",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "型番/JAN 2797356 で登録済みの「転生したらスライムだった件 リムル & ランガ」と一致"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "刃牙 フィグライフッッ!! 範馬勇次郎",
+      "price": "2000",
+      "update_date": "2027/01/10",
+      "model_number": "2841459",
+      "_check": {
+        "status": "unknown",
+        "ref": "フィグライフッ!! 範馬勇次郎",
+        "source": "登録済み/sheet1",
+        "score": 0.333,
+        "unmatched": [
+          "刃牙",
+          "フィグライフッッ"
+        ],
+        "missing": [],
+        "suggestion": "刃牙 フィグライフッ!! 範馬勇次郎",
+        "reason": "参照リストに近い商品名がありません"
+      }
+    },
+    {
+      "name": "刃牙 Grandista ッッ!! 範馬勇次郎",
+      "price": "1000",
+      "update_date": "2027/01/10",
+      "model_number": "2771386",
+      "_check": {
+        "status": "suspect",
+        "ref": "Grandista S・F",
+        "source": "登録済み/sheet1",
+        "score": 0.5,
+        "unmatched": [
+          "刃牙",
+          "ッッ",
+          "範馬勇次郎"
+        ],
+        "missing": [],
+        "suggestion": "",
+        "reason": "「刃牙」「ッッ」「範馬勇次郎」が参照名に見当たりません"
+      }
+    },
+    {
+      "name": "刃牙 Luminasta 範馬刃牙",
+      "price": "800",
+      "update_date": "2027/01/10",
+      "model_number": "1123272",
+      "_check": {
+        "status": "suspect",
+        "ref": "Luminasta 脹相",
+        "source": "登録済み/sheet1",
+        "score": 0.6,
+        "unmatched": [
+          "刃牙",
+          "範馬刃牙"
+        ],
+        "missing": [
+          "脹相"
+        ],
+        "suggestion": "",
+        "reason": "「刃牙」「範馬刃牙」が参照名に見当たりません"
+      }
+    }
+  ],
+  "auto_checked_at": "2026/12/25 19:04"
+}
