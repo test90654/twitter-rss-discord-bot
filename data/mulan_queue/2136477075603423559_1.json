@@ -1,0 +1,50 @@
+{
+  "tweet_id": "2136477075603423559_1",
+  "original_tweet_id": "2136477075603423559",
+  "store": "ムーラン本店",
+  "text": "🔥買取強化🔥12/26更新\n2026年12月30日まで💫\n\nワンピース\n『THEORAMA SOUL ルフィ』\n1,500円買取です✨\n\n買取大大大募集中‼️\n\n目標達成しだい掲載終了となります‼️\n\nムーラン本店の買取カウンターは【来店ご予約不要】👀✨\nぜひお持ち込みください🎶\n\n#ムーラン本店買取 #秋葉原 https://t.co/c0lCGGvqeu",
+  "image_file": "2136477075603423559_1.jpg",
+  "tweet_url": "https://x.com/MulanAkiba1Fkai/status/2136477075603423559",
+  "posted_at": "2026/12/26 00:00",
+  "ocr_at": "2026/12/26 02:08",
+  "ocr_model": "gemini-3.8-flash",
+  "parsed_items": [
+    {
+      "name": "ワンピース THEORAMA SOUL - MONKEY.D.LUFFY",
+      "price": "1500",
+      "update_date": "2026/12/26",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "ワンピース THEORAMA SOUL -MONKEY.D.LUFFY-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「ワンピース THEORAMA SOUL -MONKEY.D.LUFFY-」（入荷カレンダー/入荷予定）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    },
+    {
+      "name": "ワンピース THEORAMA SOUL - MONKEY.D.LUFFY",
+      "price": "1500",
+      "update_date": "2026/12/26",
+      "model_number": "",
+      "_check": {
+        "status": "verified",
+        "ref": "ワンピース THEORAMA SOUL -MONKEY.D.LUFFY-",
+        "source": "入荷カレンダー/入荷予定",
+        "score": 1.0,
+        "unmatched": [],
+        "missing": [],
+        "suggestion": "",
+        "reason": "すべての単語が「ワンピース THEORAMA SOUL -MONKEY.D.LUFFY-」（入荷カレンダー/入荷予定）に含まれています"
+      },
+      "_registered": true,
+      "_auto_registered": true
+    }
+  ],
+  "auto_checked_at": "2026/12/26 02:08"
+}
